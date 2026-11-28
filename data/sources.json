@@ -19546,5 +19546,200 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-a476207980b4",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000198.000162890.html",
+    "title": "株式会社クロスワン、FCチャンネルのFC「池袋」第6回交流会を亀戸で開催　参加者同士の交流が活発に行われ、盛況のうちに終了",
+    "publisher": "株式会社クロスワン",
+    "publishedAt": "2026-11-27T12:00:02+09:00",
+    "fetchedAt": "2026-11-28T22:45:11.152Z",
+    "contentHash": "c39fb73f197cee95b7c93fe8e309711a8962fc383c94b50fdd6a9c1368eb8138",
+    "relatedEventIds": [
+      "evt-a476207980b4"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-11-26",
+      "endDate": "2026-11-26",
+      "dateSource": "text",
+      "venueName": "大衆焼肉居酒屋牛たんたんと 亀戸本店",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-159113ce49ff",
+    "sourceType": "news",
+    "url": "https://www.kochinews.co.jp/article/detail/1070461",
+    "title": "新しい高知名物?「ゆずおちょこ」で乾杯! 高知市土佐山でよたんぼ祭り ユズの実をくりぬいて、県内外の30人が土佐酒堪能",
+    "publisher": "高知新聞",
+    "publishedAt": "2026-11-28T11:31:00.000Z",
+    "fetchedAt": "2026-11-28T22:45:11.152Z",
+    "contentHash": "6055c68adebfff36e4f7f6265b27e1421285fc97ae67a6c41a41ef3363929b2b",
+    "relatedEventIds": [
+      "evt-159113ce49ff"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-9ae9ce150570",
+    "sourceType": "news",
+    "url": "https://thetv.jp/news/detail/1462195/",
+    "title": "明治16年創業の老舗酒造メーカー「まさひろ酒造」、「17LIVE」でライブコマースイベント開催",
+    "publisher": "WEBザテレビジョン",
+    "publishedAt": "2026-11-28T08:08:03.000Z",
+    "fetchedAt": "2026-11-28T22:45:11.152Z",
+    "contentHash": "37018ba98427d10774196b43a4ce29c35d5cff0119e4e641481733bc9bc15a3f",
+    "relatedEventIds": [
+      "evt-9ae9ce150570"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://jp.17.live/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-18d04455e32e"
+      ]
+    }
+  },
+  {
+    "id": "src-0255f88b5caa",
+    "sourceType": "news",
+    "url": "https://www.oita-press.co.jp/1010000000/2026/11/28/JDC2026112801149",
+    "title": "蔵元と交流しながら日本酒や焼酎味わう 大分市で読者参加型イベント第3弾",
+    "publisher": "大分合同新聞",
+    "publishedAt": "2026-11-28T07:50:00.000Z",
+    "fetchedAt": "2026-11-28T22:45:11.152Z",
+    "contentHash": "2b3b6ae1177a104f4bc718265be2707f7475ab7e8ed7722c9b6e8c198d5fce31",
+    "relatedEventIds": [
+      "evt-0255f88b5caa"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake",
+        "shochu"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-11-29",
+      "endDate": "2026-11-29",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-6ee980d2ce4b",
+    "sourceType": "news",
+    "url": "https://www.toonippo.co.jp/articles/-/2412756",
+    "title": "地域の美酒と食、一堂に マチニワで「愉しむ夕べ」初開催/八戸",
+    "publisher": "Web東奥",
+    "publishedAt": "2026-11-28T03:34:00.000Z",
+    "fetchedAt": "2026-11-28T22:45:11.152Z",
+    "contentHash": "afa48348631ed168e473399a5a892e2964c6d3641562ee9aa2755ec1aef0b90b",
+    "relatedEventIds": [
+      "evt-6ee980d2ce4b"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-cefce397d3d4",
+    "sourceType": "news",
+    "url": "https://www.nishinippon.co.jp/item/1565478/",
+    "title": "日本酒の魅力発信者育成へ 飲食店対象に「GI福岡」セミナー",
+    "publisher": "西日本新聞me",
+    "publishedAt": "2026-11-27T21:00:00.000Z",
+    "fetchedAt": "2026-11-28T22:45:11.152Z",
+    "contentHash": "92fab8a9efb3942c2c1a46406a7376196ab76be305e810b98853c4822e4605c2",
+    "relatedEventIds": [
+      "evt-cefce397d3d4"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "seminar"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": "福岡県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]

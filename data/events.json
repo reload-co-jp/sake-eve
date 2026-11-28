@@ -20697,10 +20697,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-24T03:14:20.253Z",
-    "updatedAt": "2026-11-27T09:38:08.812Z",
+    "updatedAt": "2026-11-28T22:45:11.152Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-6d933e1557a9",
@@ -20959,10 +20959,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-25T01:20:05.135Z",
-    "updatedAt": "2026-11-27T09:38:08.812Z",
+    "updatedAt": "2026-11-28T22:45:11.152Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-616477ad5250",
@@ -21133,10 +21133,10 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-26T00:57:30.579Z",
-    "updatedAt": "2026-11-27T09:38:08.812Z",
+    "updatedAt": "2026-11-28T22:45:11.152Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-5c773b1b8df8",
@@ -25330,10 +25330,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T00:28:40.959Z",
-    "updatedAt": "2026-11-28T00:28:40.959Z",
+    "updatedAt": "2026-11-28T22:45:11.152Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-456c9bed99c8",
@@ -25640,7 +25640,266 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T00:28:40.959Z",
-    "updatedAt": "2026-11-28T00:28:40.959Z",
+    "updatedAt": "2026-11-28T22:45:11.152Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-a476207980b4",
+    "slug": "e-a476207980b4",
+    "title": "株式会社クロスワン、FCチャンネルのFC「池袋」第6回交流会を亀戸で開催　参加者同士の交流が活発に行われ、盛況のうちに終了",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-11-26T00:00:00+09:00",
+    "endAt": "2026-11-26T23:59:00+09:00",
+    "venue": {
+      "name": "大衆焼肉居酒屋牛たんたんと 亀戸本店",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/162890/198/162890-198-70062299ff707ee039c40bae43054d49-1672x941.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-a476207980b4"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-11-28T22:45:11.152Z",
+    "updatedAt": "2026-11-28T22:45:11.152Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-159113ce49ff",
+    "slug": "e-159113ce49ff",
+    "title": "新しい高知名物?「ゆずおちょこ」で乾杯! 高知市土佐山でよたんぼ祭り ユズの実をくりぬいて、県内外の30人が土佐酒堪能",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": null,
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-159113ce49ff"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-11-28T22:45:11.152Z",
+    "updatedAt": "2026-11-28T22:45:11.152Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-9ae9ce150570",
+    "slug": "e-9ae9ce150570",
+    "title": "明治16年創業の老舗酒造メーカー「まさひろ酒造」、「17LIVE」でライブコマースイベント開催",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://jp.17.live/",
+    "ticketUrl": null,
+    "imageUrl": "https://thetv.jp/i/nw/1462195/19337299.jpg?w=1284",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-9ae9ce150570"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-11-28T22:45:11.152Z",
+    "updatedAt": "2026-11-28T22:45:11.152Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-0255f88b5caa",
+    "slug": "e-0255f88b5caa",
+    "title": "蔵元と交流しながら日本酒や焼酎味わう 大分市で読者参加型イベント第3弾",
+    "description": null,
+    "genres": [
+      "sake",
+      "shochu"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-11-29T00:00:00+09:00",
+    "endAt": "2026-11-29T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://www.oita-press.co.jp/-/media/Images/oita-press/2026/11/28/JDC2026112801149_01_26643.ashx",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-0255f88b5caa"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-11-28T22:45:11.152Z",
+    "updatedAt": "2026-11-28T22:45:11.152Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-6ee980d2ce4b",
+    "slug": "e-6ee980d2ce4b",
+    "title": "地域の美酒と食、一堂に マチニワで「愉しむ夕べ」初開催/八戸",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://toonippo.ismcdn.jp/mwimgs/0/2/1200wm/img_0226ec7d7b8c9d4e846c6410d7980edf364820.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-6ee980d2ce4b"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-11-28T22:45:11.152Z",
+    "updatedAt": "2026-11-28T22:45:11.152Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-cefce397d3d4",
+    "slug": "e-cefce397d3d4",
+    "title": "日本酒の魅力発信者育成へ 飲食店対象に「GI福岡」セミナー",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "seminar"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "福岡県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://www.nishinippon.co.jp/uploads/image/1964527/sns_IP261126JAA000559000.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-cefce397d3d4"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-11-28T22:45:11.152Z",
+    "updatedAt": "2026-11-28T22:45:11.152Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"

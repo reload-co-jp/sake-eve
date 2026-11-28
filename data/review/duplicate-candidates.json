@@ -424,5 +424,14 @@
       "same_prefecture"
     ],
     "detectedAt": "2026-11-28T00:28:40.959Z"
+  },
+  {
+    "eventId": "evt-9ae9ce150570",
+    "candidateEventId": "evt-18d04455e32e",
+    "score": 0.67,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-11-28T22:45:11.152Z"
   }
 ]
