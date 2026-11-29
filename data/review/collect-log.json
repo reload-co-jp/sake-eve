@@ -2505,5 +2505,51 @@
     },
     "validationErrors": [],
     "written": true
+  },
+  {
+    "startedAt": "2026-11-29T22:59:15.928Z",
+    "finishedAt": "2026-11-29T23:03:47.023Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 http://spice.eplus.jp/articles/350750: アクセス制限 (HTTP 403) のため中止: http://spice.eplus.jp/articles/350750 / 詳細取得28件 / 失敗1件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 287,
+      "duplicateUrl": 8,
+      "added": 5,
+      "needsReview": 4,
+      "autoPublished": 1,
+      "duplicateCandidates": 0,
+      "autoHidden": 6,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 1
+    },
+    "validationErrors": [],
+    "written": true
   }
 ]

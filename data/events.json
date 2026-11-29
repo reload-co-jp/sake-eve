@@ -21708,10 +21708,10 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-26T00:57:30.579Z",
-    "updatedAt": "2026-11-27T09:38:08.812Z",
+    "updatedAt": "2026-11-29T23:03:37.647Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-23aeef9461c3",
@@ -22146,10 +22146,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-26T00:57:30.579Z",
-    "updatedAt": "2026-11-26T00:57:30.579Z",
+    "updatedAt": "2026-11-29T23:03:37.647Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-451b2fad2365",
@@ -22621,10 +22621,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-27T01:03:31.428Z",
+    "updatedAt": "2026-11-29T23:03:37.647Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-6649cd9e782d",
@@ -23196,10 +23196,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-27T01:03:31.428Z",
+    "updatedAt": "2026-11-29T23:03:37.647Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-4bea8ee4979a",
@@ -25813,10 +25813,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T22:45:11.152Z",
-    "updatedAt": "2026-11-28T22:45:11.152Z",
+    "updatedAt": "2026-11-29T23:03:37.647Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-6ee980d2ce4b",
@@ -25900,6 +25900,222 @@
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T22:45:11.152Z",
     "updatedAt": "2026-11-28T22:45:11.152Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-6b20c93961b6",
+    "slug": "e-6b20c93961b6",
+    "title": "日本初のイブリック（ジェズベ）抽出大会「Japan Ibrik Championship 2026」、12月7日（月）開催決定。出場者12名の募集を開始！",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-07T00:00:00+09:00",
+    "endAt": "2026-12-07T23:59:00+09:00",
+    "venue": {
+      "name": "東京都内で調整中(決定次第",
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "/images/events/evt-6b20c93961b6.webp",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-6b20c93961b6"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-11-29T23:03:37.647Z",
+    "updatedAt": "2026-11-29T23:03:37.647Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "published"
+  },
+  {
+    "id": "evt-9408f0054b13",
+    "slug": "e-9408f0054b13",
+    "title": "『ADVANCING HEALTHCARE SUMMIT 2026』12月26日開催。国内外の第一人者が集結。予防歯科・予防医療・教育・鍼灸の視点から考える「これからの医療」とは",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "seminar"
+    ],
+    "startAt": "2026-12-26T00:00:00+09:00",
+    "endAt": "2026-12-26T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "山形県酒田市",
+      "prefecture": "山形県",
+      "city": "酒田市",
+      "latitude": 38.914639,
+      "longitude": 139.836548
+    },
+    "organizer": null,
+    "officialUrl": "https://indigo748329.studio.site/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/194781/3/194781-3-aed9b4b521b8ca3526679f188ab36213-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-9408f0054b13"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-11-29T23:03:37.647Z",
+    "updatedAt": "2026-11-29T23:03:37.647Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-b62f9c502ff3",
+    "slug": "e-b62f9c502ff3",
+    "title": "＜インタセクト 訪日中国人旅行者調査＞初めて日本を訪れる予定の中国人旅行者の約6割が「地元の食堂・居酒屋・喫茶店」に関心",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "festival",
+      "seminar"
+    ],
+    "startAt": "2026-08-17T00:00:00+09:00",
+    "endAt": "2026-08-20T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/32118/190/32118-190-3e58320ce2efb3cccc015045c6200ff8-1251x834.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-b62f9c502ff3"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-11-29T23:03:37.647Z",
+    "updatedAt": "2026-11-29T23:03:37.647Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-126019127cee",
+    "slug": "e-126019127cee",
+    "title": "環境保全米の美酒味わう 宮城県内2酒蔵の杜氏が解説 仙台でイベント",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "宮城県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://kahoku.news/images/2026/11/29/JY73EZZ3U4KHN/001_size7.jpg?timestamp=20261130080108",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-126019127cee"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-11-29T23:03:37.647Z",
+    "updatedAt": "2026-11-29T23:03:37.647Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-0e1d194e96ea",
+    "slug": "e-0e1d194e96ea",
+    "title": "銘酒を味わいながら地震からの復興を応援「熊本獺祭の会」",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "熊本県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://image.gallery.play.jp/kkt-news/articles/fae053e13d674adbad0d9221c661a0b0/38fbd892-a7fd-4317-a08a-0e5de6efd160.jpg?w=1200",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-0e1d194e96ea"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-11-29T23:03:37.647Z",
+    "updatedAt": "2026-11-29T23:03:37.647Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"

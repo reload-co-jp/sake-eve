@@ -19741,5 +19741,166 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-6b20c93961b6",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000190498.html",
+    "title": "日本初のイブリック（ジェズベ）抽出大会「Japan Ibrik Championship 2026」、12月7日（月）開催決定。出場者12名の募集を開始！",
+    "publisher": "株式会社Brewlex",
+    "publishedAt": "2026-11-28T17:34:28+09:00",
+    "fetchedAt": "2026-11-29T23:03:37.647Z",
+    "contentHash": "fa5e0c27f714e0f0c948dac978450ee5b8124b46a03ea4c962946f3b0c3068b1",
+    "relatedEventIds": [
+      "evt-6b20c93961b6"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-07",
+      "dateSource": "label",
+      "venueName": "東京都内で調整中(決定次第",
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-9408f0054b13",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000194781.html",
+    "title": "『ADVANCING HEALTHCARE SUMMIT 2026』12月26日開催。国内外の第一人者が集結。予防歯科・予防医療・教育・鍼灸の視点から考える「これからの医療」とは",
+    "publisher": "合同会社NK",
+    "publishedAt": "2026-11-26T15:00:01+09:00",
+    "fetchedAt": "2026-11-29T23:03:37.647Z",
+    "contentHash": "ac228f6ef7de6c71671c0ae1624be6bd17f075b14a03893d5c9c8a739f436fe6",
+    "relatedEventIds": [
+      "evt-9408f0054b13"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "seminar"
+      ],
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "dateSource": "text",
+      "venueName": null,
+      "address": "山形県酒田市",
+      "prefecture": "山形県",
+      "city": "酒田市",
+      "officialUrl": "https://indigo748329.studio.site/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-b62f9c502ff3",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000190.000032118.html",
+    "title": "＜インタセクト 訪日中国人旅行者調査＞初めて日本を訪れる予定の中国人旅行者の約6割が「地元の食堂・居酒屋・喫茶店」に関心",
+    "publisher": "インタセクト・コミュニケーションズ株式会社",
+    "publishedAt": "2026-11-26T13:00:01+09:00",
+    "fetchedAt": "2026-11-29T23:03:37.647Z",
+    "contentHash": "a37a663ee90b2dd6d0032f167ae3f97c6e0883c1fe5fac579de151f7daf81346",
+    "relatedEventIds": [
+      "evt-b62f9c502ff3"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "festival",
+        "seminar"
+      ],
+      "startDate": "2026-08-17",
+      "endDate": "2026-08-20",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-126019127cee",
+    "sourceType": "news",
+    "url": "https://kahoku.news/articles/JY73EZZ3U4KHN.html",
+    "title": "環境保全米の美酒味わう 宮城県内2酒蔵の杜氏が解説 仙台でイベント",
+    "publisher": "河北新報オンライン",
+    "publishedAt": "2026-11-29T20:00:00.000Z",
+    "fetchedAt": "2026-11-29T23:03:37.647Z",
+    "contentHash": "1807fdf0b2b6dec7bfbbe70f81077fb0e07196075af95f49316936e83ee5163d",
+    "relatedEventIds": [
+      "evt-126019127cee"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": "宮城県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-0e1d194e96ea",
+    "sourceType": "news",
+    "url": "https://news.ntv.co.jp/category/society/kk40200605d74249d895ebae607ce38638",
+    "title": "銘酒を味わいながら地震からの復興を応援「熊本獺祭の会」",
+    "publisher": "KKT NEWS NNN",
+    "publishedAt": "2026-11-29T03:06:00.000Z",
+    "fetchedAt": "2026-11-29T23:03:37.647Z",
+    "contentHash": "445f64cc72a8a82c330470546ce22a6fbeffad9a333250180fd45a3d89a2a5af",
+    "relatedEventIds": [
+      "evt-0e1d194e96ea"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": "熊本県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]
