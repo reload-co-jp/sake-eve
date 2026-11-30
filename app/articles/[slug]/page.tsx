@@ -2,6 +2,7 @@ import { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { EventList } from "@/components/EventCard"
+import { InArticleAd } from "@/components/InArticleAd"
 import { ProducerList, ProductList, Related } from "@/components/Lists"
 import {
   articleRelations,
@@ -70,6 +71,7 @@ const Page = async ({ params }: Props) => {
           <p key={i}>{para}</p>
         ))}
       </div>
+      <InArticleAd />
       {a.updatedAt !== a.publishedAt && (
         <p className="note">最終更新: {formatDateTime(a.updatedAt)}</p>
       )}
