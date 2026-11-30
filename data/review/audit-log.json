@@ -5713,5 +5713,4692 @@
       "publication"
     ],
     "note": "auto-review: 2026年11月7日にすでに開催された蔵開きの開催報告記事であり、これから開催されるイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-e4c048a3fe02",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-a2ffd3dc595e",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-dcdfa9ee73ec",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-22bb7e13fe39",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-6a27275a268d",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-075c1b28e580",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-4c7b37f95785",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-658441925353",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-c30a5aa98c10",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-975675213fd6",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-aecc9ec1d35a",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-7f9b388b379a",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-2e1898a9337b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-f79ae5f137b9",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-4fe8df100c22",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-a34761702cea",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T00:37:13.792Z",
+    "collection": "events",
+    "id": "evt-684ad274673d",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T22:13:23.253Z",
+    "collection": "events",
+    "id": "evt-f2471f00fcd8",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-10T22:13:23.253Z",
+    "collection": "events",
+    "id": "evt-1a1da1b729f1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-10T22:13:23.253Z",
+    "collection": "events",
+    "id": "evt-58c620a9cd12",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-11T23:22:30.549Z",
+    "collection": "events",
+    "id": "evt-8b793b3d50b2",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-c2357b8868c6",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, venue.city）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-c2357b8868c6",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 2026年11月7日〜8日に開催されたイベントの開催報告記事で、本日（2026年11月12日）時点ですでに終了しているため。"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-4db5ff1719f4",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 高アルコールビール「麦のワイン」2種の新商品発売の告知であり、直営タップルームでの飲み比べも通常営業内のメニュー紹介にとどまるため、一般参加型のイベントではない。"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-9b777a2ed405",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-9b777a2ed405",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-9c2d63450d00",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-9c2d63450d00",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-3544ccde8403",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.city）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-3544ccde8403",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-d3cd41051c88",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.address, venue.city, price, isFree, reservationRequired, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-d3cd41051c88",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: セキュリティ担当者向けの招待制ビジネス交流会で、お酒が主題のイベントではないため対象外とする。"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-076dcae46765",
+    "action": "update",
+    "changedFields": [
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-076dcae46765",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: Jリーグの試合に合わせたスタジアムイベントで、ライブや観戦が中心であり、クラフトビールの販売は付帯企画の一部にすぎずお酒のイベントとはいえないため。"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-0b308cfdd891",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-0b308cfdd891",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 恵比寿ガーデンプレイスのイルミネーションとクリスマスイベントが主体であり、ホットワインなどの飲食販売は付随的で、お酒が主役のイベントではないため。"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-faaea86bf0f2",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-faaea86bf0f2",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 水族館での観光キャラクターのステージや展示が中心で、クラフトビールは物販にとどまり、お酒が主役のイベントではないため。"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-8671edb9c658",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.city, price, isFree, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-8671edb9c658",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 一般参加できるこれから開催のイベントだが、肉料理が主役の食の祭典であり、お酒のイベントではない。"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-42ed0401468d",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-42ed0401468d",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-834d88bcc03b",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.address, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-834d88bcc03b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 開催終了"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-82517aecb9bc",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-82517aecb9bc",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-a961b76d45ac",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.city, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-916780f5aa43",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-916780f5aa43",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: トンネル熟成日本酒の蔵出しイベントはすでに開催済みで、本文は来場者数などを伝える開催報告である。"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-d43340cb31e1",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-d43340cb31e1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 開催終了"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-1900b9f42b31",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, venue.prefecture, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-1900b9f42b31",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-f2c18bdd338a",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-c71f041da3be",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-c71f041da3be",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 開催終了"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-55b493c2b29e",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-4b321bebae6a",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, venue.address, venue.prefecture, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:16:27.849Z",
+    "collection": "events",
+    "id": "evt-4b321bebae6a",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-b4fb883356f0",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-b4fb883356f0",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-48129839563a",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-48129839563a",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: すでに開催されたラーメンの感謝祭の開催報告であり、お酒のイベントでもないため対象外である。"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-5bdc9826bde5",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-5bdc9826bde5",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 鉄道企画とクリスマスを楽しむ家族向けのホテルイベントで、お酒が主題のイベントではない。"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-7afa4f512f23",
+    "action": "update",
+    "changedFields": [
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（organizer）"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-7afa4f512f23",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ファッションブランドのホリデー商品展開とフリーペーパー配布の告知であり、お酒のイベントではないため。"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-1dd8ce3c7a14",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: AIとサイバーセキュリティに関するセミナーやシンポジウムへの講演登壇の告知であり、お酒のイベントではないため掲載対象外である。"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-d16376af07ba",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree）"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-d16376af07ba",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 一般参加できる今後開催のイベントだが、ラーメン居酒屋で行うDJ・音楽イベントで、お酒が主役のイベントではないため。"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-73e477427c9b",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.prefecture, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-2deb26948da2",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-2deb26948da2",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-12T15:24:23.870Z",
+    "collection": "events",
+    "id": "evt-b2fd0f6c24d8",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.address, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-12T22:39:12.662Z",
+    "collection": "events",
+    "id": "evt-06b3c18b8061",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-12T22:39:12.662Z",
+    "collection": "events",
+    "id": "evt-1892a297c9ca",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-12T22:39:12.662Z",
+    "collection": "events",
+    "id": "evt-9626c672bd13",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-12T22:39:12.662Z",
+    "collection": "events",
+    "id": "evt-4f6b21a90dfd",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-13T22:28:11.295Z",
+    "collection": "events",
+    "id": "evt-fee705d5f43d",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-13T22:28:11.295Z",
+    "collection": "events",
+    "id": "evt-61c8ddea27fd",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-13T22:28:11.295Z",
+    "collection": "events",
+    "id": "evt-440a68a88c86",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-13T22:28:11.295Z",
+    "collection": "events",
+    "id": "evt-1430bae27ade",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-0b71d2b43de7",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, venue.address, venue.city）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-0b71d2b43de7",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 2026年11月3日にすでに開催されたイベントの開催報告記事で、これから開催されるイベントではないため。"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-bfcc5407f7ba",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.prefecture, venue.city）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-bfcc5407f7ba",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 飲食店関係者向けに開かれ、すでに終了したセミナーの開催報告であるため。"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-0d7cfe3e0f95",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.city）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-0d7cfe3e0f95",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 11月3日にすでに開催された川崎ヌーボー解禁イベントの開催報告記事であり、これから開催されるイベントではないため。"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-0d9d6f9fab1e",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.prefecture, venue.city, price, isFree）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-0d9d6f9fab1e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: すでに開催されたイベントの当日の様子を伝える開催報告の記事であり、これから開催されるイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-6c3f6f8d0fb9",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "isFree"
+    ],
+    "note": "auto-review: 出典から入力（venue.city, isFree）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-6c3f6f8d0fb9",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 開催中のイベントを伝えるニュース記事であり、会期（11月8日まで）もすでに終わっているため掲載対象外である。"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-9b30746b3dba",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, organizer）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-9b30746b3dba",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 一般向けではなく両市の関係者約100人が参加したビジネスマッチングイベントであり、すでに開催済みの報告記事であるため。"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-588b6e3f6afb",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.prefecture, venue.city, price, isFree）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-588b6e3f6afb",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: すでに開催されたまつりの様子と来場者数を伝える開催報告の記事であり、これから開催されるイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-22ca3ec425fd",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-22ca3ec425fd",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 飲み放題は付くが、競輪・麻雀・オートレースのトークショーやレース予想が中心で、お酒を主題としたイベントではない。"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-6c02dce482ee",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, organizer）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-6c02dce482ee",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ジュエリーブランドの30周年を記念したアパレル店舗での販売・来店イベントであり、お酒のイベントではないため対象外とした。"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-5257c33c05f3",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-5257c33c05f3",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 企業・団体向けにパブリックアフェアーズを個別に相談するオンライン相談会で、お酒のイベントではない。"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-f9f28c1adc61",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-10d4d6b2ecd5",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.address, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-ac3bb0eb0053",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.prefecture）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-ac3bb0eb0053",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-a0cdc55f7717",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-a0cdc55f7717",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-e6827e6f8077",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-972e8ce7a350",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.prefecture, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-972e8ce7a350",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-f54c7285e405",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-f54c7285e405",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 政策提言をテーマにしたオンラインのビジネスセミナーで、お酒に関するイベントではないため。"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-0007ecfa8fc5",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, venue.address, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-0007ecfa8fc5",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-f1aebf065746",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: エヌビディアCEOの辞任と過去の来日時の密着映像を伝えるニュース記事であり、一般参加できるこれからのお酒のイベントではない。"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-58ec6b246a0d",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-58ec6b246a0d",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-b6c8b5d7d4b6",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, venue.address, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-b6c8b5d7d4b6",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-7bbae91ed669",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "price",
+      "isFree"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.city, price, isFree）"
+  },
+  {
+    "at": "2026-11-14T12:55:38.655Z",
+    "collection": "events",
+    "id": "evt-3e0f1b889a7f",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-14T21:11:20.402Z",
+    "collection": "events",
+    "id": "evt-78facb6cb4ef",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-14T21:11:20.402Z",
+    "collection": "events",
+    "id": "evt-5e32e2e6b003",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-14T21:11:20.402Z",
+    "collection": "events",
+    "id": "evt-10d4d6b2ecd5",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-14T21:11:20.402Z",
+    "collection": "events",
+    "id": "evt-7bbae91ed669",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-15T21:30:39.146Z",
+    "collection": "events",
+    "id": "evt-f2c18bdd338a",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-15T21:30:39.146Z",
+    "collection": "events",
+    "id": "evt-73e477427c9b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-15T21:30:39.146Z",
+    "collection": "events",
+    "id": "evt-3e0f1b889a7f",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-6950aff4a0b1",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-269d52de5298",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-e145de323f47",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-e3f5350dc19b",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-c2c820480cbc",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-f2140e715987",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-2e65bc4bd0bd",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-21b5640ef79e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-9ef1ee5720ba",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-19c9b3d6915b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-3f50d29bb3d1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-f5f058f8a25a",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-14cc774776a3",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-e5c97ebfed1b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-9471fa00c866",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-aa1a6365af47",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-3adc2944e2cf",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-c99c5c5d9728",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-ae2c2ee71777",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T00:46:17.440Z",
+    "collection": "events",
+    "id": "evt-6c0a61636229",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T23:48:35.739Z",
+    "collection": "events",
+    "id": "evt-f9f28c1adc61",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T23:48:35.739Z",
+    "collection": "events",
+    "id": "evt-12fac92eefe1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-17T23:48:35.739Z",
+    "collection": "events",
+    "id": "evt-97de988968e5",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-18T23:20:54.997Z",
+    "collection": "events",
+    "id": "evt-0e2075e95555",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-19T23:28:16.942Z",
+    "collection": "events",
+    "id": "evt-b2fd0f6c24d8",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-19T23:28:16.942Z",
+    "collection": "events",
+    "id": "evt-b1b775bf7d48",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 配信60日超で日付不明"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-f333e488ae35",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, venue.address, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-f333e488ae35",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-1d1985104ec6",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 大仙市が体験型観光コンテンツを市ホームページで発信する取り組みを紹介する記事であり、特定の日時に開催されるお酒のイベントの告知ではない。"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-97732511fb41",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: キリンビールが下北沢駅構内で交通広告を掲出するという告知であり、一般の人が参加できるお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-b41d9a813847",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.prefecture, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-b41d9a813847",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 旅館の宿泊者限定のサウナイベントで、飲み放題は付くもののお酒が主題のイベントではないため掲載対象外と判断した。"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-759d806e64e8",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 本文の中心は大学祭限定のオリジナルビールの開発と販売告知であり、お酒が主役の一般向けイベントではなく新商品の紹介にあたるため。"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-e9fc5a6982a3",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-e9fc5a6982a3",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-a118c03eff1d",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.address, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-a118c03eff1d",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-b9605d03536b",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.city, price, isFree, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-b9605d03536b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: テクノロジー体験やワークショップが中心の地域フェスで、ビール販売は飲食ブースの一部にとどまり、お酒のイベントではないため。"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-b4271ad38750",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.city, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-b4271ad38750",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 市内飲食店の一品に投票する市民参加型のグルメイベントで、お酒が主役のイベントではないため対象外とした。"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-9a9cbaa81608",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-0cd489b4f29b",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-0cd489b4f29b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 居酒屋「トロ壱 天神西通り店」の新規開業と開業記念の割引企画を告知するもので、一般参加型のお酒のイベントではない。"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-986a1ca6cec9",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.prefecture, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-986a1ca6cec9",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-6b0d0dfe1650",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-6b0d0dfe1650",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: HUBでビールを囲む交流イベントだが、参加者が研究者やライフサイエンス分野の関係者に限られ、一般の人は参加できないため。"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-7bbbbc45b430",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.prefecture, venue.city, price, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-7bbbbc45b430",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-a78fc7b449d6",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.prefecture, venue.city, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-a78fc7b449d6",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 全国の魚介料理を味わう魚介グルメフェスで、ハイボールの販売やワインの試飲はあるものの、お酒が主役のイベントではないため。"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-7f5ae6a86cff",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-7f5ae6a86cff",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-3fafc8019d39",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-1fe4342e9f9f",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-7ea743e7a925",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.city, price, isFree）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-a664f668e20d",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-a664f668e20d",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 2026年11月14日にすでに開催された「新山口えきまえ博」の開催報告記事で、これから開催されるイベントの告知ではないため対象外とする。"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-8a57c7d30049",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, venue.city）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-8a57c7d30049",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 2026年11月15日に開催済みのイベントの報告記事で、これから開催されるイベントではないため。"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-6955976a03ad",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-6955976a03ad",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: カラオケ店の飲み放題コースの割引キャンペーン告知であり、一般の人が参加するお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-f18c59477efc",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-f18c59477efc",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 上場企業の経営陣と個人投資家が対話するIRイベントで、交流会でお酒が出るものの、お酒そのものを楽しむイベントではないため対象外とする。"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-5ec5dffa0402",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-5ec5dffa0402",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 居酒屋が期間限定で提供するおでん食べ放題プランであり、飲食店のキャンペーン・メニュー企画にあたるため、お酒のイベントには該当しない。"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-c93580e7331d",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-20T15:30:32.034Z",
+    "collection": "events",
+    "id": "evt-c93580e7331d",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: BtoB営業・マーケティング担当者向けのビジネス交流会で、乾杯はあるもののお酒を主題とした一般向けのイベントではないため。"
+  },
+  {
+    "at": "2026-11-20T15:37:52.949Z",
+    "collection": "events",
+    "id": "evt-f333e488ae35",
+    "action": "pending",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "公開済みの evt-b6c8b5d7d4b6 と同一イベントのため承認待ちに戻した（重複候補に登録、自動統合はしない）"
+  },
+  {
+    "at": "2026-11-20T15:37:52.949Z",
+    "collection": "events",
+    "id": "evt-7f5ae6a86cff",
+    "action": "pending",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "公開済みの evt-0007ecfa8fc5 と同一イベントのため承認待ちに戻した（重複候補に登録、自動統合はしない）"
+  },
+  {
+    "at": "2026-11-20T15:37:52.949Z",
+    "collection": "events",
+    "id": "evt-e9fc5a6982a3",
+    "action": "pending",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "公開済みの evt-a0cdc55f7717 と同一イベントのため承認待ちに戻した（重複候補に登録、自動統合はしない）"
+  },
+  {
+    "at": "2026-11-20T19:30:59.432Z",
+    "collection": "events",
+    "id": "evt-a1612dc36e06",
+    "action": "merge",
+    "changedFields": [
+      "imageUrl",
+      "sourceIds",
+      "updatedAt"
+    ],
+    "note": "統合して削除: evt-80f71f7efb43（福生蔵開き）"
+  },
+  {
+    "at": "2026-11-20T19:30:59.432Z",
+    "collection": "events",
+    "id": "evt-a1612dc36e06",
+    "action": "merge",
+    "changedFields": [
+      "sourceIds"
+    ],
+    "note": "統合して削除: evt-240797640b76（第5回福生蔵開き）"
+  },
+  {
+    "at": "2026-11-20T19:30:59.432Z",
+    "collection": "events",
+    "id": "evt-3235d466c229",
+    "action": "merge",
+    "changedFields": [
+      "sourceIds",
+      "updatedAt"
+    ],
+    "note": "統合して削除: evt-514e3b59566b（ホヤぼーやとハロウィンパーティ in 宝）"
+  },
+  {
+    "at": "2026-11-20T19:30:59.432Z",
+    "collection": "events",
+    "id": "evt-98100a7cb2a9",
+    "action": "merge",
+    "changedFields": [
+      "genres",
+      "eventTypes",
+      "organizer",
+      "sourceIds",
+      "articleIds",
+      "updatedAt"
+    ],
+    "note": "統合して削除: evt-06d5f79b9fe5（ダイヤゲート池袋夜市～つながる行きつけ～）"
+  },
+  {
+    "at": "2026-11-20T23:02:22.235Z",
+    "collection": "events",
+    "id": "evt-bc916474eca1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-20T23:02:22.235Z",
+    "collection": "events",
+    "id": "evt-21b02c75e339",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-20T23:02:22.235Z",
+    "collection": "events",
+    "id": "evt-8213ac5d8ffe",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-21T00:26:14.960Z",
+    "collection": "events",
+    "id": "evt-b6c8b5d7d4b6",
+    "action": "merge",
+    "changedFields": [
+      "sourceIds",
+      "updatedAt"
+    ],
+    "note": "統合して削除: evt-f333e488ae35（忠孝酒造 第25回秋祭り）"
+  },
+  {
+    "at": "2026-11-21T00:26:14.960Z",
+    "collection": "events",
+    "id": "evt-0007ecfa8fc5",
+    "action": "merge",
+    "changedFields": [
+      "genres",
+      "eventTypes",
+      "sourceIds",
+      "updatedAt"
+    ],
+    "note": "統合して削除: evt-7f5ae6a86cff（雲海酒造 綾蔵 蔵まつり 2026）"
+  },
+  {
+    "at": "2026-11-21T00:26:14.960Z",
+    "collection": "events",
+    "id": "evt-a0cdc55f7717",
+    "action": "merge",
+    "changedFields": [
+      "officialUrl",
+      "sourceIds",
+      "updatedAt"
+    ],
+    "note": "統合して削除: evt-e9fc5a6982a3（地の酒・地の味 まいもん祭り in 新橋）"
+  },
+  {
+    "at": "2026-11-21T22:06:35.704Z",
+    "collection": "events",
+    "id": "evt-9eb535fa4f02",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-21T22:06:35.704Z",
+    "collection": "events",
+    "id": "evt-cd5425feabac",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-21T22:06:35.704Z",
+    "collection": "events",
+    "id": "evt-be7fa77f444b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-21T22:06:35.704Z",
+    "collection": "events",
+    "id": "evt-921ae8150674",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-22T22:22:45.965Z",
+    "collection": "events",
+    "id": "evt-ab7481882ee2",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-22T22:22:45.965Z",
+    "collection": "events",
+    "id": "evt-1fe4342e9f9f",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-22T22:22:45.965Z",
+    "collection": "events",
+    "id": "evt-8d4c352568d6",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-22T22:22:45.965Z",
+    "collection": "events",
+    "id": "evt-3e812f10ec16",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-22T22:22:45.965Z",
+    "collection": "events",
+    "id": "evt-3de9cd6f6347",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-22T22:22:45.965Z",
+    "collection": "events",
+    "id": "evt-89996caee079",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-24T03:14:20.253Z",
+    "collection": "events",
+    "id": "evt-761728e77b78",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-24T03:14:20.253Z",
+    "collection": "events",
+    "id": "evt-3fafc8019d39",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-24T03:14:20.253Z",
+    "collection": "events",
+    "id": "evt-7ea743e7a925",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-24T03:14:20.253Z",
+    "collection": "events",
+    "id": "evt-21c346240b07",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-24T03:14:20.253Z",
+    "collection": "events",
+    "id": "evt-5d639116452a",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-24T03:14:20.253Z",
+    "collection": "events",
+    "id": "evt-9eaf1aa02113",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-25T01:20:05.135Z",
+    "collection": "events",
+    "id": "evt-98f1f6f57492",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-25T01:20:05.135Z",
+    "collection": "events",
+    "id": "evt-9eab9b3a6e32",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-b09784846224",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, organizer）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-b09784846224",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 東京都が11月16日に開催したアルコール問題啓発イベントの開催報告であり、すでに終了しているうえ、お酒を楽しむイベントでもないため。"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-de0c074ac33c",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-de0c074ac33c",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 「開催」「にぎわう」とあり、すでに終わったイベントの開催報告記事であるため。"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-d9d90f2a9f05",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, venue.address, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-d9d90f2a9f05",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 11月14日にすでに開催された蔵開きの様子を伝える開催報告記事であるため、これから開催されるイベントには当たらない。"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-0a62c3135423",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.prefecture）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-0a62c3135423",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 銀座のワインショップで行われたボージョレ・ヌーボー解禁イベントの様子を伝える報道記事で、これから参加者を募集するイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-51719f500ff1",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.prefecture, venue.city, price, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-51719f500ff1",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-ee74848aea56",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-ee74848aea56",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 開催終了"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-e15c214676cc",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.city, price, isFree, reservationRequired, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-e15c214676cc",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-200d93439214",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "price",
+      "reservationRequired"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, venue.address, venue.prefecture, venue.city, price, reservationRequired）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-200d93439214",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 開催終了"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-e6720f26bb59",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-e6720f26bb59",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: AIセキュリティをテーマにした企業向けのビジネスセミナーであり、カクテルレセプションはあるもののお酒を主題としたイベントではないため。"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-10fe5a2c9511",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-f750bf78910c",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, venue.prefecture, venue.city）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-f750bf78910c",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 開催終了"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-7ce3113086a9",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, venue.prefecture, venue.city）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-7ce3113086a9",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 11月19日に始まったボージョレ・ヌーボー風呂と当日の試飲会の様子を伝える開催報告記事であり、これから参加できるイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-50108f8a7595",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "reservationRequired"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.city, reservationRequired）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-50108f8a7595",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-502f1b00427e",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, organizer）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-502f1b00427e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 2026年11月6・7日にすでに開催されたウイスキーフェスティバルの開催報告記事であり、これから開催されるイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-cae1c4f82aa1",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-cae1c4f82aa1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 開催終了"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-a9a201f65adb",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.prefecture, venue.city）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-64129b5ba20f",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.prefecture, venue.city）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-64129b5ba20f",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 開催終了"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-0ad5bedf2a76",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-0ad5bedf2a76",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: アルコールチェックシステムの新機能を紹介する企業向けウェビナーであり、お酒を楽しむイベントではない。"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-9f6598399ad8",
+    "action": "update",
+    "changedFields": [
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.city）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-9f6598399ad8",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 11月9日にすでに開かれた野口英世生誕150年記念トークイベントの開催報告で、これから開催されるお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-716e07a8a7c8",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-716e07a8a7c8",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 2026年11月22日にすでに開催されたファン交流イベントの様子を伝える開催報告記事であり、これから開催されるイベントではない。"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-53c2d2a2b641",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.address, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-25T09:17:00.121Z",
+    "collection": "events",
+    "id": "evt-53c2d2a2b641",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-79f3cb10ba23",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-c812ef93e5fa",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-23aeef9461c3",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-e67af5086781",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-bb554988cf8c",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-d5e1894b28e6",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-13c2cf6e47ca",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-993c9d6d032b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-11d1c743b0d5",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-df7ec8a76d2f",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-451b2fad2365",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-43e923a7421e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-7db6edf159f1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-93f086529257",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-afc87be4e9c9",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-6822c538a2ed",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-26T00:57:30.579Z",
+    "collection": "events",
+    "id": "evt-b1849ff3242e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-c3e8bff4ba9c",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-e376810af523",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-4bea8ee4979a",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-0d24b8112860",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-029ba1a081a3",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-7f9206d43819",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-cca4d1dd86f8",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-0cefb5a8920c",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-e4dd621b82f3",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-4b62763e1df2",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-e0445cf0c97b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-2808a5690d47",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-d9d5523cec3b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-b9ad4d4c6251",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-1a51127c579b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-21087afa3b13",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-6e891eae88d6",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-e9b62218cffe",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-9d31d8654639",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-0f6fee0e50bf",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-404cab0b224f",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-f4304b9002ee",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T01:03:31.428Z",
+    "collection": "events",
+    "id": "evt-abd612c5fb73",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-9dd6bd1cdaf8",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-6d933e1557a9",
+    "action": "update",
+    "changedFields": [
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-6d933e1557a9",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: アイスクリームとあたたかい料理を楽しむ催事で、ドリンクもノンアルコールのモクテルやコーヒーに限られ、お酒のイベントではないため対象外とした。"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-6b601e25ecf1",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-6b601e25ecf1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 焼肉店の新規オープンと開店記念のドリンク割引キャンペーンの告知であり、一般参加型のお酒のイベントではない。"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-e099327d1ac0",
+    "action": "update",
+    "changedFields": [
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-e099327d1ac0",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 飲食店レビューの投稿でギフトカードがもらえるWeb上のキャンペーンであり、お酒のイベントではないため。"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-1f3ea19e75f8",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-1f3ea19e75f8",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 冬季限定で営業する牡蠣小屋の期間限定店舗のオープン告知であり、お酒が主役の参加型イベントではないため。"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-11ef85d35e91",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-11ef85d35e91",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 11月23日にすでに開催された学生向けイベントの開催報告記事であり、これから一般の人が参加できるイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-8e610f738d99",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.city, price, isFree）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-616477ad5250",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-e61e79596d71",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.prefecture, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-e61e79596d71",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-87bee6702d92",
+    "action": "update",
+    "changedFields": [
+      "isFree"
+    ],
+    "note": "auto-review: 出典から入力（isFree）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-87bee6702d92",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: すでに大阪で開催された純烈リーダーらのトークイベントの開催報告であり、お酒のイベントでもないため掲載対象外である。"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-bfb5695c560c",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.address, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-5c773b1b8df8",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-5c773b1b8df8",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-6d6d6076e4ea",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.prefecture, organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-6d6d6076e4ea",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 有機野菜やハーブティーを扱うオーガニックマルシェであり、お酒を楽しむイベントではないため対象外とした。"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-62deb6d6da99",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.prefecture, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-62deb6d6da99",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-a8b02b9b00e1",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-a8b02b9b00e1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 居酒屋1店舗の開業1周年を記念したドリンク割引キャンペーンであり、フェスや試飲会のような一般参加型のお酒のイベントではない。"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-d6921a7ff7cf",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-d6921a7ff7cf",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 居酒屋の新店舗オープンに合わせた生ビール1円の記念キャンペーンで、一般向けのお酒のイベントではなく店舗開業の販促であるため。"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-2db4c99345c2",
+    "action": "update",
+    "changedFields": [
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（venue.name）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-2db4c99345c2",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 2026年8月にすでに開催されたイベントへの協力を報告する開催報告のリリースである。"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-c65e941b20bb",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-45e650e2803d",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-eebd720817b9",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.prefecture, venue.city）"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-eebd720817b9",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-11-27T09:38:08.812Z",
+    "collection": "events",
+    "id": "evt-bf85b35bc00a",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-27T10:09:28.905Z",
+    "collection": "events",
+    "id": "evt-c65e941b20bb",
+    "action": "merge",
+    "changedFields": [
+      "genres",
+      "eventTypes",
+      "sourceIds",
+      "updatedAt"
+    ],
+    "note": "統合して削除: evt-45e650e2803d（今日は、ローストビーフにしよう。～ごちそうを、もっと身近に。～）"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-6dc5e4fc088b",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-35cc0c3b9596",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-1ae07de5b5b6",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-ee85e64fd0a9",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-ca1751614015",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-51dcc82a3a80",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-f7c75d474ba8",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-7cb94945f44f",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-4c4e262f2608",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-23024db945d4",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-fd3597b8ade8",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-4aa84e915774",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-dea63c2d9272",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-9e41e2c63a63",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 配信60日超で日付不明"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-371ada2ee990",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-0a259282c760",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-19f975623780",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-92b6fa21f360",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-657813adbe51",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-456c9bed99c8",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-820d0b14fd37",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-b5a80ed0c215",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T00:28:40.959Z",
+    "collection": "events",
+    "id": "evt-ceae22a7f981",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T22:45:11.152Z",
+    "collection": "events",
+    "id": "evt-9dd6bd1cdaf8",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T22:45:11.152Z",
+    "collection": "events",
+    "id": "evt-8e610f738d99",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T22:45:11.152Z",
+    "collection": "events",
+    "id": "evt-bfb5695c560c",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T22:45:11.152Z",
+    "collection": "events",
+    "id": "evt-1338128bff71",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T22:45:11.152Z",
+    "collection": "events",
+    "id": "evt-f7c06c0ab9f7",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-28T22:45:11.152Z",
+    "collection": "events",
+    "id": "evt-a476207980b4",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-29T23:03:37.647Z",
+    "collection": "events",
+    "id": "evt-6b20c93961b6",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-11-29T23:03:37.647Z",
+    "collection": "events",
+    "id": "evt-bf85b35bc00a",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-29T23:03:37.647Z",
+    "collection": "events",
+    "id": "evt-986b0b1b76d2",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-29T23:03:37.647Z",
+    "collection": "events",
+    "id": "evt-d7aa5036a8cc",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-29T23:03:37.647Z",
+    "collection": "events",
+    "id": "evt-deee3df90885",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-29T23:03:37.647Z",
+    "collection": "events",
+    "id": "evt-0255f88b5caa",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-29T23:03:37.647Z",
+    "collection": "events",
+    "id": "evt-b62f9c502ff3",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-f6848cfea3b9",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-a9d5bd315161",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-a9d5bd315161",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 空港のクリスマス装飾展示が中心のイベントで、併設マーケットでベルギービールを扱うものの、お酒を主題としたイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-a29071a4c061",
+    "action": "update",
+    "changedFields": [
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-a29071a4c061",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 公園で家族向けに開くスポーツ体験やクラフトのイベントで、キッチンカーにビールの出店はあるものの、お酒が主役のイベントではない。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-27923befe98e",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-27923befe98e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: タンゴ歌手が主演する声劇の舞台公演で、お酒を楽しむイベントではないため対象外とした。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-5014a5069603",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-5014a5069603",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 2026年11月24日にすでに開催されたローンチイベントの体験レポートであり、これから一般の人が参加できるイベントの告知ではない。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-211ee7a85519",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-211ee7a85519",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ゲームバーでのコラボカクテル提供と注文特典のガチャを告知するコラボキャンペーンであり、一般参加型のお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-6649cd9e782d",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-6649cd9e782d",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 居酒屋の新店舗開業とオープン記念の割引キャンペーンの告知であり、一般参加型のお酒のイベントではない。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-e5224be4c17d",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-e5224be4c17d",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 環境問題の発信をテーマにしたカンファレンスで、氷結の事例紹介はあるものの、お酒を楽しむイベントではない。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-18d04455e32e",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-18d04455e32e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: アプリ上のライブ配信で泡盛やウイスキーを特別価格で販売するライブコマース（オンライン販売企画）であり、一般の人が参加して楽しむ試飲会やフェスなどのお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-48213fd04c4c",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, price, isFree, reservationRequired, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-48213fd04c4c",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ホテルでのトラブル時に使う英会話を学ぶオンラインセミナーで、お酒のイベントではないため対象外である。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-38f3581eb93f",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.address, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-38f3581eb93f",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 酒ガチャを実機で購入できる期間限定のポップアップストアで、試飲や催しを伴うイベントではなく物販の出店にあたるため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-d6fad7b30460",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-d6fad7b30460",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: JAF会員限定のイベントで、参加者の募集はすでに終了しており、本リリースは報道関係者向けの取材案内であるため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-58f09bbfcc3e",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.address, venue.city, price, isFree, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-58f09bbfcc3e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 地球にやさしい暮らしを紹介する見本市で、クラフトビールはグルメの一部にすぎず、お酒が主役のイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-9317d0324663",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, price, isFree）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-6589d25bab9c",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 法人向けオリジナルクラフトビール制作サービスの提供開始を告知するもので、一般の人が参加できるイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-9f8eba33b9e1",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-9f8eba33b9e1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: クラフトビールの飲み放題は付くものの、法人役員以上に参加を限定した経営者向けのビジネス交流会であり、一般の人が参加できるお酒が主題のイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-be8d00e7cce0",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, venue.prefecture, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-be8d00e7cce0",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 11月26日に東京都内ですでに開催された販売促進イベントを伝える開催報告の記事であり、これから参加できるイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-ae03b0a1ada1",
+    "action": "update",
+    "changedFields": [
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-ae03b0a1ada1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 飲食店2店舗で期間限定の肉料理とワインの特別メニューを提供するという案内であり、一般参加型のイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-f05910740058",
+    "action": "update",
+    "changedFields": [
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-f05910740058",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 南与野の商業施設で開かれる一般向けのクリスマスマーケットで、お酒の提供は内容に挙げられておらず、クラフトビールに関する記述はタップルームの開業告知にとどまるため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-7abc580bf6f1",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-7abc580bf6f1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: クラフトビールバーが開業7周年に合わせてスポーツバー営業を始めるという店舗の営業形態の告知であり、日時の決まった参加型イベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-40c18e64c330",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-40c18e64c330",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ホテルレストランの期間限定ビュッフェ（メニュー企画）であり、お酒が主役の一般参加型イベントではないため。"
   }
 ]

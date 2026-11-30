@@ -136,5 +136,302 @@
       "same_start_date"
     ],
     "detectedAt": "2026-11-06T22:01:04.660Z"
+  },
+  {
+    "eventId": "evt-684ad274673d",
+    "candidateEventId": "evt-93b81fb65ee7",
+    "score": 0.36,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-11-10T00:37:13.792Z"
+  },
+  {
+    "eventId": "evt-d43340cb31e1",
+    "candidateEventId": "evt-0d305470b1d1",
+    "score": 0.5,
+    "reasons": [
+      "same_start_date",
+      "same_prefecture"
+    ],
+    "detectedAt": "2026-11-10T22:13:23.253Z"
+  },
+  {
+    "eventId": "evt-1430bae27ade",
+    "candidateEventId": "evt-8b793b3d50b2",
+    "score": 0.34,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-11-13T22:28:11.295Z"
+  },
+  {
+    "eventId": "evt-a118c03eff1d",
+    "candidateEventId": "evt-c61810932a00",
+    "score": 0.62,
+    "reasons": [
+      "similar_title",
+      "same_prefecture"
+    ],
+    "detectedAt": "2026-11-17T00:46:17.440Z"
+  },
+  {
+    "eventId": "evt-3f50d29bb3d1",
+    "candidateEventId": "evt-9ef1ee5720ba",
+    "score": 0.33,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-11-17T00:46:17.440Z"
+  },
+  {
+    "eventId": "evt-f5f058f8a25a",
+    "candidateEventId": "evt-684ad274673d",
+    "score": 0.53,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-11-17T00:46:17.440Z"
+  },
+  {
+    "eventId": "evt-aa1a6365af47",
+    "candidateEventId": "evt-bde238d35658",
+    "score": 0.3,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-11-17T00:46:17.440Z"
+  },
+  {
+    "eventId": "evt-3adc2944e2cf",
+    "candidateEventId": "evt-9ef1ee5720ba",
+    "score": 0.48,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-11-17T00:46:17.440Z"
+  },
+  {
+    "eventId": "evt-c99c5c5d9728",
+    "candidateEventId": "evt-bde238d35658",
+    "score": 0.6,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-11-17T00:46:17.440Z"
+  },
+  {
+    "eventId": "evt-c99c5c5d9728",
+    "candidateEventId": "evt-9ef1ee5720ba",
+    "score": 0.44,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-11-17T00:46:17.440Z"
+  },
+  {
+    "eventId": "evt-c99c5c5d9728",
+    "candidateEventId": "evt-3adc2944e2cf",
+    "score": 0.34,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-11-17T00:46:17.440Z"
+  },
+  {
+    "eventId": "evt-502f1b00427e",
+    "candidateEventId": "evt-ac3bb0eb0053",
+    "score": 0.67,
+    "reasons": [
+      "similar_title",
+      "same_prefecture"
+    ],
+    "detectedAt": "2026-11-19T23:28:16.942Z"
+  },
+  {
+    "eventId": "evt-5d639116452a",
+    "candidateEventId": "evt-21c346240b07",
+    "score": 1,
+    "reasons": [
+      "similar_title",
+      "same_start_date"
+    ],
+    "detectedAt": "2026-11-22T22:22:45.965Z"
+  },
+  {
+    "eventId": "evt-a29071a4c061",
+    "candidateEventId": "evt-faaea86bf0f2",
+    "score": 0.31,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-11-26T00:57:30.579Z"
+  },
+  {
+    "eventId": "evt-986b0b1b76d2",
+    "candidateEventId": "evt-bf85b35bc00a",
+    "score": 0.33,
+    "reasons": [
+      "same_start_date",
+      "same_prefecture"
+    ],
+    "detectedAt": "2026-11-26T00:57:30.579Z"
+  },
+  {
+    "eventId": "evt-451b2fad2365",
+    "candidateEventId": "evt-82517aecb9bc",
+    "score": 0.56,
+    "reasons": [
+      "same_start_date",
+      "same_prefecture"
+    ],
+    "detectedAt": "2026-11-26T00:57:30.579Z"
+  },
+  {
+    "eventId": "evt-43e923a7421e",
+    "candidateEventId": "evt-70f72afb0203",
+    "score": 0.31,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-11-26T00:57:30.579Z"
+  },
+  {
+    "eventId": "evt-93f086529257",
+    "candidateEventId": "evt-9ef1ee5720ba",
+    "score": 0.9,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-11-26T00:57:30.579Z"
+  },
+  {
+    "eventId": "evt-38f3581eb93f",
+    "candidateEventId": "evt-79f3cb10ba23",
+    "score": 0.87,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-11-27T01:03:31.428Z"
+  },
+  {
+    "eventId": "evt-2808a5690d47",
+    "candidateEventId": "evt-82517aecb9bc",
+    "score": 0.73,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-11-27T01:03:31.428Z"
+  },
+  {
+    "eventId": "evt-1a51127c579b",
+    "candidateEventId": "evt-2808a5690d47",
+    "score": 0.58,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-11-27T01:03:31.428Z"
+  },
+  {
+    "eventId": "evt-6e891eae88d6",
+    "candidateEventId": "evt-c4465401c2c9",
+    "score": 0.83,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-11-27T01:03:31.428Z"
+  },
+  {
+    "eventId": "evt-9d31d8654639",
+    "candidateEventId": "evt-c4465401c2c9",
+    "score": 0.7,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-11-27T01:03:31.428Z"
+  },
+  {
+    "eventId": "evt-9d31d8654639",
+    "candidateEventId": "evt-6e891eae88d6",
+    "score": 0.68,
+    "reasons": [
+      "similar_title",
+      "same_start_date"
+    ],
+    "detectedAt": "2026-11-27T01:03:31.428Z"
+  },
+  {
+    "eventId": "evt-35cc0c3b9596",
+    "candidateEventId": "evt-211ee7a85519",
+    "score": 0.61,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-11-27T01:03:31.428Z"
+  },
+  {
+    "eventId": "evt-ee85e64fd0a9",
+    "candidateEventId": "evt-be7fa77f444b",
+    "score": 0.56,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-11-28T00:28:40.959Z"
+  },
+  {
+    "eventId": "evt-4c4e262f2608",
+    "candidateEventId": "evt-4bea8ee4979a",
+    "score": 0.67,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-11-28T00:28:40.959Z"
+  },
+  {
+    "eventId": "evt-831485d3ab36",
+    "candidateEventId": "evt-df86c5467a38",
+    "score": 0.6,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-11-28T00:28:40.959Z"
+  },
+  {
+    "eventId": "evt-456c9bed99c8",
+    "candidateEventId": "evt-4e4fc04d3182",
+    "score": 0.89,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-11-28T00:28:40.959Z"
+  },
+  {
+    "eventId": "evt-b8da7e098456",
+    "candidateEventId": "evt-a1ce237d7d5c",
+    "score": 0.63,
+    "reasons": [
+      "similar_title",
+      "same_prefecture"
+    ],
+    "detectedAt": "2026-11-28T00:28:40.959Z"
+  },
+  {
+    "eventId": "evt-b8da7e098456",
+    "candidateEventId": "evt-31b8fa9d74a1",
+    "score": 0.63,
+    "reasons": [
+      "similar_title",
+      "same_prefecture"
+    ],
+    "detectedAt": "2026-11-28T00:28:40.959Z"
+  },
+  {
+    "eventId": "evt-9ae9ce150570",
+    "candidateEventId": "evt-18d04455e32e",
+    "score": 0.67,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-11-28T22:45:11.152Z"
   }
 ]

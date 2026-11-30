@@ -953,5 +953,2217 @@
     ],
     "todo": [],
     "rejected": []
+  },
+  {
+    "eventId": "evt-c2357b8868c6",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "hidden",
+    "reason": "2026年11月7日〜8日に開催されたイベントの開催報告記事で、本日（2026年11月12日）時点ですでに終了しているため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.city"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-4db5ff1719f4",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "hidden",
+    "reason": "高アルコールビール「麦のワイン」2種の新商品発売の告知であり、直営タップルームでの飲み比べも通常営業内のメニュー紹介にとどまるため、一般参加型のイベントではない。",
+    "filled": [],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-9b777a2ed405",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "published",
+    "reason": "一般来場者が楽しめるクラフトビールと三島甘藷のイベントで、配信日以降の2026年11月14日・15日に開催されるため。",
+    "filled": [
+      "title",
+      "description",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-9c2d63450d00",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "published",
+    "reason": "ヱビスのブルワリーで12月に一般来場者向けに開かれる「福ヱビス」発売記念の特別展示イベントであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-3544ccde8403",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "published",
+    "reason": "これから開催される一般参加型のまちなかイベントで、フード・ストリートでクラフトビールやワインが楽しめるため掲載対象と判断した。",
+    "filled": [
+      "title",
+      "description",
+      "venue.city"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-d3cd41051c88",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "hidden",
+    "reason": "セキュリティ担当者向けの招待制ビジネス交流会で、お酒が主題のイベントではないため対象外とする。",
+    "filled": [
+      "venue.address",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "officialUrl",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-076dcae46765",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "hidden",
+    "reason": "Jリーグの試合に合わせたスタジアムイベントで、ライブや観戦が中心であり、クラフトビールの販売は付帯企画の一部にすぎずお酒のイベントとはいえないため。",
+    "filled": [
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-0b308cfdd891",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "hidden",
+    "reason": "恵比寿ガーデンプレイスのイルミネーションとクリスマスイベントが主体であり、ホットワインなどの飲食販売は付随的で、お酒が主役のイベントではないため。",
+    "filled": [
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-faaea86bf0f2",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "hidden",
+    "reason": "水族館での観光キャラクターのステージや展示が中心で、クラフトビールは物販にとどまり、お酒が主役のイベントではないため。",
+    "filled": [
+      "venue.name",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-8671edb9c658",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "hidden",
+    "reason": "一般参加できるこれから開催のイベントだが、肉料理が主役の食の祭典であり、お酒のイベントではない。",
+    "filled": [
+      "venue.city",
+      "price",
+      "isFree",
+      "officialUrl",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-42ed0401468d",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "published",
+    "reason": "一般受付で参加者を募集し、2026年12月20日にバーでCHILL GREENのドリンクを提供する、これから開催される有料の参加型イベントである。",
+    "filled": [
+      "title",
+      "description",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-834d88bcc03b",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "hidden",
+    "reason": "開催終了",
+    "filled": [
+      "title",
+      "description",
+      "venue.address",
+      "venue.city",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-82517aecb9bc",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "published",
+    "reason": "2026年11月15日に表参道で開かれる、一般来場者向けのクラフトビールフェスの開催告知であるため。",
+    "filled": [
+      "title",
+      "description",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-a961b76d45ac",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "pending",
+    "reason": "神戸布引ハーブ園で2026年12月28日まで開催中のドイツビールとワインのイベントで、一般の来園者が参加できるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.city",
+      "officialUrl",
+      "organizer"
+    ],
+    "todo": [
+      "開催日"
+    ],
+    "rejected": [
+      "startDate"
+    ]
+  },
+  {
+    "eventId": "evt-916780f5aa43",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "hidden",
+    "reason": "トンネル熟成日本酒の蔵出しイベントはすでに開催済みで、本文は来場者数などを伝える開催報告である。",
+    "filled": [
+      "venue.name",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-d43340cb31e1",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "hidden",
+    "reason": "開催終了",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-1900b9f42b31",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "published",
+    "reason": "2026年11月15日に開催予定で、一般の人が当日チケットを買って鳥取県内14蔵の燗酒を飲み比べられる日本酒イベントのため。",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.prefecture",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-f2c18bdd338a",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "pending",
+    "reason": "一般の人が参加できるお酒とグルメ、音楽のイベントで、配信日以降の11月15日に開催されるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "organizer"
+    ],
+    "todo": [
+      "都道府県"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-c71f041da3be",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "hidden",
+    "reason": "開催終了",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.name",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-55b493c2b29e",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "pending",
+    "reason": "JR観光列車「あめつち」の車内で山陰の地酒やおつまみを楽しめる土日のイベントで、12月まで実施されるため、これから参加できるお酒のイベントと判断した。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name"
+    ],
+    "todo": [
+      "開催日",
+      "都道府県"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-4b321bebae6a",
+    "reviewedAt": "2026-11-12T15:16:27.849Z",
+    "decision": "published",
+    "reason": "一般の人が無料で入場でき、これから開催される日本酒の屋外イベントであるため。",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-b4fb883356f0",
+    "reviewedAt": "2026-11-12T15:24:23.870Z",
+    "decision": "published",
+    "reason": "一般来場者が3蔵の新酒を角打ちで味わえる、2026年12月5日開催予定の新酒お披露目イベントのため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-48129839563a",
+    "reviewedAt": "2026-11-12T15:24:23.870Z",
+    "decision": "hidden",
+    "reason": "すでに開催されたラーメンの感謝祭の開催報告であり、お酒のイベントでもないため対象外である。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-5bdc9826bde5",
+    "reviewedAt": "2026-11-12T15:24:23.870Z",
+    "decision": "hidden",
+    "reason": "鉄道企画とクリスマスを楽しむ家族向けのホテルイベントで、お酒が主題のイベントではない。",
+    "filled": [
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-7afa4f512f23",
+    "reviewedAt": "2026-11-12T15:24:23.870Z",
+    "decision": "hidden",
+    "reason": "ファッションブランドのホリデー商品展開とフリーペーパー配布の告知であり、お酒のイベントではないため。",
+    "filled": [
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-1dd8ce3c7a14",
+    "reviewedAt": "2026-11-12T15:24:23.870Z",
+    "decision": "hidden",
+    "reason": "AIとサイバーセキュリティに関するセミナーやシンポジウムへの講演登壇の告知であり、お酒のイベントではないため掲載対象外である。",
+    "filled": [],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-d16376af07ba",
+    "reviewedAt": "2026-11-12T15:24:23.870Z",
+    "decision": "hidden",
+    "reason": "一般参加できる今後開催のイベントだが、ラーメン居酒屋で行うDJ・音楽イベントで、お酒が主役のイベントではないため。",
+    "filled": [
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-73e477427c9b",
+    "reviewedAt": "2026-11-12T15:24:23.870Z",
+    "decision": "pending",
+    "reason": "11月15日に開催予定の、一般の人がパスを持って酒販店や飲食店を巡れる食べ飲み歩きイベントであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.prefecture",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [
+      "会場"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-2deb26948da2",
+    "reviewedAt": "2026-11-12T15:24:23.870Z",
+    "decision": "published",
+    "reason": "一般来場者が県産酒や料理を楽しめるイベントで、配信日以降の11月14・15日に開催予定である。",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-b2fd0f6c24d8",
+    "reviewedAt": "2026-11-12T15:24:23.870Z",
+    "decision": "pending",
+    "reason": "浜松市肴町で11月17〜19日に開かれる、一般の人が参加できる飲み歩きイベントのため。",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.address",
+      "venue.city",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [
+      "会場"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-0b71d2b43de7",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "hidden",
+    "reason": "2026年11月3日にすでに開催されたイベントの開催報告記事で、これから開催されるイベントではないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.address",
+      "venue.city"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-bfcc5407f7ba",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "hidden",
+    "reason": "飲食店関係者向けに開かれ、すでに終了したセミナーの開催報告であるため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.prefecture",
+      "venue.city"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-0d7cfe3e0f95",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "hidden",
+    "reason": "11月3日にすでに開催された川崎ヌーボー解禁イベントの開催報告記事であり、これから開催されるイベントではないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.city"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-0d9d6f9fab1e",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "hidden",
+    "reason": "すでに開催されたイベントの当日の様子を伝える開催報告の記事であり、これから開催されるイベントの告知ではないため。",
+    "filled": [
+      "venue.name",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-6c3f6f8d0fb9",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "hidden",
+    "reason": "開催中のイベントを伝えるニュース記事であり、会期（11月8日まで）もすでに終わっているため掲載対象外である。",
+    "filled": [
+      "venue.city",
+      "isFree"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-9b30746b3dba",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "hidden",
+    "reason": "一般向けではなく両市の関係者約100人が参加したビジネスマッチングイベントであり、すでに開催済みの報告記事であるため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-588b6e3f6afb",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "hidden",
+    "reason": "すでに開催されたまつりの様子と来場者数を伝える開催報告の記事であり、これから開催されるイベントの告知ではないため。",
+    "filled": [
+      "venue.name",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-22ca3ec425fd",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "hidden",
+    "reason": "飲み放題は付くが、競輪・麻雀・オートレースのトークショーやレース予想が中心で、お酒を主題としたイベントではない。",
+    "filled": [
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-6c02dce482ee",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "hidden",
+    "reason": "ジュエリーブランドの30周年を記念したアパレル店舗での販売・来店イベントであり、お酒のイベントではないため対象外とした。",
+    "filled": [
+      "venue.name",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-5257c33c05f3",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "hidden",
+    "reason": "企業・団体向けにパブリックアフェアーズを個別に相談するオンライン相談会で、お酒のイベントではない。",
+    "filled": [
+      "venue.name",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-f9f28c1adc61",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "pending",
+    "reason": "長野駅周辺の31店を専用チケットで飲み歩く一般参加型のイベントで、記事配信時点で11月17日まで開催中のため、残りの期間に参加できる。",
+    "filled": [
+      "title",
+      "description",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [
+      "会場",
+      "開催日が出典と異なる"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-10d4d6b2ecd5",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "pending",
+    "reason": "発売前の「デュワーズ12年 ハイボール缶」を20歳以上の一般客が無料で試飲できる屋外イベントで、本日（11月14日）まで開催中のため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.address",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [
+      "開催日が過去"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-ac3bb0eb0053",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "published",
+    "reason": "直輸入のチェコビールやチェコワインを楽しめる、一般向けの文化イベントで、配信日以降の12月に開催されるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.prefecture"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-a0cdc55f7717",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "published",
+    "reason": "鳥取県の酒蔵・ブルワリーが参加し、一般の人が参加費を払ってこれから参加できるフリードリンク形式の試飲イベントであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-e6827e6f8077",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "pending",
+    "reason": "一般の来場者がハイボール缶を試飲できる試飲イベントで、配信日時点では14日まで開催中のため掲載対象とする。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [
+      "開催日が出典と異なる"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-972e8ce7a350",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "published",
+    "reason": "区内のブルワリーや飲食店がクラフトビールを提供する、11月21日開催予定の一般参加型マルシェであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-f54c7285e405",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "hidden",
+    "reason": "政策提言をテーマにしたオンラインのビジネスセミナーで、お酒に関するイベントではないため。",
+    "filled": [
+      "venue.name",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-0007ecfa8fc5",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "published",
+    "reason": "雲海酒造の蔵元で11月21～23日に開かれる、一般の人が焼酎やグルメを楽しめるこれからの祭りのため。",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-f1aebf065746",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "hidden",
+    "reason": "エヌビディアCEOの辞任と過去の来日時の密着映像を伝えるニュース記事であり、一般参加できるこれからのお酒のイベントではない。",
+    "filled": [],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-58ec6b246a0d",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "published",
+    "reason": "12月5日に開催予定で、一般の人が無料で参加できる伏見の清酒の利き酒イベントであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-b6c8b5d7d4b6",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "published",
+    "reason": "泡盛メーカーが蔵で開く年1回の秋祭りで、一般来場者向けに泡盛の振る舞いや限定販売を行う、これから開催されるイベントのため。",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-7bbae91ed669",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "pending",
+    "reason": "岩手町中心部で11月14日に初めて開かれる、チケットを買えば誰でも飲食店をはしごして楽しめる飲み歩きイベントであるため。",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.city",
+      "price",
+      "isFree"
+    ],
+    "todo": [
+      "会場",
+      "都道府県"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-3e0f1b889a7f",
+    "reviewedAt": "2026-11-14T12:55:38.655Z",
+    "decision": "pending",
+    "reason": "これから開催される映画祭で、酒蔵で地酒を飲みながら楽しむマサラ上映やバーでの上映会もあり、一般の人が参加できるお酒の楽しめるイベントであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [
+      "会場"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-f333e488ae35",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "pending",
+    "reason": "泡盛の無料振る舞いや限定古酒の販売、抽選会などがある酒造の秋祭りで、2026年11月21・22日に一般向けに開かれる予定のため。",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [
+      "重複候補"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-1d1985104ec6",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "大仙市が体験型観光コンテンツを市ホームページで発信する取り組みを紹介する記事であり、特定の日時に開催されるお酒のイベントの告知ではない。",
+    "filled": [],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-97732511fb41",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "キリンビールが下北沢駅構内で交通広告を掲出するという告知であり、一般の人が参加できるお酒のイベントではないため。",
+    "filled": [],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-b41d9a813847",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "旅館の宿泊者限定のサウナイベントで、飲み放題は付くもののお酒が主題のイベントではないため掲載対象外と判断した。",
+    "filled": [
+      "venue.name",
+      "venue.prefecture",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-759d806e64e8",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "本文の中心は大学祭限定のオリジナルビールの開発と販売告知であり、お酒が主役の一般向けイベントではなく新商品の紹介にあたるため。",
+    "filled": [],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-e9fc5a6982a3",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "pending",
+    "reason": "鳥取の酒蔵が集まり、一般参加者が地酒を飲み比べできる、これから開催されるイベントのため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [
+      "重複候補"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-a118c03eff1d",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "published",
+    "reason": "一般来場者が入場無料で参加でき、2026年11月26日から開催されるクラフトビールの参加型イベントであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.address",
+      "venue.city",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-b9605d03536b",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "テクノロジー体験やワークショップが中心の地域フェスで、ビール販売は飲食ブースの一部にとどまり、お酒のイベントではないため。",
+    "filled": [
+      "venue.name",
+      "venue.city",
+      "price",
+      "isFree",
+      "officialUrl",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-b4271ad38750",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "市内飲食店の一品に投票する市民参加型のグルメイベントで、お酒が主役のイベントではないため対象外とした。",
+    "filled": [
+      "venue.city",
+      "officialUrl",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-9a9cbaa81608",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "pending",
+    "reason": "2027年4月に沖縄・瀬長島で開かれる、一般の人がチケットを買って参加できる音楽とビールのフェスティバルのため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [
+      "開催日が出典と異なる",
+      "開催日が過去"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-0cd489b4f29b",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "居酒屋「トロ壱 天神西通り店」の新規開業と開業記念の割引企画を告知するもので、一般参加型のお酒のイベントではない。",
+    "filled": [
+      "venue.name",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-986a1ca6cec9",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "published",
+    "reason": "一般の人が無料で入場でき、これから開催されるクラフトビールや日本酒、ワインの屋外フェスである。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-6b0d0dfe1650",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "HUBでビールを囲む交流イベントだが、参加者が研究者やライフサイエンス分野の関係者に限られ、一般の人は参加できないため。",
+    "filled": [
+      "venue.name",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-7bbbbc45b430",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "published",
+    "reason": "一般客がベルギービールやグルメを楽しめる、これから開催されるビールイベントであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": [
+      "officialUrl"
+    ]
+  },
+  {
+    "eventId": "evt-a78fc7b449d6",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "全国の魚介料理を味わう魚介グルメフェスで、ハイボールの販売やワインの試飲はあるものの、お酒が主役のイベントではないため。",
+    "filled": [
+      "venue.name",
+      "venue.prefecture",
+      "venue.city",
+      "officialUrl",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-7f5ae6a86cff",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "pending",
+    "reason": "雲海酒造が芋焼酎の新酒の時期に合わせて一般向けに開く蔵まつりで、配信日以降の11月21日から23日に開催されるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [
+      "重複候補"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-3fafc8019d39",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "pending",
+    "reason": "一般来場者が全国の日本酒約24種類を飲み比べできる、これから開催される日本酒イベントのため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "organizer"
+    ],
+    "todo": [
+      "都道府県"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-1fe4342e9f9f",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "pending",
+    "reason": "紅乙女耳納蒸留所でこれから開かれる秋の蔵びらきで、入場無料で一般の人が参加できるお酒のイベントのため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.city",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [
+      "都道府県"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-7ea743e7a925",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "pending",
+    "reason": "一般の人が来場できるワイナリーの収穫祭で、配信日時点でこれから開催される新酒解禁のお酒イベントであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.city",
+      "price",
+      "isFree"
+    ],
+    "todo": [
+      "都道府県"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-a664f668e20d",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "2026年11月14日にすでに開催された「新山口えきまえ博」の開催報告記事で、これから開催されるイベントの告知ではないため対象外とする。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-8a57c7d30049",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "2026年11月15日に開催済みのイベントの報告記事で、これから開催されるイベントではないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.city"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-6955976a03ad",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "カラオケ店の飲み放題コースの割引キャンペーン告知であり、一般の人が参加するお酒のイベントではないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.name",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-f18c59477efc",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "上場企業の経営陣と個人投資家が対話するIRイベントで、交流会でお酒が出るものの、お酒そのものを楽しむイベントではないため対象外とする。",
+    "filled": [
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-5ec5dffa0402",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "居酒屋が期間限定で提供するおでん食べ放題プランであり、飲食店のキャンペーン・メニュー企画にあたるため、お酒のイベントには該当しない。",
+    "filled": [
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-c93580e7331d",
+    "reviewedAt": "2026-11-20T15:30:32.034Z",
+    "decision": "hidden",
+    "reason": "BtoB営業・マーケティング担当者向けのビジネス交流会で、乾杯はあるもののお酒を主題とした一般向けのイベントではないため。",
+    "filled": [
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-b09784846224",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "東京都が11月16日に開催したアルコール問題啓発イベントの開催報告であり、すでに終了しているうえ、お酒を楽しむイベントでもないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-de0c074ac33c",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "「開催」「にぎわう」とあり、すでに終わったイベントの開催報告記事であるため。",
+    "filled": [
+      "venue.name",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-d9d90f2a9f05",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "11月14日にすでに開催された蔵開きの様子を伝える開催報告記事であるため、これから開催されるイベントには当たらない。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.address",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-0a62c3135423",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "銀座のワインショップで行われたボージョレ・ヌーボー解禁イベントの様子を伝える報道記事で、これから参加者を募集するイベントの告知ではないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.prefecture"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-51719f500ff1",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "published",
+    "reason": "一般客が参加できる来年1月開催の食のフェスで、地元の日本酒やクラフトビールも提供されるため、これから開催されるお酒を楽しめるイベントと判断した。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-ee74848aea56",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "開催終了",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.name",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-e15c214676cc",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "published",
+    "reason": "一般来場者が入場券を購入して参加でき、2027年3月に開催予定のワイン試飲会であるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "officialUrl",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-200d93439214",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "開催終了",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "reservationRequired"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-e6720f26bb59",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "AIセキュリティをテーマにした企業向けのビジネスセミナーであり、カクテルレセプションはあるもののお酒を主題としたイベントではないため。",
+    "filled": [
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-10fe5a2c9511",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "pending",
+    "reason": "箱根小涌園ユネッサンで一般の来場者がワイン風呂とボージョレ・ヌーボーの試飲を楽しむイベントで、配信時点では23日まで開催中だったため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name"
+    ],
+    "todo": [
+      "開催日",
+      "都道府県"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-f750bf78910c",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "開催終了",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.prefecture",
+      "venue.city"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-7ce3113086a9",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "11月19日に始まったボージョレ・ヌーボー風呂と当日の試飲会の様子を伝える開催報告記事であり、これから参加できるイベントの告知ではないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.prefecture",
+      "venue.city"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-50108f8a7595",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "published",
+    "reason": "一般の人が予約して参加できる、これから開催されるどぶろくと郷土料理のイベントであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.city",
+      "reservationRequired"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-502f1b00427e",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "2026年11月6・7日にすでに開催されたウイスキーフェスティバルの開催報告記事であり、これから開催されるイベントの告知ではないため。",
+    "filled": [
+      "venue.name",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": [
+      "startDate"
+    ]
+  },
+  {
+    "eventId": "evt-cae1c4f82aa1",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "開催終了",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-a9a201f65adb",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "pending",
+    "reason": "アミュプラザ長崎で一般客がグラス単位でワインを楽しめる開催中の試飲・販売イベントで、配信時点では会期中だったため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.prefecture",
+      "venue.city"
+    ],
+    "todo": [
+      "開催日"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-64129b5ba20f",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "開催終了",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.prefecture",
+      "venue.city"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-0ad5bedf2a76",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "アルコールチェックシステムの新機能を紹介する企業向けウェビナーであり、お酒を楽しむイベントではない。",
+    "filled": [
+      "venue.name",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-9f6598399ad8",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "11月9日にすでに開かれた野口英世生誕150年記念トークイベントの開催報告で、これから開催されるお酒のイベントではないため。",
+    "filled": [
+      "venue.name",
+      "venue.city"
+    ],
+    "todo": [],
+    "rejected": [
+      "startDate"
+    ]
+  },
+  {
+    "eventId": "evt-716e07a8a7c8",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "hidden",
+    "reason": "2026年11月22日にすでに開催されたファン交流イベントの様子を伝える開催報告記事であり、これから開催されるイベントではない。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.name"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-53c2d2a2b641",
+    "reviewedAt": "2026-11-25T09:17:00.121Z",
+    "decision": "published",
+    "reason": "J2リーグの試合会場に霧島焼酎やクラフトビール、限定カクテルを提供する特設ブースが出店し、一般の来場者が参加できる今後開催のスポンサーマッチであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-9dd6bd1cdaf8",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "pending",
+    "reason": "近江八幡で一般向けに開催される、地酒をテーマにした入場無料のフェスで、開催日は配信日より後である。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.city",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [
+      "都道府県"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-6d933e1557a9",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "hidden",
+    "reason": "アイスクリームとあたたかい料理を楽しむ催事で、ドリンクもノンアルコールのモクテルやコーヒーに限られ、お酒のイベントではないため対象外とした。",
+    "filled": [
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-6b601e25ecf1",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "hidden",
+    "reason": "焼肉店の新規オープンと開店記念のドリンク割引キャンペーンの告知であり、一般参加型のお酒のイベントではない。",
+    "filled": [
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-e099327d1ac0",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "hidden",
+    "reason": "飲食店レビューの投稿でギフトカードがもらえるWeb上のキャンペーンであり、お酒のイベントではないため。",
+    "filled": [
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-1f3ea19e75f8",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "hidden",
+    "reason": "冬季限定で営業する牡蠣小屋の期間限定店舗のオープン告知であり、お酒が主役の参加型イベントではないため。",
+    "filled": [
+      "venue.name",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-11ef85d35e91",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "hidden",
+    "reason": "11月23日にすでに開催された学生向けイベントの開催報告記事であり、これから一般の人が参加できるイベントの告知ではないため。",
+    "filled": [
+      "venue.name",
+      "venue.address",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-8e610f738d99",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "pending",
+    "reason": "一般来場者が地元ワインを楽しめる屋外ワインイベントで、配信日以降の11月27日・28日に開催されるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.city",
+      "price",
+      "isFree"
+    ],
+    "todo": [
+      "都道府県"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-616477ad5250",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "pending",
+    "reason": "高田馬場・西早稲田の飲食店11店舗でワインを飲み歩く周遊イベントで、12月20日まで開催中のため一般の人がこれから参加できる。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [
+      "開催日"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-e61e79596d71",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "published",
+    "reason": "東映太秦映画村で2026年12月12日・13日に開かれる、一般向けで日本酒飲み放題付きの券もある大人限定の夜祭りであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-87bee6702d92",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "hidden",
+    "reason": "すでに大阪で開催された純烈リーダーらのトークイベントの開催報告であり、お酒のイベントでもないため掲載対象外である。",
+    "filled": [
+      "isFree"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-bfb5695c560c",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "pending",
+    "reason": "一般の人が無料で入場でき、オーストリアワインの試飲販売を行う、これから開催されるマーケットイベントであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.address",
+      "venue.city",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [
+      "開催日が過去"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-5c773b1b8df8",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "published",
+    "reason": "一般の人が予約・抽選で参加できる、これから開催されるワインのメーカーズディナーであるため。",
+    "filled": [
+      "title",
+      "description",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-6d6d6076e4ea",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "hidden",
+    "reason": "有機野菜やハーブティーを扱うオーガニックマルシェであり、お酒を楽しむイベントではないため対象外とした。",
+    "filled": [
+      "venue.name",
+      "venue.prefecture",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-62deb6d6da99",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "published",
+    "reason": "一般参加者を募集し、2026年12月13日に運行される、山形ワインを楽しむ貸切列車の旅行企画であるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.prefecture",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-a8b02b9b00e1",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "hidden",
+    "reason": "居酒屋1店舗の開業1周年を記念したドリンク割引キャンペーンであり、フェスや試飲会のような一般参加型のお酒のイベントではない。",
+    "filled": [
+      "venue.name",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-d6921a7ff7cf",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "hidden",
+    "reason": "居酒屋の新店舗オープンに合わせた生ビール1円の記念キャンペーンで、一般向けのお酒のイベントではなく店舗開業の販促であるため。",
+    "filled": [
+      "venue.name",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-2db4c99345c2",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "hidden",
+    "reason": "2026年8月にすでに開催されたイベントへの協力を報告する開催報告のリリースである。",
+    "filled": [
+      "venue.name"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-c65e941b20bb",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "pending",
+    "reason": "一般の人が来場でき、夜の部ではソムリエの田崎真也氏が薦めるワインやビールなどとローストビーフの組み合わせを楽しめる、これから開催される期間限定イベントであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [
+      "重複候補"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-45e650e2803d",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "pending",
+    "reason": "一般客が来場でき、夜の部ではソムリエ田崎真也氏が薦めるワインやビールなどとローストビーフのペアリングを楽しめる、これから開催される期間限定イベントであるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [
+      "重複候補"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-eebd720817b9",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "published",
+    "reason": "新商品の発売を記念して、一般客が来店して飲食やライブを楽しめるバーイベントを、配信日以降の11月28日に開催するため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-bf85b35bc00a",
+    "reviewedAt": "2026-11-27T09:38:08.812Z",
+    "decision": "pending",
+    "reason": "これから開催される一般来場可能なフェスで、クラフトビールを楽しめる企画を含むため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [
+      "重複候補"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-f6848cfea3b9",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "pending",
+    "reason": "20歳以上の一般客が参加できる、2026年12月開催予定の日本酒飲み放題イベントのため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.city",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [
+      "重複候補"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-a9d5bd315161",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "空港のクリスマス装飾展示が中心のイベントで、併設マーケットでベルギービールを扱うものの、お酒を主題としたイベントではないため。",
+    "filled": [
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": [
+      "startDate"
+    ]
+  },
+  {
+    "eventId": "evt-a29071a4c061",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "公園で家族向けに開くスポーツ体験やクラフトのイベントで、キッチンカーにビールの出店はあるものの、お酒が主役のイベントではない。",
+    "filled": [
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-27923befe98e",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "タンゴ歌手が主演する声劇の舞台公演で、お酒を楽しむイベントではないため対象外とした。",
+    "filled": [
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-5014a5069603",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "2026年11月24日にすでに開催されたローンチイベントの体験レポートであり、これから一般の人が参加できるイベントの告知ではない。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.name",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-211ee7a85519",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "ゲームバーでのコラボカクテル提供と注文特典のガチャを告知するコラボキャンペーンであり、一般参加型のお酒のイベントではないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.name",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-6649cd9e782d",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "居酒屋の新店舗開業とオープン記念の割引キャンペーンの告知であり、一般参加型のお酒のイベントではない。",
+    "filled": [
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-e5224be4c17d",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "環境問題の発信をテーマにしたカンファレンスで、氷結の事例紹介はあるものの、お酒を楽しむイベントではない。",
+    "filled": [
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-18d04455e32e",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "アプリ上のライブ配信で泡盛やウイスキーを特別価格で販売するライブコマース（オンライン販売企画）であり、一般の人が参加して楽しむ試飲会やフェスなどのお酒のイベントではないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-48213fd04c4c",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "ホテルでのトラブル時に使う英会話を学ぶオンラインセミナーで、お酒のイベントではないため対象外である。",
+    "filled": [
+      "venue.name",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "officialUrl",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-38f3581eb93f",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "酒ガチャを実機で購入できる期間限定のポップアップストアで、試飲や催しを伴うイベントではなく物販の出店にあたるため。",
+    "filled": [
+      "venue.address",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-d6fad7b30460",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "JAF会員限定のイベントで、参加者の募集はすでに終了しており、本リリースは報道関係者向けの取材案内であるため。",
+    "filled": [
+      "venue.name",
+      "venue.address",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-58f09bbfcc3e",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "地球にやさしい暮らしを紹介する見本市で、クラフトビールはグルメの一部にすぎず、お酒が主役のイベントではないため。",
+    "filled": [
+      "venue.address",
+      "venue.city",
+      "price",
+      "isFree",
+      "officialUrl",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-9317d0324663",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "pending",
+    "reason": "石川酒造で開催予定の日本酒とビールの量り売りイベントの告知で、入場無料で誰でも参加できるため。",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "price",
+      "isFree"
+    ],
+    "todo": [
+      "開催日が出典と異なる"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-6589d25bab9c",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "法人向けオリジナルクラフトビール制作サービスの提供開始を告知するもので、一般の人が参加できるイベントではないため。",
+    "filled": [],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-9f8eba33b9e1",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "クラフトビールの飲み放題は付くものの、法人役員以上に参加を限定した経営者向けのビジネス交流会であり、一般の人が参加できるお酒が主題のイベントではないため。",
+    "filled": [
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-be8d00e7cce0",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "11月26日に東京都内ですでに開催された販売促進イベントを伝える開催報告の記事であり、これから参加できるイベントではないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.prefecture",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-ae03b0a1ada1",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "飲食店2店舗で期間限定の肉料理とワインの特別メニューを提供するという案内であり、一般参加型のイベントではないため。",
+    "filled": [
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-f05910740058",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "南与野の商業施設で開かれる一般向けのクリスマスマーケットで、お酒の提供は内容に挙げられておらず、クラフトビールに関する記述はタップルームの開業告知にとどまるため。",
+    "filled": [
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-7abc580bf6f1",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "クラフトビールバーが開業7周年に合わせてスポーツバー営業を始めるという店舗の営業形態の告知であり、日時の決まった参加型イベントではないため。",
+    "filled": [
+      "venue.name",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-40c18e64c330",
+    "reviewedAt": "2026-11-30T01:56:55.096Z",
+    "decision": "hidden",
+    "reason": "ホテルレストランの期間限定ビュッフェ（メニュー企画）であり、お酒が主役の一般参加型イベントではないため。",
+    "filled": [
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
   }
 ]

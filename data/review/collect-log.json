@@ -1585,5 +1585,971 @@
     },
     "validationErrors": [],
     "written": true
+  },
+  {
+    "startedAt": "2026-11-10T00:33:04.541Z",
+    "finishedAt": "2026-11-10T00:37:43.927Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "ok",
+        "items": 30,
+        "message": "検索ヒット596件 / 未取得549件 / 候補391件 / 詳細取得30件 / 次回へ繰越361件"
+      },
+      {
+        "id": "ceek_news",
+        "status": "error",
+        "items": 0,
+        "message": "HTTP 500: https://news.ceek.jp/search.cgi?q=%E9%85%92%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88&feed=1"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 230,
+      "irrelevant": 200,
+      "duplicateUrl": 0,
+      "added": 30,
+      "needsReview": 23,
+      "autoPublished": 2,
+      "duplicateCandidates": 1,
+      "autoHidden": 15,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 9
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-10T22:08:52.684Z",
+    "finishedAt": "2026-11-10T22:13:23.351Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://natalie.mu/comic/news/697345: HTTP 405: https://natalie.mu/comic/news/697345 / 詳細取得失敗 https://www.fashion-press.net/news/153142: robots.txtで禁止されているため取得しません: https://www.fashion-press.net/news/153142 / 詳細取得失敗 https://www.rbbtoday.com/article/2026/11/10/255638.html: アクセス制限 (HTTP 403) のため中止: https://www.rbbtoday.com/article/2026/11/10/255638.html / 詳細取得失敗 https://ubenippo.co.jp/2026/11/10/7823859/: robots.txtで禁止されているため取得しません: https://ubenippo.co.jp/2026/11/10/7823859/ / 詳細取得26件 / 失敗4件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 283,
+      "duplicateUrl": 0,
+      "added": 17,
+      "needsReview": 16,
+      "autoPublished": 1,
+      "duplicateCandidates": 1,
+      "autoHidden": 2,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 0
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-11T23:18:05.023Z",
+    "finishedAt": "2026-11-11T23:22:36.498Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://natalie.mu/music/news/697547: HTTP 405: https://natalie.mu/music/news/697547 / 詳細取得失敗 http://spice.eplus.jp/articles/350267: アクセス制限 (HTTP 403) のため中止: http://spice.eplus.jp/articles/350267 / 詳細取得失敗 https://tetsudo-ch.com/13044162.html: アクセス制限 (HTTP 403) のため中止: https://tetsudo-ch.com/13044162.html / 詳細取得失敗 https://natalie.mu/eiga/news/697466: HTTP 405: https://natalie.mu/eiga/news/697466 / 詳細取得失敗 https://www.fashion-press.net/news/153142: robots.txtで禁止されているため取得しません: https://www.fashion-press.net/news/153142 / 詳細取得25件 / 失敗5件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 283,
+      "duplicateUrl": 9,
+      "added": 8,
+      "needsReview": 8,
+      "autoPublished": 0,
+      "duplicateCandidates": 0,
+      "autoHidden": 1,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 1
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-12T22:34:50.039Z",
+    "finishedAt": "2026-11-12T22:39:21.489Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://www.kanaloco.jp/news/life/article-1320003.html: HTTP 307: https://www.kanaloco.jp/news/life/article-1320003.html / 詳細取得失敗 https://tetsudo-ch.com/13044608.html: アクセス制限 (HTTP 403) のため中止: https://tetsudo-ch.com/13044608.html / 詳細取得失敗 https://ubenippo.co.jp/2026/11/12/7832244/: robots.txtで禁止されているため取得しません: https://ubenippo.co.jp/2026/11/12/7832244/ / 詳細取得失敗 https://natalie.mu/music/news/697547: HTTP 405: https://natalie.mu/music/news/697547 / 詳細取得失敗 http://spice.eplus.jp/articles/350267: アクセス制限 (HTTP 403) のため中止: http://spice.eplus.jp/articles/350267 / 詳細取得25件 / 失敗5件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 282,
+      "duplicateUrl": 5,
+      "added": 13,
+      "needsReview": 8,
+      "autoPublished": 2,
+      "duplicateCandidates": 0,
+      "autoHidden": 2,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 2
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-13T22:23:38.203Z",
+    "finishedAt": "2026-11-13T22:28:17.455Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://www.kochinews.co.jp/article/detail/1062769: アクセス制限 (HTTP 403) のため中止: https://www.kochinews.co.jp/article/detail/1062769 / 詳細取得29件 / 失敗1件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 281,
+      "duplicateUrl": 8,
+      "added": 11,
+      "needsReview": 10,
+      "autoPublished": 1,
+      "duplicateCandidates": 1,
+      "autoHidden": 3,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 1
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-14T21:06:51.320Z",
+    "finishedAt": "2026-11-14T21:11:20.452Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://www.gamer.ne.jp/news/202611140004/: アクセス制限 (HTTP 403) のため中止: https://www.gamer.ne.jp/news/202611140004/ / 詳細取得29件 / 失敗1件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 287,
+      "duplicateUrl": 11,
+      "added": 2,
+      "needsReview": 2,
+      "autoPublished": 0,
+      "duplicateCandidates": 0,
+      "autoHidden": 4,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 0
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-15T21:28:40.106Z",
+    "finishedAt": "2026-11-15T21:30:39.177Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "error",
+        "items": 0,
+        "message": "The operation was aborted due to timeout"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 200,
+      "irrelevant": 199,
+      "duplicateUrl": 1,
+      "added": 0,
+      "needsReview": 0,
+      "autoPublished": 0,
+      "duplicateCandidates": 0,
+      "autoHidden": 3,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 0
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-17T00:39:16.462Z",
+    "finishedAt": "2026-11-17T00:46:46.846Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "ok",
+        "items": 30,
+        "message": "検索ヒット596件 / 未取得535件 / 候補360件 / 詳細取得30件 / 次回へ繰越330件"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://natalie.mu/music/news/698288: HTTP 405: https://natalie.mu/music/news/698288 / 詳細取得失敗 https://tetsudo-ch.com/13044896.html: アクセス制限 (HTTP 403) のため中止: https://tetsudo-ch.com/13044896.html / 詳細取得失敗 http://spice.eplus.jp/articles/350147: アクセス制限 (HTTP 403) のため中止: http://spice.eplus.jp/articles/350147 / 詳細取得失敗 https://www.gamer.ne.jp/news/202611160021/: アクセス制限 (HTTP 403) のため中止: https://www.gamer.ne.jp/news/202611160021/ / 詳細取得失敗 https://ubenippo.co.jp/2026/11/16/7852528/: robots.txtで禁止されているため取得しません: https://ubenippo.co.jp/2026/11/16/7852528/ / 詳細取得失敗 https://www.rbbtoday.com/article/2026/11/16/255931.html: アクセス制限 (HTTP 403) のため中止: https://www.rbbtoday.com/article/2026/11/16/255931.html / 詳細取得失敗 https://yama.minato-yamaguchi.co.jp/e-yama/articles/113247: アクセス制限 (HTTP 403) のため中止: https://yama.minato-yamaguchi.co.jp/e-yama/articles/113247 / 詳細取得23件 / 失敗7件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 330,
+      "irrelevant": 287,
+      "duplicateUrl": 3,
+      "added": 40,
+      "needsReview": 28,
+      "autoPublished": 5,
+      "duplicateCandidates": 8,
+      "autoHidden": 15,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 9
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-17T23:44:05.248Z",
+    "finishedAt": "2026-11-17T23:48:41.559Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://www.wwdjapan.com/articles/2554633: アクセス制限 (HTTP 403) のため中止: https://www.wwdjapan.com/articles/2554633 / 詳細取得失敗 https://natalie.mu/music/news/698288: HTTP 405: https://natalie.mu/music/news/698288 / 詳細取得失敗 https://tetsudo-ch.com/13044896.html: アクセス制限 (HTTP 403) のため中止: https://tetsudo-ch.com/13044896.html / 詳細取得失敗 http://spice.eplus.jp/articles/350147: アクセス制限 (HTTP 403) のため中止: http://spice.eplus.jp/articles/350147 / 詳細取得26件 / 失敗4件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 283,
+      "duplicateUrl": 7,
+      "added": 10,
+      "needsReview": 9,
+      "autoPublished": 0,
+      "duplicateCandidates": 0,
+      "autoHidden": 3,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 1
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-18T23:16:27.454Z",
+    "finishedAt": "2026-11-18T23:20:55.077Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://www.viet-jo.com/news/event/261117164900.html: fetch failed / 詳細取得失敗 http://spice.eplus.jp/articles/350458: アクセス制限 (HTTP 403) のため中止: http://spice.eplus.jp/articles/350458 / 詳細取得失敗 https://www.fashion-press.net/news/153534: robots.txtで禁止されているため取得しません: https://www.fashion-press.net/news/153534 / 詳細取得失敗 https://www.rbbtoday.com/article/2026/11/18/256051.html: アクセス制限 (HTTP 403) のため中止: https://www.rbbtoday.com/article/2026/11/18/256051.html / 詳細取得失敗 https://www.gamer.ne.jp/news/202611180013/: アクセス制限 (HTTP 403) のため中止: https://www.gamer.ne.jp/news/202611180013/ / 詳細取得失敗 https://tetsudo-ch.com/13044985.html: アクセス制限 (HTTP 403) のため中止: https://tetsudo-ch.com/13044985.html / 詳細取得24件 / 失敗6件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 285,
+      "duplicateUrl": 6,
+      "added": 9,
+      "needsReview": 8,
+      "autoPublished": 0,
+      "duplicateCandidates": 0,
+      "autoHidden": 1,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 0
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-19T23:23:57.810Z",
+    "finishedAt": "2026-11-19T23:28:17.000Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://www.rbbtoday.com/article/2026/11/19/256171.html: fetch failed / 詳細取得失敗 https://natalie.mu/music/news/698742: HTTP 405: https://natalie.mu/music/news/698742 / 詳細取得28件 / 失敗2件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 288,
+      "duplicateUrl": 5,
+      "added": 7,
+      "needsReview": 7,
+      "autoPublished": 0,
+      "duplicateCandidates": 1,
+      "autoHidden": 2,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 0
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-20T22:57:34.460Z",
+    "finishedAt": "2026-11-20T23:02:22.328Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://www.fashion-press.net/news/153696: robots.txtで禁止されているため取得しません: https://www.fashion-press.net/news/153696 / 詳細取得失敗 https://tetsudo-ch.com/13045278.html: アクセス制限 (HTTP 403) のため中止: https://tetsudo-ch.com/13045278.html / 詳細取得失敗 https://www.wwdjapan.com/articles/2557220: アクセス制限 (HTTP 403) のため中止: https://www.wwdjapan.com/articles/2557220 / 詳細取得失敗 https://www.walkerplus.com/article/1454927/: The operation was aborted due to timeout / 詳細取得26件 / 失敗4件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 284,
+      "duplicateUrl": 6,
+      "added": 10,
+      "needsReview": 10,
+      "autoPublished": 0,
+      "duplicateCandidates": 0,
+      "autoHidden": 3,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 0
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-21T22:02:07.439Z",
+    "finishedAt": "2026-11-21T22:06:35.777Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 281,
+      "duplicateUrl": 13,
+      "added": 6,
+      "needsReview": 5,
+      "autoPublished": 0,
+      "duplicateCandidates": 0,
+      "autoHidden": 4,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 0
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-22T22:18:24.561Z",
+    "finishedAt": "2026-11-22T22:22:46.039Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://www.minpo.jp/articles/-/278198: HTTP 404: https://www.minpo.jp/articles/-/278198 / 詳細取得失敗 https://www.wwdjapan.com/articles/2558437: アクセス制限 (HTTP 403) のため中止: https://www.wwdjapan.com/articles/2558437 / 詳細取得28件 / 失敗2件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 284,
+      "duplicateUrl": 13,
+      "added": 3,
+      "needsReview": 3,
+      "autoPublished": 0,
+      "duplicateCandidates": 1,
+      "autoHidden": 6,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 0
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-24T03:09:49.992Z",
+    "finishedAt": "2026-11-24T03:14:20.319Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://yama.minato-yamaguchi.co.jp/e-yama/articles/113583: アクセス制限 (HTTP 403) のため中止: https://yama.minato-yamaguchi.co.jp/e-yama/articles/113583 / 詳細取得失敗 https://www.rti.org.tw/jp/news?uid=3&pid=1053247: アクセス制限 (HTTP 403) のため中止: https://www.rti.org.tw/jp/news?uid=3&pid=1053247 / 詳細取得失敗 https://www.wwdjapan.com/articles/2558437: アクセス制限 (HTTP 403) のため中止: https://www.wwdjapan.com/articles/2558437 / 詳細取得27件 / 失敗3件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 290,
+      "duplicateUrl": 7,
+      "added": 3,
+      "needsReview": 3,
+      "autoPublished": 0,
+      "duplicateCandidates": 0,
+      "autoHidden": 6,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 0
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-25T01:15:32.474Z",
+    "finishedAt": "2026-11-25T01:20:14.122Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得失敗 https://prtimes.jp/main/html/rd/p/000000005.000183143.html: HTTP 404: https://prtimes.jp/main/html/rd/p/000000005.000183143.html / 詳細取得失敗 https://prtimes.jp/main/html/rd/p/000000001.000195013.html: HTTP 404: https://prtimes.jp/main/html/rd/p/000000001.000195013.html / 詳細取得28件 / 失敗2件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://www.kochinews.co.jp/article/detail/1068900: アクセス制限 (HTTP 403) のため中止: https://www.kochinews.co.jp/article/detail/1068900 / 詳細取得失敗 https://yama.minato-yamaguchi.co.jp/e-yama/articles/113583: アクセス制限 (HTTP 403) のため中止: https://yama.minato-yamaguchi.co.jp/e-yama/articles/113583 / 詳細取得28件 / 失敗2件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 287,
+      "duplicateUrl": 4,
+      "added": 9,
+      "needsReview": 7,
+      "autoPublished": 0,
+      "duplicateCandidates": 0,
+      "autoHidden": 2,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 2
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-26T00:50:29.095Z",
+    "finishedAt": "2026-11-26T00:58:24.859Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "ok",
+        "items": 30,
+        "message": "検索ヒット603件 / 未取得528件 / 候補372件 / 詳細取得30件 / 次回へ繰越342件"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://tetsudo-ch.com/13045594.html: アクセス制限 (HTTP 403) のため中止: https://tetsudo-ch.com/13045594.html / 詳細取得失敗 https://www.kochinews.co.jp/article/detail/1068900: アクセス制限 (HTTP 403) のため中止: https://www.kochinews.co.jp/article/detail/1068900 / 詳細取得失敗 https://yama.minato-yamaguchi.co.jp/e-yama/articles/113583: アクセス制限 (HTTP 403) のため中止: https://yama.minato-yamaguchi.co.jp/e-yama/articles/113583 / 詳細取得失敗 https://www.rti.org.tw/jp/news?uid=3&pid=1053247: アクセス制限 (HTTP 403) のため中止: https://www.rti.org.tw/jp/news?uid=3&pid=1053247 / 詳細取得26件 / 失敗4件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 330,
+      "irrelevant": 291,
+      "duplicateUrl": 5,
+      "added": 34,
+      "needsReview": 24,
+      "autoPublished": 5,
+      "duplicateCandidates": 6,
+      "autoHidden": 12,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 16
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-27T00:56:38.915Z",
+    "finishedAt": "2026-11-27T01:04:01.149Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "ok",
+        "items": 30,
+        "message": "検索ヒット589件 / 未取得490件 / 候補339件 / 詳細取得30件 / 次回へ繰越309件"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://www.gamer.ne.jp/news/202611260051/: アクセス制限 (HTTP 403) のため中止: https://www.gamer.ne.jp/news/202611260051/ / 詳細取得失敗 https://tetsudo-ch.com/13045594.html: アクセス制限 (HTTP 403) のため中止: https://tetsudo-ch.com/13045594.html / 詳細取得失敗 https://www.kochinews.co.jp/article/detail/1068900: アクセス制限 (HTTP 403) のため中止: https://www.kochinews.co.jp/article/detail/1068900 / 詳細取得25件 / 失敗3件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 330,
+      "irrelevant": 291,
+      "duplicateUrl": 1,
+      "added": 38,
+      "needsReview": 30,
+      "autoPublished": 1,
+      "duplicateCandidates": 7,
+      "autoHidden": 22,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 8
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-28T00:21:46.273Z",
+    "finishedAt": "2026-11-28T00:29:10.826Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得28件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "ok",
+        "items": 30,
+        "message": "検索ヒット592件 / 未取得468件 / 候補321件 / 詳細取得30件 / 次回へ繰越291件"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 http://spice.eplus.jp/articles/350750: アクセス制限 (HTTP 403) のため中止: http://spice.eplus.jp/articles/350750 / 詳細取得失敗 https://www.gamer.ne.jp/news/202611260051/: アクセス制限 (HTTP 403) のため中止: https://www.gamer.ne.jp/news/202611260051/ / 詳細取得28件 / 失敗2件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 330,
+      "irrelevant": 295,
+      "duplicateUrl": 2,
+      "added": 33,
+      "needsReview": 25,
+      "autoPublished": 1,
+      "duplicateCandidates": 6,
+      "autoHidden": 22,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 8
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-28T22:40:42.615Z",
+    "finishedAt": "2026-11-28T22:45:15.979Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得失敗 https://prtimes.jp/main/html/rd/p/000000080.000113536.html: HTTP 404: https://prtimes.jp/main/html/rd/p/000000080.000113536.html / 詳細取得29件 / 失敗1件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://www.kochinews.co.jp/article/detail/1070461: アクセス制限 (HTTP 403) のため中止: https://www.kochinews.co.jp/article/detail/1070461 / 詳細取得失敗 http://spice.eplus.jp/articles/350750: アクセス制限 (HTTP 403) のため中止: http://spice.eplus.jp/articles/350750 / 詳細取得失敗 https://www.gamer.ne.jp/news/202611260051/: アクセス制限 (HTTP 403) のため中止: https://www.gamer.ne.jp/news/202611260051/ / 詳細取得27件 / 失敗3件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 289,
+      "duplicateUrl": 5,
+      "added": 6,
+      "needsReview": 6,
+      "autoPublished": 0,
+      "duplicateCandidates": 1,
+      "autoHidden": 6,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 0
+    },
+    "validationErrors": [],
+    "written": true
+  },
+  {
+    "startedAt": "2026-11-29T22:59:15.928Z",
+    "finishedAt": "2026-11-29T23:03:47.023Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 http://spice.eplus.jp/articles/350750: アクセス制限 (HTTP 403) のため中止: http://spice.eplus.jp/articles/350750 / 詳細取得28件 / 失敗1件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 287,
+      "duplicateUrl": 8,
+      "added": 5,
+      "needsReview": 4,
+      "autoPublished": 1,
+      "duplicateCandidates": 0,
+      "autoHidden": 6,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 1
+    },
+    "validationErrors": [],
+    "written": true
   }
 ]
