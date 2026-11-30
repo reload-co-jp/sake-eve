@@ -9957,5 +9957,448 @@
       "publication"
     ],
     "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-f6848cfea3b9",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-a9d5bd315161",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-a9d5bd315161",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 空港のクリスマス装飾展示が中心のイベントで、併設マーケットでベルギービールを扱うものの、お酒を主題としたイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-a29071a4c061",
+    "action": "update",
+    "changedFields": [
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-a29071a4c061",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 公園で家族向けに開くスポーツ体験やクラフトのイベントで、キッチンカーにビールの出店はあるものの、お酒が主役のイベントではない。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-27923befe98e",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-27923befe98e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: タンゴ歌手が主演する声劇の舞台公演で、お酒を楽しむイベントではないため対象外とした。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-5014a5069603",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-5014a5069603",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 2026年11月24日にすでに開催されたローンチイベントの体験レポートであり、これから一般の人が参加できるイベントの告知ではない。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-211ee7a85519",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-211ee7a85519",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ゲームバーでのコラボカクテル提供と注文特典のガチャを告知するコラボキャンペーンであり、一般参加型のお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-6649cd9e782d",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-6649cd9e782d",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 居酒屋の新店舗開業とオープン記念の割引キャンペーンの告知であり、一般参加型のお酒のイベントではない。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-e5224be4c17d",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-e5224be4c17d",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 環境問題の発信をテーマにしたカンファレンスで、氷結の事例紹介はあるものの、お酒を楽しむイベントではない。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-18d04455e32e",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-18d04455e32e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: アプリ上のライブ配信で泡盛やウイスキーを特別価格で販売するライブコマース（オンライン販売企画）であり、一般の人が参加して楽しむ試飲会やフェスなどのお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-48213fd04c4c",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, price, isFree, reservationRequired, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-48213fd04c4c",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ホテルでのトラブル時に使う英会話を学ぶオンラインセミナーで、お酒のイベントではないため対象外である。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-38f3581eb93f",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.address, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-38f3581eb93f",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 酒ガチャを実機で購入できる期間限定のポップアップストアで、試飲や催しを伴うイベントではなく物販の出店にあたるため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-d6fad7b30460",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.city, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-d6fad7b30460",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: JAF会員限定のイベントで、参加者の募集はすでに終了しており、本リリースは報道関係者向けの取材案内であるため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-58f09bbfcc3e",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.address, venue.city, price, isFree, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-58f09bbfcc3e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 地球にやさしい暮らしを紹介する見本市で、クラフトビールはグルメの一部にすぎず、お酒が主役のイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-9317d0324663",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, price, isFree）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-6589d25bab9c",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 法人向けオリジナルクラフトビール制作サービスの提供開始を告知するもので、一般の人が参加できるイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-9f8eba33b9e1",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-9f8eba33b9e1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: クラフトビールの飲み放題は付くものの、法人役員以上に参加を限定した経営者向けのビジネス交流会であり、一般の人が参加できるお酒が主題のイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-be8d00e7cce0",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, venue.prefecture, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-be8d00e7cce0",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 11月26日に東京都内ですでに開催された販売促進イベントを伝える開催報告の記事であり、これから参加できるイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-ae03b0a1ada1",
+    "action": "update",
+    "changedFields": [
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-ae03b0a1ada1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 飲食店2店舗で期間限定の肉料理とワインの特別メニューを提供するという案内であり、一般参加型のイベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-f05910740058",
+    "action": "update",
+    "changedFields": [
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-f05910740058",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 南与野の商業施設で開かれる一般向けのクリスマスマーケットで、お酒の提供は内容に挙げられておらず、クラフトビールに関する記述はタップルームの開業告知にとどまるため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-7abc580bf6f1",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-7abc580bf6f1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: クラフトビールバーが開業7周年に合わせてスポーツバー営業を始めるという店舗の営業形態の告知であり、日時の決まった参加型イベントではないため。"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-40c18e64c330",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-11-30T01:56:55.096Z",
+    "collection": "events",
+    "id": "evt-40c18e64c330",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ホテルレストランの期間限定ビュッフェ（メニュー企画）であり、お酒が主役の一般参加型イベントではないため。"
   }
 ]

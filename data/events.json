@@ -21890,8 +21890,8 @@
   {
     "id": "evt-f6848cfea3b9",
     "slug": "e-f6848cfea3b9",
-    "title": "100万枚の雪吹雪が江戸の夜空を覆う\u000bR-20の日本酒飲み放題のプレミアムイベント\u000b「太秦江戸酒場～雪夜の宴～」開催詳細を解禁",
-    "description": null,
+    "title": "太秦江戸酒場～雪夜の宴～",
+    "description": "江戸の町並みを再現した映画村で、京都の酒蔵の日本酒飲み放題と名店の料理を楽しめる大人限定の夜祭りだ。参加型の忠臣蔵ショーや伝統芸能のステージ、100万枚の雪吹雪の演出も見どころである。",
     "genres": [
       "sake"
     ],
@@ -21904,16 +21904,16 @@
       "name": "太秦映画村",
       "address": "京都市右京区)では",
       "prefecture": "京都府",
-      "city": null,
+      "city": "京都市",
       "latitude": 35.010105,
       "longitude": 135.716248
     },
-    "organizer": null,
+    "organizer": "株式会社東映太秦映画村",
     "officialUrl": "https://eigamura.com/feature/edosakaba2026/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/144842/37/144842-37-8c2a1648f07749d43256754fe3a8bbeb-3000x1728.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "8,500円",
+    "isFree": false,
     "reservationRequired": null,
     "sourceIds": [
       "src-f6848cfea3b9"
@@ -21925,7 +21925,7 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-26T00:57:30.579Z",
-    "updatedAt": "2026-11-26T00:57:30.579Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
@@ -21947,12 +21947,12 @@
     "venue": {
       "name": "第1ターミナル4階 イベントプラザ",
       "address": null,
-      "prefecture": null,
-      "city": null,
+      "prefecture": "愛知県",
+      "city": "常滑市",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "中部国際空港株式会社",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/24522/726/24522-726-390015c0f140a06350f485b5ce1a7e06-1882x1072.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -21969,10 +21969,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-26T00:57:30.579Z",
-    "updatedAt": "2026-11-26T00:57:30.579Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-a29071a4c061",
@@ -21996,13 +21996,13 @@
       "latitude": 35.671951,
       "longitude": 139.808151
     },
-    "organizer": null,
+    "organizer": "Park Community KIBACO",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/153780/10/153780-10-795ddef81e797a696fd7f30ce9e09cba-1080x1350.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "無料",
+    "isFree": true,
+    "reservationRequired": false,
     "sourceIds": [
       "src-a29071a4c061"
     ],
@@ -22013,10 +22013,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-26T00:57:30.579Z",
-    "updatedAt": "2026-11-26T00:57:30.579Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-df7ec8a76d2f",
@@ -22338,19 +22338,19 @@
     "endAt": "2026-12-02T23:59:00+09:00",
     "venue": {
       "name": "マリーコンツェルト",
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "address": "東京都板橋区中板橋18-11",
+      "prefecture": "東京都",
+      "city": "板橋区",
+      "latitude": 35.756432,
+      "longitude": 139.696732
     },
-    "organizer": null,
+    "organizer": "株式会社センテナリア、株式会社ムーンミュージック",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/106076/16/106076-16-6045b2b5621267a7c93638ca71c206f1-1909x2700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "一般7,000円・学生3,000円",
+    "isFree": false,
+    "reservationRequired": true,
     "sourceIds": [
       "src-27923befe98e"
     ],
@@ -22361,10 +22361,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-26T00:57:30.579Z",
-    "updatedAt": "2026-11-26T00:57:30.579Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-afc87be4e9c9",
@@ -22506,17 +22506,17 @@
     "eventTypes": [
       "other"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-11-24T00:00:00+09:00",
+    "endAt": "2026-11-24T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "LONGRAIN TOKYO",
       "address": null,
       "prefecture": null,
       "city": null,
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "Devanom創業者チーム",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/tairyorinabigetahaga/02774147/title-1795583349676.jpeg?exp=10800",
@@ -22529,14 +22529,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-26T00:57:30.579Z",
-    "updatedAt": "2026-11-26T00:57:30.579Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-211ee7a85519",
@@ -22549,17 +22549,17 @@
     "eventTypes": [
       "other"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-11-27T00:00:00+09:00",
+    "endAt": "2026-11-27T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "UKIYO GAME BAR & CAFE",
       "address": "〒100-0006 東京都千代田区有楽町1丁目3-8 3F・4F",
       "prefecture": "東京都",
       "city": "千代田区",
       "latitude": 35.673306,
       "longitude": 139.760727
     },
-    "organizer": null,
+    "organizer": "Ukiyo Studios",
     "officialUrl": "https://www.ukiyostudios.com/ukiyo-game-bar",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/117778/6/117778-6-4f74ed8acc154c537655e8a660ac77a4-1218x1632.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -22572,14 +22572,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-27T01:03:31.428Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-d7aa5036a8cc",
@@ -22640,14 +22640,14 @@
     "startAt": "2026-11-28T00:00:00+09:00",
     "endAt": "2026-12-02T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "name": "もつ焼きばん 大宮店",
+      "address": "埼玉県さいたま市大宮区宮町1丁目70",
+      "prefecture": "埼玉県",
+      "city": "さいたま市大宮区",
+      "latitude": 35.907829,
+      "longitude": 139.625732
     },
-    "organizer": null,
+    "organizer": "株式会社ばんフードサービス",
     "officialUrl": "https://ban-inc.jp/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/176206/3/176206-3-997ce8dccb4ff6c9f4fb9b96d031ac0b-660x370.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -22664,10 +22664,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-27T01:03:31.428Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-e376810af523",
@@ -22726,20 +22726,20 @@
     "startAt": "2026-12-07T00:00:00+09:00",
     "endAt": "2026-12-07T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "name": "上智大学 四谷キャンパス",
+      "address": "東京都千代田区紀尾井町7-1",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "latitude": 35.683189,
+      "longitude": 139.732742
     },
-    "organizer": null,
+    "organizer": "毎日新聞社",
     "officialUrl": "https://www.mainichi.jp/mottainai/event/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/32749/737/32749-737-0fd9ad89562ff0b4054b168965089d25-1200x630.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "無料",
+    "isFree": true,
+    "reservationRequired": true,
     "sourceIds": [
       "src-e5224be4c17d"
     ],
@@ -22750,10 +22750,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-27T01:03:31.428Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-18d04455e32e",
@@ -22768,8 +22768,8 @@
     "eventTypes": [
       "other"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-11-28T00:00:00+09:00",
+    "endAt": "2026-12-04T23:59:00+09:00",
     "venue": {
       "name": null,
       "address": null,
@@ -22778,7 +22778,7 @@
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "17LIVE株式会社",
     "officialUrl": "https://jp.17.live/",
     "ticketUrl": null,
     "imageUrl": null,
@@ -22791,14 +22791,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-27T01:03:31.428Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-48213fd04c4c",
@@ -22815,20 +22815,20 @@
     "startAt": "2026-12-15T00:00:00+09:00",
     "endAt": "2026-12-15T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "オンライン",
       "address": null,
       "prefecture": null,
       "city": null,
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
-    "officialUrl": null,
+    "organizer": "株式会社クリーク･アンド･リバー社",
+    "officialUrl": "https://www.creativevillage.ne.jp/category/crv_event/178712/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/3670/5251/3670-5251-aaf1d023bfcd453e005519899de7ac19-706x397.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "無料",
+    "isFree": true,
+    "reservationRequired": true,
     "sourceIds": [
       "src-48213fd04c4c"
     ],
@@ -22839,10 +22839,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-27T01:03:31.428Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-38f3581eb93f",
@@ -22863,13 +22863,13 @@
     "endAt": "2027-01-11T23:59:00+09:00",
     "venue": {
       "name": "〒330-0853 埼玉県さいたま市大宮区錦町630",
-      "address": null,
+      "address": "埼玉県さいたま市大宮区錦町630",
       "prefecture": "埼玉県",
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "さいたま市",
+      "latitude": 35.904289,
+      "longitude": 139.624069
     },
-    "organizer": null,
+    "organizer": "KURAND株式会社",
     "officialUrl": "https://kurand.jp",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/6894/772/6894-772-b43d4ad23018b6afaa63348b6ae623ab-1500x1500.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -22886,10 +22886,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-27T01:03:31.428Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-d6fad7b30460",
@@ -22905,14 +22905,14 @@
     "startAt": "2026-12-05T00:00:00+09:00",
     "endAt": "2026-12-05T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
+      "name": "アサヒビールミュージアム",
+      "address": "吹田市西の庄町1ｰ45",
       "prefecture": "大阪府",
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "吹田市",
+      "latitude": 34.761406,
+      "longitude": 135.521042
     },
-    "organizer": null,
+    "organizer": "JAF大阪支部",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/10088/7895/10088-7895-b9a1763c1b198e0ac1787fc48e6ff29a-3000x1958.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -22929,10 +22929,10 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-27T01:03:31.428Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-c3e8bff4ba9c",
@@ -22998,18 +22998,18 @@
     "endAt": "2026-12-12T23:59:00+09:00",
     "venue": {
       "name": "日本大通り(神奈川県横浜市中区日本大通)",
-      "address": null,
+      "address": "神奈川県横浜市中区日本大通",
       "prefecture": "神奈川県",
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "横浜市",
+      "latitude": 35.446369,
+      "longitude": 139.642365
     },
-    "organizer": null,
-    "officialUrl": null,
+    "organizer": "横浜市",
+    "officialUrl": "https://style100.city.yokohama.lg.jp/festival2026/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/13670/2054/13670-2054-a82b642142a623524f32435468c177b1-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "無料",
+    "isFree": true,
     "reservationRequired": null,
     "sourceIds": [
       "src-58f09bbfcc3e"
@@ -23021,16 +23021,16 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-27T01:03:31.428Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-9317d0324663",
     "slug": "e-9317d0324663",
-    "title": "ベビースターラーメンに合うビール『べビール』も登場！石川酒造の『11月感謝デー』でベビースター×お酒のペアリングを楽しもう！",
-    "description": null,
+    "title": "石川酒造 11月感謝デー",
+    "description": "石川酒造で毎月開かれる日本酒とビールの量り売りイベントで、今回はベビースターとのコラボ企画が加わる。ベビースターに合うよう造られたビール「ベビール」の限定販売や、併設飲食店でのアレンジ料理とお酒のペアリングが楽しめる。",
     "genres": [
       "beer",
       "sake"
@@ -23042,7 +23042,7 @@
     "startAt": "2027-08-02T00:00:00+09:00",
     "endAt": "2027-08-02T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "石川酒造",
       "address": "三重県津市 代表取締役社長:横山正志)は",
       "prefecture": "三重県",
       "city": "津市",
@@ -23053,8 +23053,8 @@
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/21119/776/21119-776-6ae705e65c38a1ef7732590afb4b6bd7-1079x672.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "無料",
+    "isFree": true,
     "reservationRequired": null,
     "sourceIds": [
       "src-9317d0324663"
@@ -23066,7 +23066,7 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-27T01:03:31.428Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
@@ -23109,10 +23109,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-27T01:03:31.428Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-9f8eba33b9e1",
@@ -23129,20 +23129,20 @@
     "startAt": "2026-12-16T00:00:00+09:00",
     "endAt": "2026-12-16T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "name": "KOBUSHI BEER LOUNGE ＆ BAR",
+      "address": "東京都渋谷区道玄坂2-17-2 トップ美奄 2F",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "latitude": 35.658695,
+      "longitude": 139.696548
     },
-    "organizer": null,
+    "organizer": "KOBUSHI MARKETING合同会社",
     "officialUrl": "https://peatix.com/event/5249936",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/61977/508/61977-508-a554ee94a0e8721fed8f8d1439afa76e-1840x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "10,000円〜",
+    "isFree": false,
+    "reservationRequired": true,
     "sourceIds": [
       "src-9f8eba33b9e1"
     ],
@@ -23153,10 +23153,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-27T01:03:31.428Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-deee3df90885",
@@ -24120,17 +24120,17 @@
     "eventTypes": [
       "tasting"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-11-26T00:00:00+09:00",
+    "endAt": "2026-11-26T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "八戸都市圏交流プラザ「８ｂａｓｅ（エイトベース）」",
       "address": null,
-      "prefecture": null,
+      "prefecture": "東京都",
       "city": null,
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "八戸酒類",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://www.daily-tohoku.news/contents/thumbnail.png",
@@ -24143,14 +24143,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-27T01:03:31.428Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-35cc0c3b9596",
@@ -24441,7 +24441,7 @@
       "latitude": 35.659679,
       "longitude": 139.732239
     },
-    "organizer": null,
+    "organizer": "株式会社ダイヤモンドダイニング",
     "officialUrl": "http://www.bagus-99.com/public6/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/7303/1783/7303-1783-f27f8dd1d0c918a4af90bc3309de1e4e-2000x1333.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -24458,10 +24458,10 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T00:28:40.959Z",
-    "updatedAt": "2026-11-28T00:28:40.959Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-f05910740058",
@@ -24484,7 +24484,7 @@
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "株式会社ジェイアール東日本都市開発",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/15279/637/15279-637-275a9b560da21f3989a7b3ef8a7011f1-567x535.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -24501,10 +24501,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T00:28:40.959Z",
-    "updatedAt": "2026-11-28T00:28:40.959Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-6dc5e4fc088b",
@@ -24563,20 +24563,20 @@
     "startAt": "2026-12-01T00:00:00+09:00",
     "endAt": "2026-12-01T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "KOBUSHI BEER LOUNGE ＆ BAR",
       "address": "東京都渋谷区道玄坂2-17-2 トップ美奄 2F",
       "prefecture": "東京都",
       "city": "渋谷区",
       "latitude": 35.658695,
       "longitude": 139.696548
     },
-    "organizer": null,
+    "organizer": "KOBUSHI MARKETING合同会社",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/61977/517/61977-517-21171e1c1bab5d5bccf05d22e7b0f6e6-1672x941.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
     "price": null,
     "isFree": null,
-    "reservationRequired": null,
+    "reservationRequired": true,
     "sourceIds": [
       "src-7abc580bf6f1"
     ],
@@ -24587,10 +24587,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T00:28:40.959Z",
-    "updatedAt": "2026-11-28T00:28:40.959Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-7cb94945f44f",
@@ -25000,19 +25000,19 @@
     "startAt": "2027-01-16T00:00:00+09:00",
     "endAt": "2027-03-12T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "name": "ホテルメトロポリタン オールデイダイニング「クロスダイン」",
+      "address": "東京都豊島区西池袋1-6-1",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "latitude": 35.727894,
+      "longitude": 139.70816
     },
-    "organizer": null,
+    "organizer": "ホテルメトロポリタン",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/30117/2679/30117-2679-a3b663c73a93ac2c1e4deb7ab9c85dce-600x400.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "3,900円〜",
+    "isFree": false,
     "reservationRequired": null,
     "sourceIds": [
       "src-40c18e64c330"
@@ -25024,10 +25024,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T00:28:40.959Z",
-    "updatedAt": "2026-11-28T00:28:40.959Z",
+    "updatedAt": "2026-11-30T01:56:55.096Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-19f975623780",
