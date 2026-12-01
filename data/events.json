@@ -25508,10 +25508,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T00:28:40.959Z",
-    "updatedAt": "2026-11-28T00:28:40.959Z",
+    "updatedAt": "2026-12-01T07:35:09.819Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-ceae22a7f981",
@@ -26116,6 +26116,351 @@
     "lastVerifiedAt": null,
     "createdAt": "2026-11-29T23:03:37.647Z",
     "updatedAt": "2026-11-29T23:03:37.647Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-0600ed103259",
+    "slug": "e-0600ed103259",
+    "title": "横浜のクラフトビール「REVO BREWING」、トリプルアールからリレーションへ事業承継",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": "神奈川県横浜市中区海岸通5-25-3 アパホテル&リゾート〈横浜ベイタワー〉1階",
+      "prefecture": "神奈川県",
+      "city": "横浜市",
+      "latitude": 35.451347,
+      "longitude": 139.637558
+    },
+    "organizer": null,
+    "officialUrl": "https://www.relation-inc.info/brewery",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/195511/2/195511-2-4b0b83c909863c6c72f77fcddcc75a1d-600x170.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-0600ed103259"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-dccb3c65ba49",
+    "slug": "e-dccb3c65ba49",
+    "title": "山崎25年含む「220万円セット」も登場！11周年祭を開催～ウイスキー専門店『WHISKY LIFE 本店』が12月7日より5日間限定で全11企画を展開～",
+    "description": null,
+    "genres": [
+      "whisky"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-07T00:00:00+09:00",
+    "endAt": "2026-12-11T23:59:00+09:00",
+    "venue": {
+      "name": "WHISKY LIFE 本店(ECサイト)",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://likaman.net/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/32120/436/32120-436-35952f22cc735f77f3038cb8500dba2d-1280x670.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-dccb3c65ba49"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-7ad5f87ef3b4",
+    "slug": "e-7ad5f87ef3b4",
+    "title": "すかいらーくグループにおいて「ｄポイントもれなく2倍！宅配・テイクアウトのご利用でもれなく5倍！キャンペーン」を開催",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "festival",
+      "market"
+    ],
+    "startAt": "2026-12-01T00:00:00+09:00",
+    "endAt": "2027-01-11T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/141840/236/141840-236-3e6f7a343aa9fd5fe0b65991e76e217d-636x928.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-7ad5f87ef3b4"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-adf4314e65cb",
+    "slug": "e-adf4314e65cb",
+    "title": "酒田市の庄内空港で宮崎県のグルメと土産物を販売するイベント 旅行気分を味わえる企画",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-05T00:00:00+09:00",
+    "endAt": "2026-12-05T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "宮崎県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://image.gallery.play.jp/ybc-news/articles/0c17fc3c8d3d40f8980a35ed45890e8f/d4ab9f17-c28b-42c3-9948-ce7458a1f8a5.jpg?w=1200",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-adf4314e65cb"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-b0ed1002ee1c",
+    "slug": "e-b0ed1002ee1c",
+    "title": "12月5日京阪電気鉄道「京都・伏見の清酒 利き酒電車@中書島駅」開催",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "tasting"
+    ],
+    "startAt": "2026-12-05T00:00:00+09:00",
+    "endAt": "2026-12-05T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "京都府",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://cfi.railf.jp/cdn-cgi/image/width=400,format=jpeg/thm/2026/12/sq261205_keihan_kikizake.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-b0ed1002ee1c"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-fe9e8329a70c",
+    "slug": "e-fe9e8329a70c",
+    "title": "「若盛 初しぼりの会」12月5、26日に開催 小山市の西堀酒造",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "tasting"
+    ],
+    "startAt": "2026-12-05T00:00:00+09:00",
+    "endAt": "2026-12-05T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://soon.ismcdn.jp/mwimgs/d/7/1200wm/img_d727adc5ac45b1ed4dc52fb802520cd5290504.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-fe9e8329a70c"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-bd81d025ed19",
+    "slug": "e-bd81d025ed19",
+    "title": "17LIVE、まさひろ酒造と初コラボとなるライブコマースイベントを開催 上位入賞ライバーには公式ECサイトPRモデル就任のプライズを贈呈",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://news.mynavi.jp/article/20261130-5445613/ogp_images/ogp.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-bd81d025ed19"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-54de6ec07a78",
+    "slug": "e-54de6ec07a78",
+    "title": "日本酒・獺祭で熊本復興を応援 全国から280人のファン集まる 収益の一部を熊本県に寄付",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "熊本県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://image.gallery.play.jp/kry-news/articles/08deec84b94244da99fa4e3044adf250/869ff0b8-3225-4ddb-a8c3-c7393f9c6614.jpg?w=1200",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-54de6ec07a78"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-01T07:35:09.819Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"

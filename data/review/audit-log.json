@@ -10400,5 +10400,15 @@
       "publication"
     ],
     "note": "auto-review: ホテルレストランの期間限定ビュッフェ（メニュー企画）であり、お酒が主役の一般参加型イベントではないため。"
+  },
+  {
+    "at": "2026-12-01T07:35:09.819Z",
+    "collection": "events",
+    "id": "evt-b8da7e098456",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
   }
 ]

@@ -19902,5 +19902,264 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-0600ed103259",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000195511.html",
+    "title": "横浜のクラフトビール「REVO BREWING」、トリプルアールからリレーションへ事業承継",
+    "publisher": "株式会社リレーション",
+    "publishedAt": "2026-12-01T12:00:02+09:00",
+    "fetchedAt": "2026-12-01T07:35:09.819Z",
+    "contentHash": "f345104a769351127b838b2eab4ef66389cacea0e17295cadb178c6d1d182473",
+    "relatedEventIds": [
+      "evt-0600ed103259"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": "神奈川県横浜市中区海岸通5-25-3 アパホテル&リゾート〈横浜ベイタワー〉1階",
+      "prefecture": "神奈川県",
+      "city": "横浜市",
+      "officialUrl": "https://www.relation-inc.info/brewery",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-dccb3c65ba49",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000436.000032120.html",
+    "title": "山崎25年含む「220万円セット」も登場！11周年祭を開催～ウイスキー専門店『WHISKY LIFE 本店』が12月7日より5日間限定で全11企画を展開～",
+    "publisher": "株式会社イズミセ",
+    "publishedAt": "2026-12-01T12:00:02+09:00",
+    "fetchedAt": "2026-12-01T07:35:09.819Z",
+    "contentHash": "3ef4f0c6593d1eddcfd2d20faebc9bdbd4e964bf588e58a305188289e981bb5a",
+    "relatedEventIds": [
+      "evt-dccb3c65ba49"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "whisky"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-11",
+      "dateSource": "label",
+      "venueName": "WHISKY LIFE 本店(ECサイト)",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://likaman.net/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-7ad5f87ef3b4",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000236.000141840.html",
+    "title": "すかいらーくグループにおいて「ｄポイントもれなく2倍！宅配・テイクアウトのご利用でもれなく5倍！キャンペーン」を開催",
+    "publisher": "株式会社NTTドコモ",
+    "publishedAt": "2026-12-01T12:00:02+09:00",
+    "fetchedAt": "2026-12-01T07:35:09.819Z",
+    "contentHash": "f83c9221c6b34bf4ae92962819bd6b837436c190449c721ad265d5c0591f94b0",
+    "relatedEventIds": [
+      "evt-7ad5f87ef3b4"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "festival",
+        "market"
+      ],
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-11",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-adf4314e65cb",
+    "sourceType": "news",
+    "url": "https://news.ntv.co.jp/category/society/yb433df595764443649e91e011976265d0",
+    "title": "酒田市の庄内空港で宮崎県のグルメと土産物を販売するイベント 旅行気分を味わえる企画",
+    "publisher": "YBC NEWS NNN",
+    "publishedAt": "2026-11-30T09:05:00.000Z",
+    "fetchedAt": "2026-12-01T07:35:09.819Z",
+    "contentHash": "e3595a20bd99e02663a5c07e329f4d38cb4588cad43d95a43e56d3955811b5b5",
+    "relatedEventIds": [
+      "evt-adf4314e65cb"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": "宮崎県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-b0ed1002ee1c",
+    "sourceType": "news",
+    "url": "https://railf.jp/event/2026/11/30/152000.html",
+    "title": "12月5日京阪電気鉄道「京都・伏見の清酒 利き酒電車@中書島駅」開催",
+    "publisher": "鉄道ファン・railf.jp",
+    "publishedAt": "2026-11-30T06:20:00.000Z",
+    "fetchedAt": "2026-12-01T07:35:09.819Z",
+    "contentHash": "51954367b4f50799e47212b2327bfa4c5972efb1b089fdaefd913e30618a8ad0",
+    "relatedEventIds": [
+      "evt-b0ed1002ee1c"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": "京都府",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-58ec6b246a0d"
+      ]
+    }
+  },
+  {
+    "id": "src-fe9e8329a70c",
+    "sourceType": "news",
+    "url": "https://www.shimotsuke.co.jp/articles/-/1467231",
+    "title": "「若盛 初しぼりの会」12月5、26日に開催 小山市の西堀酒造",
+    "publisher": "下野新聞デジタル",
+    "publishedAt": "2026-11-30T05:00:00.000Z",
+    "fetchedAt": "2026-12-01T07:35:09.819Z",
+    "contentHash": "3dc024d0efd1d0fc36a7afd6432ed9ea79f2a0a7aaca92859fd493ca76a5482e",
+    "relatedEventIds": [
+      "evt-fe9e8329a70c"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-bd81d025ed19",
+    "sourceType": "news",
+    "url": "https://news.mynavi.jp/article/20261130-5445613/",
+    "title": "17LIVE、まさひろ酒造と初コラボとなるライブコマースイベントを開催 上位入賞ライバーには公式ECサイトPRモデル就任のプライズを贈呈",
+    "publisher": "マイナビニュース",
+    "publishedAt": "2026-11-30T03:43:00.000Z",
+    "fetchedAt": "2026-12-01T07:35:09.819Z",
+    "contentHash": "ebfc90bf0ca900cdf9d1de4d1956923e90d46dbc007ae9b1ad6d64859aa22482",
+    "relatedEventIds": [
+      "evt-bd81d025ed19"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-54de6ec07a78",
+    "sourceType": "news",
+    "url": "https://news.ntv.co.jp/category/society/kr46fb0b45c54c4ed7ac3a87c47125625e",
+    "title": "日本酒・獺祭で熊本復興を応援 全国から280人のファン集まる 収益の一部を熊本県に寄付",
+    "publisher": "KRY NEWS NNN",
+    "publishedAt": "2026-11-30T03:04:00.000Z",
+    "fetchedAt": "2026-12-01T07:35:09.819Z",
+    "contentHash": "77eca7be4d14e2d38e23e62885d161a6ffa7210f6dd5fee42f5bc947171e29ca",
+    "relatedEventIds": [
+      "evt-54de6ec07a78"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": "熊本県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]

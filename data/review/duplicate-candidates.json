@@ -433,5 +433,15 @@
       "similar_title"
     ],
     "detectedAt": "2026-11-28T22:45:11.152Z"
+  },
+  {
+    "eventId": "evt-b0ed1002ee1c",
+    "candidateEventId": "evt-58ec6b246a0d",
+    "score": 0.47,
+    "reasons": [
+      "same_start_date",
+      "same_prefecture"
+    ],
+    "detectedAt": "2026-12-01T07:35:09.819Z"
   }
 ]
