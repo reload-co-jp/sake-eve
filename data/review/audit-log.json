@@ -10410,5 +10410,25 @@
       "publication"
     ],
     "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-02T14:23:32.544Z",
+    "collection": "events",
+    "id": "evt-4e4fc04d3182",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-02T14:23:32.544Z",
+    "collection": "events",
+    "id": "evt-50eed7bfe40b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
   }
 ]

@@ -20161,5 +20161,134 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-e693acd51249",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000040.000142246.html",
+    "title": "【通販の虎】クリスマス特集開催中！ローストビーフ、和牛と鶏の生ハム、ボトル缶スパークリング「SHIKKA lulu」を紹介！世界唯一の母船式捕鯨会社「鯨の王様」登場！",
+    "publisher": "株式会社通販の虎",
+    "publishedAt": "2026-12-02T11:00:06+09:00",
+    "fetchedAt": "2026-12-02T14:23:32.544Z",
+    "contentHash": "4f507c90e57e407eb878c922457a021043c3a1e56c27b80a68374117c31de9e3",
+    "relatedEventIds": [
+      "evt-e693acd51249"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-fdd4e6fbad8e",
+    "sourceType": "news",
+    "url": "https://www.chugoku-np.co.jp/articles/-/933667",
+    "title": "岡山の地酒と銘菓のマリアージュ、おかやま館で試飲試食イベント",
+    "publisher": "岡山の地酒と銘菓のマリアージュ、おかやま館で試飲試食イベント | 中国新聞デジタル",
+    "publishedAt": "2026-12-02T10:52:00.000Z",
+    "fetchedAt": "2026-12-02T14:23:32.544Z",
+    "contentHash": "33168363473fc93efad38081b81fd6b643b2f25d985f76c0fd3e336a25794596",
+    "relatedEventIds": [
+      "evt-fdd4e6fbad8e"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": "岡山県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-50eed7bfe40b",
+    "sourceType": "news",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3127621?display=1",
+    "title": "冬こそジンをお湯割りで 「温泉に入っているみたい」東京で試飲会、新潟・長岡の朝日酒造も参加",
+    "publisher": "TBS NEWS DIG",
+    "publishedAt": "2026-12-02T03:08:00.000Z",
+    "fetchedAt": "2026-12-02T14:23:32.544Z",
+    "contentHash": "5863fdbbe9bba3b7fd68c920b3ef01a8850f660da5670a63a0ef4840be001164",
+    "relatedEventIds": [
+      "evt-50eed7bfe40b"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-1b13e9a4a88a",
+    "sourceType": "news",
+    "url": "https://www.oita-press.co.jp/1010000000/2026/12/01/171036905",
+    "title": "「おおいた酒日和~入門編~」第3弾 イベントレポート",
+    "publisher": "大分合同新聞",
+    "publishedAt": "2026-12-01T08:30:00.000Z",
+    "fetchedAt": "2026-12-02T14:23:32.544Z",
+    "contentHash": "0516d7db2be8e6d4c66a7449110697f6451a660c5157adc528b1e1429718b9a3",
+    "relatedEventIds": [
+      "evt-1b13e9a4a88a"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake",
+        "shochu"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]
