@@ -443,5 +443,97 @@
       "same_prefecture"
     ],
     "detectedAt": "2026-12-01T07:35:09.819Z"
+  },
+  {
+    "eventId": "evt-42f972e98de8",
+    "candidateEventId": "evt-79f3cb10ba23",
+    "score": 0.77,
+    "reasons": [
+      "similar_title",
+      "same_prefecture"
+    ],
+    "detectedAt": "2026-12-03T18:44:46.056Z"
+  },
+  {
+    "eventId": "evt-42f972e98de8",
+    "candidateEventId": "evt-38f3581eb93f",
+    "score": 0.82,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-12-03T18:44:46.056Z"
+  },
+  {
+    "eventId": "evt-ac990a0e4b1f",
+    "candidateEventId": "evt-d6921a7ff7cf",
+    "score": 0.85,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-12-03T18:44:46.056Z"
+  },
+  {
+    "eventId": "evt-4a16414d3686",
+    "candidateEventId": "evt-d6921a7ff7cf",
+    "score": 0.82,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-12-03T18:44:46.056Z"
+  },
+  {
+    "eventId": "evt-4a16414d3686",
+    "candidateEventId": "evt-ac990a0e4b1f",
+    "score": 0.84,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-12-03T18:44:46.056Z"
+  },
+  {
+    "eventId": "evt-575cd03470a0",
+    "candidateEventId": "evt-92b6fa21f360",
+    "score": 0.66,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-12-03T18:44:46.056Z"
+  },
+  {
+    "eventId": "evt-613d82e1f08b",
+    "candidateEventId": "evt-a8b02b9b00e1",
+    "score": 0.78,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-12-03T18:44:46.056Z"
+  },
+  {
+    "eventId": "evt-547a3156d946",
+    "candidateEventId": "evt-a78fc7b449d6",
+    "score": 0.96,
+    "reasons": [
+      "similar_title",
+      "same_start_date"
+    ],
+    "detectedAt": "2026-12-03T18:44:46.056Z"
+  },
+  {
+    "eventId": "evt-5c2b11d1c40f",
+    "candidateEventId": "evt-df86c5467a38",
+    "score": 1,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-12-03T18:44:46.056Z"
+  },
+  {
+    "eventId": "evt-5c2b11d1c40f",
+    "candidateEventId": "evt-831485d3ab36",
+    "score": 0.6,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-12-03T18:44:46.056Z"
   }
 ]

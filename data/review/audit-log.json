@@ -10430,5 +10430,185 @@
       "publication"
     ],
     "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-64d3d784653b",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-7a9fa14e549f",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-63e0c75d90e0",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-0ddfb3426494",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-64a6c0dfd132",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-e399e244ce52",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-9a9cbaa81608",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-df86c5467a38",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-831485d3ab36",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-1b13e9a4a88a",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-d8778acdf657",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-eed7f5aa111e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-5c2b11d1c40f",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-9f1e38c49e47",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-d367cb6b195c",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-257d249bc96e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-1f0d0b4e5b51",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-03T18:44:46.056Z",
+    "collection": "events",
+    "id": "evt-b12d6b5c5317",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
   }
 ]

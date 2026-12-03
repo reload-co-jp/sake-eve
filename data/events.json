@@ -17466,10 +17466,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-17T00:46:17.440Z",
-    "updatedAt": "2026-11-20T15:30:32.034Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-21b5640ef79e",
@@ -25154,10 +25154,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T00:28:40.959Z",
-    "updatedAt": "2026-11-28T00:28:40.959Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-831485d3ab36",
@@ -25198,10 +25198,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T00:28:40.959Z",
-    "updatedAt": "2026-11-28T00:28:40.959Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-4e4fc04d3182",
@@ -26633,9 +26633,1498 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-02T14:23:32.544Z",
-    "updatedAt": "2026-12-02T14:23:32.544Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-d8778acdf657",
+    "slug": "e-d8778acdf657",
+    "title": "東京流通センター／「TRC祭り2026」を開催",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-11-13T00:00:00+09:00",
+    "endAt": "2026-11-13T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/91164/67/91164-67-9c07a80fb7c94ae05a16d078437d7ea9-188x137.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-d8778acdf657"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-d336f0d25880",
+    "slug": "e-d336f0d25880",
+    "title": "新宿初開催！全18店舗が参加する『VketReal 2026 Winter』街コラボ企画「街ごとJOIN大作戦！」第3弾開催！～食べて、遊んで、フレンドと思い出を作ろう！～",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "festival",
+      "market"
+    ],
+    "startAt": "2026-12-19T00:00:00+09:00",
+    "endAt": "2026-12-20T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/34617/533/34617-533-96a8cde9a73041058f5690c360d96ae3-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-d336f0d25880"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
+  },
+  {
+    "id": "evt-42f972e98de8",
+    "slug": "e-42f972e98de8",
+    "title": "【12/15～12/25】東武北千住駅構内で、SNSで話題の「酒ガチャ」のイベント「クランド 酒ガチャ POP UP STORE」を開催",
+    "description": null,
+    "genres": [
+      "beer",
+      "wine",
+      "whisky",
+      "sake",
+      "shochu"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-15T00:00:00+09:00",
+    "endAt": "2026-12-25T23:59:00+09:00",
+    "venue": {
+      "name": "東京都足立区千住旭町42-1 東武北千住駅2階コンコース",
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://kurand.jp",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/6894/773/6894-773-d3be12e649cbb90050cd4b772c9ab079-1500x1500.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-42f972e98de8"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-ac990a0e4b1f",
+    "slug": "e-ac990a0e4b1f",
+    "title": "【名古屋4号店】手羽先自慢のエンタメ系居酒屋『居酒屋革命 酔っ手羽』が12月17日（木）に 藤が丘駅前にオープン！当日は生ビールが1円！",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-17T00:00:00+09:00",
+    "endAt": "2026-12-17T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "愛知県名古屋市名東区藤見が丘15",
+      "prefecture": "愛知県",
+      "city": "名古屋市",
+      "latitude": 35.181675,
+      "longitude": 137.021744
+    },
+    "organizer": null,
+    "officialUrl": "https://yotteba.co.jp/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/49183/204/49183-204-4c5fbfa5a0ce7603cb8f504d6c64472b-1740x811.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-ac990a0e4b1f"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-64d3d784653b",
+    "slug": "e-64d3d784653b",
+    "title": "空港があって、実は近い！宇部・花巻・白浜の3地域と出会う交流イベントを12月14日に東京で開催",
+    "description": null,
+    "genres": [
+      "beer",
+      "wine",
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-14T00:00:00+09:00",
+    "endAt": "2026-12-14T23:59:00+09:00",
+    "venue": {
+      "name": "ローカルハブスペース「OFF TOKYO」",
+      "address": "東京都中央区日本橋小伝馬町21-1 THE PORTAL Nihombashi East 2F",
+      "prefecture": "東京都",
+      "city": "中央区",
+      "latitude": 35.691792,
+      "longitude": 139.781067
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "/images/events/evt-64d3d784653b.webp",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-64d3d784653b"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "published"
+  },
+  {
+    "id": "evt-6f428d83cb5b",
+    "slug": "e-6f428d83cb5b",
+    "title": "熱海の思い出を、もっと気軽に持ち帰る。「熱海ビール缶」新発売！",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-12T00:00:00+09:00",
+    "endAt": "2026-12-12T23:59:00+09:00",
+    "venue": {
+      "name": "熱海近郊を中心とした伊豆エリアの宿泊施設(ホテル・旅館)の売 店 お土産店など",
+      "address": "〒413-0011 静岡県熱海市田原本町11-1 ラスカ熱海 アクセス:JR「熱海駅」直結(改札口すぐ)",
+      "prefecture": "静岡県",
+      "city": "熱海市",
+      "latitude": 35.1031,
+      "longitude": 139.076935
+    },
+    "organizer": null,
+    "officialUrl": "https://oratche.com",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/195352/2/195352-2-2780d3997831f334c5bb948bd91205b2-1075x806.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-6f428d83cb5b"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-0c0525e51a70",
+    "slug": "e-0c0525e51a70",
+    "title": "東京スカイツリータウン(R)のお正月イベント2027　 昨年好評を博したグルメイベントが期間を延長して再登場！新年特別ライティングの点灯やお相撲さんとの力比べ、書道パフォーマンスなど盛りだくさん！",
+    "description": null,
+    "genres": [
+      "beer",
+      "sake"
+    ],
+    "eventTypes": [
+      "festival",
+      "seminar",
+      "market"
+    ],
+    "startAt": "2026-12-26T00:00:00+09:00",
+    "endAt": "2027-01-07T23:59:00+09:00",
+    "venue": {
+      "name": "東京スカイツリー展望台内",
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/41446/469/41446-469-bb4c42e3270dc803b7ec9206644839ca-3900x2600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-0c0525e51a70"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-7a9fa14e549f",
+    "slug": "e-7a9fa14e549f",
+    "title": "新宿三丁目でニセコを旅する 5 日間！ 東急ステイ新宿にて特別プロモーションイベント「SHINJUKU×NISEKO ― 都市とリゾートをつなぐ、食・音楽―」を開催",
+    "description": null,
+    "genres": [
+      "beer",
+      "wine",
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-11T00:00:00+09:00",
+    "endAt": "2026-12-12T23:59:00+09:00",
+    "venue": {
+      "name": "東急ステイ新宿 1 階ロビー・2 階Re:cord Lounge(東京都新宿区新宿 3-7-1)",
+      "address": "東京都新宿区新宿 3–7–1",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "latitude": 35.689556,
+      "longitude": 139.71225
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "/images/events/evt-7a9fa14e549f.webp",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-7a9fa14e549f"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "published"
+  },
+  {
+    "id": "evt-4a16414d3686",
+    "slug": "e-4a16414d3686",
+    "title": "【新潟初出店】手羽先自慢のエンタメ系居酒屋『居酒屋革命 酔っ手羽』が12月11日（金）に長岡駅前にオープン！当日は生ビールが1円！",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-11T00:00:00+09:00",
+    "endAt": "2026-12-11T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "新潟県長岡市大手通1丁目5-2 高野ビル1F",
+      "prefecture": "新潟県",
+      "city": "長岡市",
+      "latitude": 37.447548,
+      "longitude": 138.851273
+    },
+    "organizer": null,
+    "officialUrl": "https://yotteba.co.jp/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/49183/203/49183-203-4c5fbfa5a0ce7603cb8f504d6c64472b-1740x811.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-4a16414d3686"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-416ec84c1967",
+    "slug": "e-416ec84c1967",
+    "title": "東京駅「Depot」に銀座ライオンの“生ビールの達人”海老原清氏が登場。12月16日（水）、二人の注ぎ手による「一度注ぎ」を味わう90分",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-16T00:00:00+09:00",
+    "endAt": "2026-12-16T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "〒100-0005 東京都千代田区丸の内一丁目9番1号 JR東日本 東京駅構内 地下1階 グランスタ東京改札外",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "latitude": 35.681252,
+      "longitude": 139.767242
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/73463/231/73463-231-885ede598b4b6a9ffd4b219f76770763-1672x941.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-416ec84c1967"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-f32b73bf7c78",
+    "slug": "e-f32b73bf7c78",
+    "title": "榎本酒類「出汁割りプロジェクト」日本酒の新たな楽しみ方を紹介する第1弾動画を12月1日（火）公開",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "seminar"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": "東京都港区新橋2-17-14 JR新橋駅 北改札前 HORA ANA",
+      "prefecture": "東京都",
+      "city": "港区",
+      "latitude": 35.667126,
+      "longitude": 139.758163
+    },
+    "organizer": null,
+    "officialUrl": "https://www.youtube.com/watch?v=wkErWGtup34",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/195665/2/195665-2-0a2fcf3040c8e1a11d3af32e4ab75ec1-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-f32b73bf7c78"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-575cd03470a0",
+    "slug": "e-575cd03470a0",
+    "title": "飲むうどん！？香川×埼玉「武蔵野うどん HAZY IPA」をSETOUCHI BEERとNobody Brewingが共同開発",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-12T00:00:00+09:00",
+    "endAt": "2026-12-13T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/157545/8/157545-8-8a75cdaf779a5f26228e5cb8d16cccd2-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-575cd03470a0"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-613d82e1f08b",
+    "slug": "e-613d82e1f08b",
+    "title": "【伏見】日頃の感謝を込めて！『居酒屋革命 酔っ手羽 広小路伏見店』が「1周年大感謝祭」を12月7日（月）・12月8日（火）開催！生ビール、ハイボール、レモンサワーが何杯飲んでも1杯99円",
+    "description": null,
+    "genres": [
+      "beer",
+      "whisky",
+      "cocktail"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-07T00:00:00+09:00",
+    "endAt": "2026-12-08T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "愛知県名古屋市中区栄2-1-10 伏見フジビル2F",
+      "prefecture": "愛知県",
+      "city": "名古屋市",
+      "latitude": 35.168079,
+      "longitude": 136.898636
+    },
+    "organizer": null,
+    "officialUrl": "https://yotteba.co.jp/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/49183/207/49183-207-4c5fbfa5a0ce7603cb8f504d6c64472b-1740x811.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-613d82e1f08b"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-e80235095410",
+    "slug": "e-e80235095410",
+    "title": "【焼肉の和民】「ザ・プレミアム・モルツ」生ビール1杯29円12月9日（水）から グランドメニュー変更記念",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-09T00:00:00+09:00",
+    "endAt": "2026-12-18T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "東京都大田区羽田1-1-3",
+      "prefecture": "東京都",
+      "city": "大田区",
+      "latitude": 35.552177,
+      "longitude": 139.741074
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/9215/1999/9215-1999-5e498555b5d56474f1b47e3d52f23414-1080x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-e80235095410"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-220f9a9225f4",
+    "slug": "e-220f9a9225f4",
+    "title": "東京スカイツリー®を望む浅草の屋上に、冬のおいしい・楽しいが集まるお祭り空間が登場！「浅草エキミセ冬祭り〜マルエフ横丁〜」12月4日（金）期間限定開催！",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-04T00:00:00+09:00",
+    "endAt": "2027-03-31T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "東京都台東区花川戸1-4-1 浅草エキミセ屋上",
+      "prefecture": "東京都",
+      "city": "台東区",
+      "latitude": 35.71122,
+      "longitude": 139.797836
+    },
+    "organizer": null,
+    "officialUrl": "https://kakidaiko.com/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/54560/111/54560-111-a1f26f354558f8e257b8723f8f1b8ddc-1909x2700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-220f9a9225f4"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-722e36180098",
+    "slug": "e-722e36180098",
+    "title": "サッカー×バスケ　冠試合「ジャパネットDAY」長崎スタジアムシティで日本初の2DAYS開催",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-05T00:00:00+09:00",
+    "endAt": "2026-12-05T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/16651/787/16651-787-87018060c8db12810ad58777950ef6a2-567x502.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-722e36180098"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-547a3156d946",
+    "slug": "e-547a3156d946",
+    "title": "全国各地の旬で新鮮な魚介が大集合！累計来場者約300万人 日本最大級の魚介グルメフェス SAKANA&JAPAN FESTIVAL 魚ジャパンフェス2026 in お台場 開催！",
+    "description": null,
+    "genres": [
+      "wine",
+      "whisky"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting"
+    ],
+    "startAt": "2026-12-04T00:00:00+09:00",
+    "endAt": "2026-12-06T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/68543/62/68543-62-465c228e81950834d72b44c4e240ac43-503x450.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-547a3156d946"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-eed7f5aa111e",
+    "slug": "e-eed7f5aa111e",
+    "title": "北九州市「まつり起業祭八幡2026」にスチール缶体験ブースを初出展",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-11-07T00:00:00+09:00",
+    "endAt": "2026-11-07T23:59:00+09:00",
+    "venue": {
+      "name": "八幡東区大谷球場周辺",
+      "address": null,
+      "prefecture": "福岡県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/109360/61/109360-61-0149859f56573e48daa9f0a7da7f547c-3900x2925.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-eed7f5aa111e"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-5c2b11d1c40f",
+    "slug": "e-5c2b11d1c40f",
+    "title": "【英会話】1回たった15分！日常で使えるテーマで楽しくリスニング力をアップさせよう！　毎週木曜開催の無料セミナー「クリスのランチタイム英会話【暮らしと建物編】【ヘルスケア英語編】」",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "festival",
+      "seminar"
+    ],
+    "startAt": "2026-11-05T00:00:00+09:00",
+    "endAt": "2026-11-05T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/3670/5160/3670-5160-ec5fcb40f0bdb00f72eb304dc46fd9cf-959x539.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-5c2b11d1c40f"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-9f1e38c49e47",
+    "slug": "e-9f1e38c49e47",
+    "title": "【英会話】“勉強の秋”に新しい習慣をスタート！15分で英語力をアップさせよう!!　毎週水曜日開催！無料セミナー「クリスのランチタイム英会話【英文法編】【発音編】」",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "festival",
+      "seminar"
+    ],
+    "startAt": "2026-11-04T00:00:00+09:00",
+    "endAt": "2026-11-04T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/3670/5155/3670-5155-2a28fca2f00f64187bf4f666bc583d35-517x291.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-9f1e38c49e47"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-d367cb6b195c",
+    "slug": "e-d367cb6b195c",
+    "title": "【開催レポート】セガのマーケ責任者・谷氏が登壇！ブランドマーケター限定イベントで語られたグローバル戦略とAI活用の線引き",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "seminar"
+    ],
+    "startAt": "2026-11-18T00:00:00+09:00",
+    "endAt": "2026-11-18T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/61977/522/61977-522-7107bdbd771a8d1d5a8af257b26e1c2c-1477x1108.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-d367cb6b195c"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-63e0c75d90e0",
+    "slug": "e-63e0c75d90e0",
+    "title": "１２月４日から国指定重要文化財「石谷家住宅」で真菰と花雑貨展「はなやぎの中で」開催！ ２０２７年２月６日(※)には「第２８回 智頭宿雪まつり」開催！",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "festival",
+      "seminar"
+    ],
+    "startAt": "2026-12-04T00:00:00+09:00",
+    "endAt": "2027-02-07T23:59:00+09:00",
+    "venue": {
+      "name": "鳥取県八頭郡智頭町 智頭宿一円・智頭駅周辺",
+      "address": "鳥取県八頭郡智頭町芦津707",
+      "prefecture": "鳥取県",
+      "city": "八頭郡",
+      "latitude": 35.278366,
+      "longitude": 134.347763
+    },
+    "organizer": null,
+    "officialUrl": "https://www.ifs.or.jp/",
+    "ticketUrl": null,
+    "imageUrl": "/images/events/evt-63e0c75d90e0.webp",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-63e0c75d90e0"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "published"
+  },
+  {
+    "id": "evt-0331070c0c11",
+    "slug": "e-0331070c0c11",
+    "title": "【カンヌ監督週間 in Tokio】＜いよいよ12/5より開催！＞公式グッズの販売が決定／豪華ゲストの登壇も！",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-05T00:00:00+09:00",
+    "endAt": "2026-12-17T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://www.cannes-df-in-tokio.com/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/103029/367/103029-367-9139e18b49a4c40f5d020ab4ce799d73-913x1290.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-0331070c0c11"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-f85e9020d03a",
+    "slug": "e-f85e9020d03a",
+    "title": "瓶詰めからわずか数日！“超・出来たてワイン”をお客さまと初体験する「f winery 新酒会」を12月12日（土）に開催",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "tasting"
+    ],
+    "startAt": "2026-12-12T00:00:00+09:00",
+    "endAt": "2026-12-12T23:59:00+09:00",
+    "venue": {
+      "name": "f winery",
+      "address": "〒650-0041 神戸市中央区新港町7-1(フェリシモ本社「Stage Felissimo」1階海側)",
+      "prefecture": "兵庫県",
+      "city": null,
+      "latitude": 34.683304,
+      "longitude": 135.193802
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/12759/4427/12759-4427-8d697b8b24963ff1b16c1a699467c17d-2361x1400.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-f85e9020d03a"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-257d249bc96e",
+    "slug": "e-257d249bc96e",
+    "title": "【DMM地方創生】高畠ワインと食を入口に、山形県高畠町の魅力を発信！渋谷でイベントを開催",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-11-20T00:00:00+09:00",
+    "endAt": "2026-11-20T23:59:00+09:00",
+    "venue": {
+      "name": "角打ち WINE SHOP nico 渋谷店",
+      "address": "東京都渋谷区道玄坂1-2-3 渋谷フクラス内 東急プラザ渋谷6F",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "latitude": 35.657677,
+      "longitude": 139.700531
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/2581/5181/2581-5181-85cb3d889b2e5f00c6eca7f96af6f667-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-257d249bc96e"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-0ddfb3426494",
+    "slug": "e-0ddfb3426494",
+    "title": "【グランドニッコー東京ベイ 舞浜】ホテルイベント「カウントダウン＆ニューイヤー2026-2027」を12月28日より開催",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-28T00:00:00+09:00",
+    "endAt": "2027-01-07T23:59:00+09:00",
+    "venue": {
+      "name": "グランドニッコー東京ベイ 舞浜 アトリウム(3階)",
+      "address": "千葉県浦安市",
+      "prefecture": "東京都",
+      "city": null,
+      "latitude": 35.65316,
+      "longitude": 139.901978
+    },
+    "organizer": null,
+    "officialUrl": "https://tokyobay.grandnikko.com",
+    "ticketUrl": null,
+    "imageUrl": "/images/events/evt-0ddfb3426494.webp",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-0ddfb3426494"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "published"
+  },
+  {
+    "id": "evt-64a6c0dfd132",
+    "slug": "e-64a6c0dfd132",
+    "title": "【ウィンターキャンドルナイト-Water Magic-】12月19日・20日に多摩中央公園にて開催",
+    "description": null,
+    "genres": [
+      "wine",
+      "shochu",
+      "cocktail"
+    ],
+    "eventTypes": [
+      "seminar"
+    ],
+    "startAt": "2026-12-19T00:00:00+09:00",
+    "endAt": "2026-12-19T23:59:00+09:00",
+    "venue": {
+      "name": "多摩中央公園 大池前テラス・大池",
+      "address": "〒206-0033東京都多摩市落合2丁目35",
+      "prefecture": "東京都",
+      "city": "多摩市",
+      "latitude": 35.621365,
+      "longitude": 139.425766
+    },
+    "organizer": null,
+    "officialUrl": "https://tama-central-park.jp/creative-campus/",
+    "ticketUrl": null,
+    "imageUrl": "/images/events/evt-64a6c0dfd132.webp",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-64a6c0dfd132"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "published"
+  },
+  {
+    "id": "evt-e399e244ce52",
+    "slug": "e-e399e244ce52",
+    "title": "【一日限りの特別イベント】2年連続世界最高賞に輝いた台湾ウイスキー「カバラン」の魅力を堪能！テイスティングセミナー＆カクテルパーティーを12月19日(土) 新宿にて開催！",
+    "description": null,
+    "genres": [
+      "whisky",
+      "cocktail"
+    ],
+    "eventTypes": [
+      "tasting",
+      "seminar"
+    ],
+    "startAt": "2026-12-19T00:00:00+09:00",
+    "endAt": "2026-12-19T23:59:00+09:00",
+    "venue": {
+      "name": "BAR 新宿 ウイスキーサロン Google map",
+      "address": "〒160-0022 東京都新宿区新宿3丁目12−1 佐藤ビル 3階",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "latitude": 35.691643,
+      "longitude": 139.706055
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "/images/events/evt-e399e244ce52.webp",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-e399e244ce52"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "published"
+  },
+  {
+    "id": "evt-18f1efb89619",
+    "slug": "e-18f1efb89619",
+    "title": "渋谷駅チカでそろう、ごちそうおうちクリスマス！予約なしで買えるケーキ・スイーツ・惣菜・ワインまで！東急百貨店運営の渋谷フードエリアがホリデーシーズン商品提案",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-19T00:00:00+09:00",
+    "endAt": "2026-12-20T23:59:00+09:00",
+    "venue": {
+      "name": "渋谷 東急フードショー(しぶちか)",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/20722/177/20722-177-f0f366ba346ecba91233257169e03161-700x400.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-18f1efb89619"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-1f0d0b4e5b51",
+    "slug": "e-1f0d0b4e5b51",
+    "title": "【ホテルプラザオーサカ】中国料理「大湖苑」初の日本酒ペアリングディナーを開催。高知・四万十「無手無冠」と7品×6種、2027年も和食・中華で開催へ",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "tasting"
+    ],
+    "startAt": "2026-11-28T00:00:00+09:00",
+    "endAt": "2026-11-28T23:59:00+09:00",
+    "venue": {
+      "name": "ホテルプラザオーサカ 1階 中国料理「大湖苑」",
+      "address": "大阪市淀川区",
+      "prefecture": "大阪府",
+      "city": null,
+      "latitude": 34.721111,
+      "longitude": 135.486664
+    },
+    "organizer": null,
+    "officialUrl": "https://plazaosaka.com/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/135416/16/135416-16-262e4d9c79a1795ca176ece6d1b72ff1-1834x1227.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-1f0d0b4e5b51"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-a22c507a8ab2",
+    "slug": "e-a22c507a8ab2",
+    "title": "水辺で乾杯! 12月4日夜に宮の橋・田川Xマスイベント",
+    "description": null,
+    "genres": [
+      "wine",
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-04T00:00:00+09:00",
+    "endAt": "2026-12-04T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://soon.ismcdn.jp/mwimgs/3/3/1200wm/img_3399f6df36fcb3672d52095ba0405e6c304827.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-a22c507a8ab2"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-f4ae805a2ad7",
+    "slug": "e-f4ae805a2ad7",
+    "title": "[12月5日/6日イベントまとめ]鎮魂と平和の花火が夜空に!ベトナムフェスや「にいがた酒博」も",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "festival",
+      "seminar",
+      "tour",
+      "market"
+    ],
+    "startAt": "2026-12-05T00:00:00+09:00",
+    "endAt": "2026-12-05T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://niigata-nippo.ismcdn.jp/mwimgs/3/f/1200m/img_3fbeff08e0bc838c02e750464cfedc91476261.jpg?rd=202611051124",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-f4ae805a2ad7"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-ab78f3ca84f5",
+    "slug": "e-ab78f3ca84f5",
+    "title": "宇都宮で5、6日に「食肉まつり2026」 クラフトビール提供も",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://soon.ismcdn.jp/mwimgs/f/a/1200wm/img_fac88c9b3733b933d24dcb38b8029ec4120660.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-ab78f3ca84f5"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-b12d6b5c5317",
+    "slug": "e-b12d6b5c5317",
+    "title": "サントリー、メーカーズマークの新作「スターヒルファームウイスキー2026」ローンチイベントで定番2本と飲み比べ",
+    "description": null,
+    "genres": [
+      "whisky"
+    ],
+    "eventTypes": [
+      "tasting"
+    ],
+    "startAt": "2026-12-01T00:00:00+09:00",
+    "endAt": "2026-12-01T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://gourmet.watch.impress.co.jp/img/grw/list/2161/488/001.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-b12d6b5c5317"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
   }
 ]
