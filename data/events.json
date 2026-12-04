@@ -27990,10 +27990,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-04T23:42:48.389Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-f4ae805a2ad7",
@@ -28126,5 +28126,266 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "hidden"
+  },
+  {
+    "id": "evt-4d9576ba6186",
+    "slug": "e-4d9576ba6186",
+    "title": "世界に認められた韓国の伝統発酵酒「OnTheLAMP」から、愛する人への想いを込めた新作「OnTheLAMP Rose」が誕生。",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "tasting"
+    ],
+    "startAt": "2027-01-09T00:00:00+09:00",
+    "endAt": "2027-01-09T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/93283/46/93283-46-c713bd64848d57f6bf78b593e71d3ef6-1801x1012.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-4d9576ba6186"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-04T23:42:48.389Z",
+    "updatedAt": "2026-12-04T23:42:48.389Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-00b98a738f73",
+    "slug": "e-00b98a738f73",
+    "title": "【男女260人調査】趣味で出会いはある？50%が異性と出会えた経験あり、きっかけになりやすいと思う趣味は「グルメ・お酒」42%",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-11-22T00:00:00+09:00",
+    "endAt": "2026-11-23T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://550909.com/column/?p=15201",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/44869/68/44869-68-03ed700e16ab9e3f1086d0f2bd865886-800x600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-00b98a738f73"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-04T23:42:48.389Z",
+    "updatedAt": "2026-12-04T23:42:48.389Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-375f7a8e473b",
+    "slug": "e-375f7a8e473b",
+    "title": "【開催報告】社宅の最新動向を講演、企業同士で制度の「リアル」を共有。200名超が参加した「社宅フォーラム」、満足度98.5％",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "seminar"
+    ],
+    "startAt": "2026-10-28T00:00:00+09:00",
+    "endAt": "2026-10-28T23:59:00+09:00",
+    "venue": {
+      "name": "TOFROM YAESU TOWER 東京建物ぴあ カンファレンス6F",
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/141889/15/141889-15-803e4bd6986ddb6b5c70fa5b85046844-2048x1365.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-375f7a8e473b"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-04T23:42:48.389Z",
+    "updatedAt": "2026-12-04T23:42:48.389Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-944619a7e206",
+    "slug": "e-944619a7e206",
+    "title": "横瀬・芦ヶ久保のワイナリーに知事 協力隊から開業の醸造所見学",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting",
+      "tour",
+      "market"
+    ],
+    "startAt": "2026-11-30T00:00:00+09:00",
+    "endAt": "2026-11-30T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://images.keizai.biz/chichibu_keizai/headline/1796379484_photo.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-944619a7e206"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-04T23:42:48.389Z",
+    "updatedAt": "2026-12-04T23:42:48.389Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-f74e4a30097d",
+    "slug": "e-f74e4a30097d",
+    "title": "愛媛の地酒、台湾での販路拡大探る 県酒造組合が関係者招きイベント",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://www.ehime-np.co.jp/media/images/news/20261204/img1e06b128c55577c5.jpeg?2",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-f74e4a30097d"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-04T23:42:48.389Z",
+    "updatedAt": "2026-12-04T23:42:48.389Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-38f07227e4ac",
+    "slug": "e-38f07227e4ac",
+    "title": "12月6日「ど田舎にしかた祭り」で新酒立ち飲み提供 飯沼銘醸(栃木市西方)",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-06T00:00:00+09:00",
+    "endAt": "2026-12-06T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://soon.ismcdn.jp/mwimgs/8/6/1200wm/img_864572c385380ebdafa2e7a3ebc9280946614.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-38f07227e4ac"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-04T23:42:48.389Z",
+    "updatedAt": "2026-12-04T23:42:48.389Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
   }
 ]

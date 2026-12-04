@@ -21422,5 +21422,200 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-4d9576ba6186",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000046.000093283.html",
+    "title": "世界に認められた韓国の伝統発酵酒「OnTheLAMP」から、愛する人への想いを込めた新作「OnTheLAMP Rose」が誕生。",
+    "publisher": "株式会社エムエスエンタープライズ",
+    "publishedAt": "2026-12-04T09:32:56+09:00",
+    "fetchedAt": "2026-12-04T23:42:48.389Z",
+    "contentHash": "a35eff88af09395fb5946061b46e3f559022e836c24515daf506d7a9e7cc0bd1",
+    "relatedEventIds": [
+      "evt-4d9576ba6186"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-00b98a738f73",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000068.000044869.html",
+    "title": "【男女260人調査】趣味で出会いはある？50%が異性と出会えた経験あり、きっかけになりやすいと思う趣味は「グルメ・お酒」42%",
+    "publisher": "株式会社ワクワクコミュニケーションズ",
+    "publishedAt": "2026-12-03T17:10:01+09:00",
+    "fetchedAt": "2026-12-04T23:42:48.389Z",
+    "contentHash": "2e17e0e27ff229e3e0648d1dba911b76363aea240eb4ee8fded2316f5e7a2343",
+    "relatedEventIds": [
+      "evt-00b98a738f73"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-11-22",
+      "endDate": "2026-11-23",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://550909.com/column/?p=15201",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-375f7a8e473b",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000015.000141889.html",
+    "title": "【開催報告】社宅の最新動向を講演、企業同士で制度の「リアル」を共有。200名超が参加した「社宅フォーラム」、満足度98.5％",
+    "publisher": "スターツコーポレートサービス株式会社",
+    "publishedAt": "2026-12-01T10:20:01+09:00",
+    "fetchedAt": "2026-12-04T23:42:48.389Z",
+    "contentHash": "9afb9cc2c5338c70e307f92423155528ef905f4ea65cca8c49c6b808fa270cbc",
+    "relatedEventIds": [
+      "evt-375f7a8e473b"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "seminar"
+      ],
+      "startDate": "2026-10-28",
+      "endDate": "2026-10-28",
+      "dateSource": "text",
+      "venueName": "TOFROM YAESU TOWER 東京建物ぴあ カンファレンス6F",
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-944619a7e206",
+    "sourceType": "news",
+    "url": "https://chichibu.keizai.biz/headline/1177/",
+    "title": "横瀬・芦ヶ久保のワイナリーに知事 協力隊から開業の醸造所見学",
+    "publisher": "秩父経済新聞",
+    "publishedAt": "2026-12-04T10:30:25.000Z",
+    "fetchedAt": "2026-12-04T23:42:48.389Z",
+    "contentHash": "0f4ae6ea7544352bfe368fdcc34fc9ee8b4308327e54038dbda85d59e6d06c2c",
+    "relatedEventIds": [
+      "evt-944619a7e206"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting",
+        "tour",
+        "market"
+      ],
+      "startDate": "2026-11-30",
+      "endDate": "2026-11-30",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-f74e4a30097d",
+    "sourceType": "news",
+    "url": "https://www.ehime-np.co.jp/article/news202612040201",
+    "title": "愛媛の地酒、台湾での販路拡大探る 県酒造組合が関係者招きイベント",
+    "publisher": "愛媛新聞社",
+    "publishedAt": "2026-12-04T10:30:02.000Z",
+    "fetchedAt": "2026-12-04T23:42:48.389Z",
+    "contentHash": "e5f15bda8152d538824bc4c65006a5c30f431f7294d554ba6c9df34ed9718c88",
+    "relatedEventIds": [
+      "evt-f74e4a30097d"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-38f07227e4ac",
+    "sourceType": "news",
+    "url": "https://www.shimotsuke.co.jp/articles/-/1470854",
+    "title": "12月6日「ど田舎にしかた祭り」で新酒立ち飲み提供 飯沼銘醸(栃木市西方)",
+    "publisher": "下野新聞デジタル",
+    "publishedAt": "2026-12-04T05:00:00.000Z",
+    "fetchedAt": "2026-12-04T23:42:48.389Z",
+    "contentHash": "76110e8d67092fe7b816e3dfa5c537cc4e66929c8f48f8e7f1992a62b33d9315",
+    "relatedEventIds": [
+      "evt-38f07227e4ac"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]

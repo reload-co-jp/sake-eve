@@ -10610,5 +10610,45 @@
       "publication"
     ],
     "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-04T23:42:48.389Z",
+    "collection": "events",
+    "id": "evt-a22c507a8ab2",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-04T23:42:48.389Z",
+    "collection": "events",
+    "id": "evt-00b98a738f73",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-04T23:42:48.389Z",
+    "collection": "events",
+    "id": "evt-375f7a8e473b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-04T23:42:48.389Z",
+    "collection": "events",
+    "id": "evt-944619a7e206",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
   }
 ]
