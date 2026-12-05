@@ -11344,10 +11344,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-02T23:51:59.095Z",
-    "updatedAt": "2026-11-02T23:51:59.095Z",
+    "updatedAt": "2026-12-05T17:20:18.750Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-51cfe370b5f7",
@@ -14602,11 +14602,11 @@
     "endAt": "2026-12-28T23:59:00+09:00",
     "venue": {
       "name": "展望プラザ",
-      "address": null,
+      "address": "兵庫県神戸市中央区葺合町山郡1−３１７",
       "prefecture": "兵庫県",
       "city": "神戸市",
-      "latitude": null,
-      "longitude": null
+      "latitude": 34.72076,
+      "longitude": 135.194366
     },
     "organizer": "神戸リゾートサービス株式会社",
     "officialUrl": "https://www.kobeherb.com/topics/40131",
@@ -14622,13 +14622,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "unverified",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-10T00:37:13.792Z",
-    "updatedAt": "2026-11-12T15:16:27.849Z",
+    "updatedAt": "2026-12-05T17:24:32.612Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-4fe8df100c22",
@@ -15210,8 +15210,8 @@
     "eventTypes": [
       "other"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-11-07T00:00:00+09:00",
+    "endAt": "2026-12-20T23:59:00+09:00",
     "venue": {
       "name": "観光列車「あめつち」車内",
       "address": null,
@@ -15221,7 +15221,7 @@
       "longitude": null
     },
     "organizer": null,
-    "officialUrl": null,
+    "officialUrl": "https://www.jr-odekake.net/railroad/kankoutrain/ametuchi/",
     "ticketUrl": null,
     "imageUrl": "https://sanin-chuo.ismcdn.jp/mwimgs/3/6/1200m/img_36115af867b6b22275e569cca5dc84da768673.jpg",
     "price": null,
@@ -15234,13 +15234,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "unknown",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-10T22:13:23.253Z",
-    "updatedAt": "2026-11-12T15:16:27.849Z",
+    "updatedAt": "2026-12-05T17:29:06.828Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-588b6e3f6afb",
@@ -15714,10 +15714,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-11T23:22:30.549Z",
-    "updatedAt": "2026-11-11T23:22:30.549Z",
+    "updatedAt": "2026-12-05T17:20:35.598Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-73e477427c9b",
@@ -16330,10 +16330,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-12T22:39:12.662Z",
-    "updatedAt": "2026-11-14T12:55:38.655Z",
+    "updatedAt": "2026-12-05T17:25:27.777Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-972e8ce7a350",
@@ -16421,10 +16421,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-12T22:39:12.662Z",
-    "updatedAt": "2026-11-12T22:39:12.662Z",
+    "updatedAt": "2026-12-05T17:29:28.499Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-61c8ddea27fd",
@@ -19034,10 +19034,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-17T23:48:35.739Z",
-    "updatedAt": "2026-11-17T23:48:35.739Z",
+    "updatedAt": "2026-12-05T17:20:47.835Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-bc916474eca1",
@@ -19226,19 +19226,19 @@
     "startAt": "2027-01-16T00:00:00+09:00",
     "endAt": "2027-01-16T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
+      "name": "横浜赤レンガ倉庫イベント広場",
+      "address": "神奈川県横浜市中区新港1-1",
       "prefecture": "神奈川県",
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "横浜市",
+      "latitude": 35.451965,
+      "longitude": 139.643311
     },
     "organizer": null,
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": null,
     "price": null,
-    "isFree": null,
+    "isFree": true,
     "reservationRequired": null,
     "sourceIds": [
       "src-7f774797d32b"
@@ -19247,13 +19247,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-18T23:20:54.997Z",
-    "updatedAt": "2026-11-18T23:20:54.997Z",
+    "updatedAt": "2026-12-05T17:26:41.446Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-98f1f6f57492",
@@ -19485,15 +19485,15 @@
     "eventTypes": [
       "tasting"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-11-19T00:00:00+09:00",
+    "endAt": "2026-11-23T23:59:00+09:00",
     "venue": {
       "name": "箱根小涌園ユネッサン",
-      "address": null,
-      "prefecture": null,
+      "address": "神奈川県足柄下郡箱根町二ノ平１２９７",
+      "prefecture": "神奈川県",
       "city": null,
-      "latitude": null,
-      "longitude": null
+      "latitude": 35.240471,
+      "longitude": 139.0392
     },
     "organizer": null,
     "officialUrl": null,
@@ -19509,13 +19509,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "unknown",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-19T23:28:16.942Z",
-    "updatedAt": "2026-11-25T09:17:00.121Z",
+    "updatedAt": "2026-12-05T17:31:03.859Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-f750bf78910c",
@@ -19821,10 +19821,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-20T23:02:22.235Z",
-    "updatedAt": "2026-11-25T09:17:00.121Z",
+    "updatedAt": "2026-12-05T17:31:45.599Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-3e812f10ec16",
@@ -19872,26 +19872,26 @@
   {
     "id": "evt-d1c24e6045ba",
     "slug": "e-d1c24e6045ba",
-    "title": "太秦映画村の冬イベント「太秦江戸酒場」日本酒飲み放題&京都の名店グルメ、100万枚の紙吹雪も",
-    "description": null,
+    "title": "太秦江戸酒場",
+    "description": "太秦映画村の冬イベント「太秦江戸酒場」日本酒飲み放題&京都の名店グルメ、100万枚の紙吹雪も",
     "genres": [
       "sake"
     ],
     "eventTypes": [
       "other"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-12-12T00:00:00+09:00",
+    "endAt": "2026-12-13T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
+      "name": "太秦映画村",
+      "address": "京都府京都市右京区太秦東蜂岡町10",
       "prefecture": "京都府",
       "city": null,
-      "latitude": null,
-      "longitude": null
+      "latitude": 35.015907,
+      "longitude": 135.708511
     },
     "organizer": null,
-    "officialUrl": null,
+    "officialUrl": "https://eigamura.com/show/edosakaba_2026winter/",
     "ticketUrl": null,
     "imageUrl": null,
     "price": null,
@@ -19904,13 +19904,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "unknown",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-20T23:02:22.235Z",
-    "updatedAt": "2026-11-20T23:02:22.235Z",
+    "updatedAt": "2026-12-05T17:33:58.962Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-9eab9b3a6e32",
@@ -19994,10 +19994,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-20T23:02:22.235Z",
-    "updatedAt": "2026-11-20T23:02:22.235Z",
+    "updatedAt": "2026-12-05T17:40:58.852Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-483de570aba5",
@@ -20038,10 +20038,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-20T23:02:22.235Z",
-    "updatedAt": "2026-11-20T23:02:22.235Z",
+    "updatedAt": "2026-12-05T17:21:11.696Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-21b02c75e339",
@@ -20976,7 +20976,7 @@
       "festival",
       "market"
     ],
-    "startAt": "2026-12-20T00:00:00+09:00",
+    "startAt": "2026-11-24T00:00:00+09:00",
     "endAt": "2026-12-20T23:59:00+09:00",
     "venue": {
       "name": "高田馬場・西早稲田エリアの参加飲食店11店舗",
@@ -21000,13 +21000,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-25T01:20:05.135Z",
-    "updatedAt": "2026-11-27T09:38:08.812Z",
+    "updatedAt": "2026-12-05T17:42:20.308Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-e61e79596d71",
@@ -21547,8 +21547,8 @@
       "cocktail"
     ],
     "eventTypes": [
-      "other",
-      "tasting"
+      "tasting",
+      "other"
     ],
     "startAt": "2026-12-02T00:00:00+09:00",
     "endAt": "2026-12-11T23:59:00+09:00",
@@ -21575,13 +21575,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "unverified",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-26T00:57:30.579Z",
-    "updatedAt": "2026-11-27T10:09:28.905Z",
+    "updatedAt": "2026-12-05T17:42:38.557Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-eebd720817b9",
@@ -21925,10 +21925,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-26T00:57:30.579Z",
-    "updatedAt": "2026-11-30T01:56:55.096Z",
+    "updatedAt": "2026-12-05T17:42:43.229Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-a9d5bd315161",
@@ -23066,10 +23066,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-27T01:03:31.428Z",
-    "updatedAt": "2026-11-30T01:56:55.096Z",
+    "updatedAt": "2026-12-05T17:43:20.926Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-6589d25bab9c",
@@ -26543,13 +26543,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-02T14:23:32.544Z",
-    "updatedAt": "2026-12-05T17:13:55.975Z",
+    "updatedAt": "2026-12-05T17:46:31.814Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-50eed7bfe40b",
@@ -26898,10 +26898,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:45:48.448Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-0c0525e51a70",
@@ -26944,10 +26944,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:46:54.032Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-7a9fa14e549f",
@@ -27032,16 +27032,16 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:21:37.664Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-416ec84c1967",
     "slug": "e-416ec84c1967",
-    "title": "東京駅「Depot」に銀座ライオンの“生ビールの達人”海老原清氏が登場。12月16日（水）、二人の注ぎ手による「一度注ぎ」を味わう90分",
-    "description": null,
+    "title": "BeerMeister DAY -黒ラベルとソラチ、二つの流儀。-",
+    "description": "東京駅「Depot」に銀座ライオンの“生ビールの達人”海老原清氏が登場。12月16日（水）、二人の注ぎ手による「一度注ぎ」を味わう90分",
     "genres": [
       "beer"
     ],
@@ -27051,8 +27051,8 @@
     "startAt": "2026-12-16T00:00:00+09:00",
     "endAt": "2026-12-16T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": "〒100-0005 東京都千代田区丸の内一丁目9番1号 JR東日本 東京駅構内 地下1階 グランスタ東京改札外",
+      "name": "ノスタルジックバー&カフェ「Depot（デポ）」",
+      "address": "東京都千代田区丸の内一丁目9番1号 JR東日本 東京駅構内 地下1階 グランスタ東京改札外",
       "prefecture": "東京都",
       "city": "千代田区",
       "latitude": 35.681252,
@@ -27072,13 +27072,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:47:59.076Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-f32b73bf7c78",
@@ -27118,10 +27118,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:48:07.591Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-575cd03470a0",
@@ -27161,10 +27161,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:48:19.126Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-613d82e1f08b",
@@ -27206,10 +27206,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:21:48.763Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-e80235095410",
@@ -27249,16 +27249,16 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:22:01.078Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-220f9a9225f4",
     "slug": "e-220f9a9225f4",
-    "title": "東京スカイツリー®を望む浅草の屋上に、冬のおいしい・楽しいが集まるお祭り空間が登場！「浅草エキミセ冬祭り〜マルエフ横丁〜」12月4日（金）期間限定開催！",
-    "description": null,
+    "title": "浅草エキミセ冬祭り〜マルエフ横丁〜",
+    "description": "東京スカイツリー®を望む浅草の屋上に、冬のおいしい・楽しいが集まるお祭り空間が登場！「浅草エキミセ冬祭り〜マルエフ横丁〜」12月4日（金）期間限定開催！",
     "genres": [
       "beer"
     ],
@@ -27268,7 +27268,7 @@
     "startAt": "2026-12-04T00:00:00+09:00",
     "endAt": "2027-03-31T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "浅草エキミセ屋上",
       "address": "東京都台東区花川戸1-4-1 浅草エキミセ屋上",
       "prefecture": "東京都",
       "city": "台東区",
@@ -27289,13 +27289,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "unverified",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:49:33.426Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-722e36180098",
@@ -27335,10 +27335,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:22:08.813Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-547a3156d946",
@@ -27356,15 +27356,15 @@
     "startAt": "2026-12-04T00:00:00+09:00",
     "endAt": "2026-12-06T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
-      "prefecture": null,
+      "name": "お台場青海地区特設会場",
+      "address": "東京都江東区青海",
+      "prefecture": "東京都",
       "city": null,
-      "latitude": null,
-      "longitude": null
+      "latitude": 35.625057,
+      "longitude": 139.778732
     },
     "organizer": null,
-    "officialUrl": null,
+    "officialUrl": "https://37sakana.jp/sjfesodaiba/index.html",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/68543/62/68543-62-465c228e81950834d72b44c4e240ac43-503x450.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
     "price": null,
@@ -27377,13 +27377,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:45:31.608Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-eed7f5aa111e",
@@ -27641,10 +27641,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:22:18.746Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-f85e9020d03a",
@@ -27681,13 +27681,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:43:45.260Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-257d249bc96e",
@@ -27903,10 +27903,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:43:29.130Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-1f0d0b4e5b51",
@@ -28010,21 +28010,21 @@
       "market"
     ],
     "startAt": "2026-12-05T00:00:00+09:00",
-    "endAt": "2026-12-05T23:59:00+09:00",
+    "endAt": "2026-12-20T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
+      "name": "新潟ふるさと村",
+      "address": "新潟県新潟市西区山田２３０７",
       "prefecture": null,
       "city": null,
-      "latitude": null,
-      "longitude": null
+      "latitude": 37.872704,
+      "longitude": 139.019531
     },
     "organizer": null,
-    "officialUrl": null,
+    "officialUrl": "https://furusatomura.pref.niigata.jp/act/%E3%81%AB%E3%81%84%E3%81%8C%E3%81%9F%E9%85%92%E5%8D%9A2026winter/",
     "ticketUrl": null,
     "imageUrl": "https://niigata-nippo.ismcdn.jp/mwimgs/3/f/1200m/img_3fbeff08e0bc838c02e750464cfedc91476261.jpg?rd=202611051124",
     "price": null,
-    "isFree": null,
+    "isFree": true,
     "reservationRequired": null,
     "sourceIds": [
       "src-f4ae805a2ad7"
@@ -28033,37 +28033,37 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:40:30.181Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-ab78f3ca84f5",
     "slug": "e-ab78f3ca84f5",
-    "title": "宇都宮で5、6日に「食肉まつり2026」 クラフトビール提供も",
-    "description": null,
+    "title": "とちぎの食肉まつり2026",
+    "description": "宇都宮で5、6日に「食肉まつり2026」 クラフトビール提供も",
     "genres": [
       "beer"
     ],
     "eventTypes": [
       "festival"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-12-05T00:00:00+09:00",
+    "endAt": "2026-12-06T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
+      "name": "宇都宮城址公園",
+      "address": "栃木県宇都宮市本丸町1-15",
       "prefecture": null,
       "city": null,
-      "latitude": null,
-      "longitude": null
+      "latitude": 36.554821,
+      "longitude": 139.885956
     },
     "organizer": null,
-    "officialUrl": null,
+    "officialUrl": "https://www.berry.co.jp/shokuniku-info/",
     "ticketUrl": null,
     "imageUrl": "https://soon.ismcdn.jp/mwimgs/f/a/1200wm/img_fac88c9b3733b933d24dcb38b8029ec4120660.jpg",
     "price": null,
@@ -28076,13 +28076,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "unknown",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:38:25.460Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-b12d6b5c5317",
@@ -28165,10 +28165,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-04T23:42:48.389Z",
-    "updatedAt": "2026-12-04T23:42:48.389Z",
+    "updatedAt": "2026-12-05T17:36:33.635Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-00b98a738f73",
@@ -28340,10 +28340,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-04T23:42:48.389Z",
-    "updatedAt": "2026-12-04T23:42:48.389Z",
+    "updatedAt": "2026-12-05T17:36:00.420Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-38f07227e4ac",
@@ -28380,12 +28380,12 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-04T23:42:48.389Z",
-    "updatedAt": "2026-12-04T23:42:48.389Z",
+    "updatedAt": "2026-12-05T17:35:28.424Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   }
 ]

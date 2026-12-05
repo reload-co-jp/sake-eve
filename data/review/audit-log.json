@@ -11097,5 +11097,615 @@
       "publication"
     ],
     "note": "auto-review: 居酒屋の新店舗オープンと、オープン当日に生ビールを1円で出す記念キャンペーンの告知で、お酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-05T17:20:18.750Z",
+    "collection": "events",
+    "id": "evt-cbcc5d60a747",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:20:35.598Z",
+    "collection": "events",
+    "id": "evt-dd2bf9550a9a",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:20:47.835Z",
+    "collection": "events",
+    "id": "evt-52ddf551b714",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:21:11.696Z",
+    "collection": "events",
+    "id": "evt-483de570aba5",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:21:37.664Z",
+    "collection": "events",
+    "id": "evt-4a16414d3686",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:21:48.763Z",
+    "collection": "events",
+    "id": "evt-613d82e1f08b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:22:01.078Z",
+    "collection": "events",
+    "id": "evt-e80235095410",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:22:08.813Z",
+    "collection": "events",
+    "id": "evt-722e36180098",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:22:18.746Z",
+    "collection": "events",
+    "id": "evt-0331070c0c11",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:24:30.573Z",
+    "collection": "events",
+    "id": "evt-a961b76d45ac",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:24:32.612Z",
+    "collection": "events",
+    "id": "evt-a961b76d45ac",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:25:27.777Z",
+    "collection": "events",
+    "id": "evt-e6827e6f8077",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:26:40.035Z",
+    "collection": "events",
+    "id": "evt-7f774797d32b",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "isFree",
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:26:41.446Z",
+    "collection": "events",
+    "id": "evt-7f774797d32b",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:29:05.448Z",
+    "collection": "events",
+    "id": "evt-55b493c2b29e",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "officialUrl",
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:29:06.828Z",
+    "collection": "events",
+    "id": "evt-55b493c2b29e",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:29:28.499Z",
+    "collection": "events",
+    "id": "evt-d3ff6b60a24f",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:31:02.686Z",
+    "collection": "events",
+    "id": "evt-10fe5a2c9511",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue",
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:31:03.859Z",
+    "collection": "events",
+    "id": "evt-10fe5a2c9511",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:31:45.599Z",
+    "collection": "events",
+    "id": "evt-a9a201f65adb",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:33:27.927Z",
+    "collection": "events",
+    "id": "evt-d1c24e6045ba",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "officialUrl",
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:33:58.962Z",
+    "collection": "events",
+    "id": "evt-d1c24e6045ba",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:35:26.629Z",
+    "collection": "events",
+    "id": "evt-38f07227e4ac",
+    "action": "update",
+    "changedFields": [
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:35:28.424Z",
+    "collection": "events",
+    "id": "evt-38f07227e4ac",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:36:00.420Z",
+    "collection": "events",
+    "id": "evt-f74e4a30097d",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:36:33.635Z",
+    "collection": "events",
+    "id": "evt-4d9576ba6186",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:37:51.371Z",
+    "collection": "events",
+    "id": "evt-ab78f3ca84f5",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "officialUrl",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:38:20.855Z",
+    "collection": "events",
+    "id": "evt-ab78f3ca84f5",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:38:24.717Z",
+    "collection": "events",
+    "id": "evt-ab78f3ca84f5",
+    "action": "update",
+    "changedFields": [
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:38:25.460Z",
+    "collection": "events",
+    "id": "evt-ab78f3ca84f5",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:40:27.665Z",
+    "collection": "events",
+    "id": "evt-f4ae805a2ad7",
+    "action": "update",
+    "changedFields": [
+      "endAt",
+      "venue",
+      "officialUrl",
+      "isFree",
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:40:30.181Z",
+    "collection": "events",
+    "id": "evt-f4ae805a2ad7",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:40:58.852Z",
+    "collection": "events",
+    "id": "evt-a36dfcd688fb",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:42:19.237Z",
+    "collection": "events",
+    "id": "evt-616477ad5250",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:42:20.308Z",
+    "collection": "events",
+    "id": "evt-616477ad5250",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:42:36.101Z",
+    "collection": "events",
+    "id": "evt-c65e941b20bb",
+    "action": "update",
+    "changedFields": [
+      "eventTypes",
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:42:37.473Z",
+    "collection": "events",
+    "id": "evt-c65e941b20bb",
+    "action": "update",
+    "changedFields": [
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:42:38.557Z",
+    "collection": "events",
+    "id": "evt-c65e941b20bb",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:42:43.229Z",
+    "collection": "events",
+    "id": "evt-f6848cfea3b9",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:43:20.926Z",
+    "collection": "events",
+    "id": "evt-9317d0324663",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:43:29.130Z",
+    "collection": "events",
+    "id": "evt-18f1efb89619",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:43:40.312Z",
+    "collection": "events",
+    "id": "evt-f85e9020d03a",
+    "action": "update",
+    "changedFields": [
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:43:44.398Z",
+    "collection": "events",
+    "id": "evt-f85e9020d03a",
+    "action": "update",
+    "changedFields": [
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:43:45.260Z",
+    "collection": "events",
+    "id": "evt-f85e9020d03a",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:45:29.880Z",
+    "collection": "events",
+    "id": "evt-547a3156d946",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "officialUrl",
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:45:31.608Z",
+    "collection": "events",
+    "id": "evt-547a3156d946",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:45:48.448Z",
+    "collection": "events",
+    "id": "evt-6f428d83cb5b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:46:29.119Z",
+    "collection": "events",
+    "id": "evt-fdd4e6fbad8e",
+    "action": "update",
+    "changedFields": [
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:46:31.814Z",
+    "collection": "events",
+    "id": "evt-fdd4e6fbad8e",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:46:54.032Z",
+    "collection": "events",
+    "id": "evt-0c0525e51a70",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:47:56.860Z",
+    "collection": "events",
+    "id": "evt-416ec84c1967",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:47:59.076Z",
+    "collection": "events",
+    "id": "evt-416ec84c1967",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:48:07.591Z",
+    "collection": "events",
+    "id": "evt-f32b73bf7c78",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:48:19.126Z",
+    "collection": "events",
+    "id": "evt-575cd03470a0",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:49:26.328Z",
+    "collection": "events",
+    "id": "evt-220f9a9225f4",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "verificationStatus",
+      "updatedAt"
+    ],
+    "note": null
+  },
+  {
+    "at": "2026-12-05T17:49:33.426Z",
+    "collection": "events",
+    "id": "evt-220f9a9225f4",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": null
   }
 ]
