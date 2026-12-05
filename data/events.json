@@ -14984,25 +14984,25 @@
   {
     "id": "evt-92b0bc6c303a",
     "slug": "e-92b0bc6c303a",
-    "title": "お酒おいしー!「幸せカナコの殺し屋生活」世田谷のフードイベントでステッカー配布",
-    "description": null,
+    "title": "SETAGAYA LIFE SELECTION -クラフトビール＆肉の章-",
+    "description": "世田谷の魅力を見直すイベントシリーズの一つで、今回はクラフトビールと肉料理がテーマだ。会場ではTVアニメ「幸せカナコの殺し屋生活」のオリジナルステッカーも配られる。",
     "genres": [
       "beer"
     ],
     "eventTypes": [
       "other"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-11-14T00:00:00+09:00",
+    "endAt": "2026-11-15T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "馬事公苑けやき広場",
       "address": null,
-      "prefecture": null,
-      "city": null,
+      "prefecture": "東京都",
+      "city": "世田谷区",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "世田谷ライフ",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": null,
@@ -15015,14 +15015,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-10T22:13:23.253Z",
-    "updatedAt": "2026-11-10T22:13:23.253Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-58c620a9cd12",
@@ -25571,14 +25571,14 @@
     "startAt": "2027-02-13T00:00:00+09:00",
     "endAt": "2027-02-13T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "下北沢BASEMENTBAR / THREE",
       "address": null,
-      "prefecture": null,
+      "prefecture": "東京都",
       "city": null,
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "少年キッズボウイ",
     "officialUrl": "https://eplus.jp/shonenkidsboy/",
     "ticketUrl": null,
     "imageUrl": "https://new-img.barks.jp/wp-content/uploads/2026/11/27155817/NZ68938.jpg",
@@ -25595,10 +25595,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T00:28:40.959Z",
-    "updatedAt": "2026-11-28T00:28:40.959Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-f7c06c0ab9f7",
@@ -25699,13 +25699,13 @@
     "eventTypes": [
       "festival"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-11-28T00:00:00+09:00",
+    "endAt": "2026-11-28T23:59:00+09:00",
     "venue": {
       "name": null,
       "address": null,
-      "prefecture": null,
-      "city": null,
+      "prefecture": "高知県",
+      "city": "高知市",
       "latitude": null,
       "longitude": null
     },
@@ -25722,14 +25722,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T22:45:11.152Z",
-    "updatedAt": "2026-11-28T22:45:11.152Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-9ae9ce150570",
@@ -25742,8 +25742,8 @@
     "eventTypes": [
       "other"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-11-28T00:00:00+09:00",
+    "endAt": "2026-12-04T23:59:00+09:00",
     "venue": {
       "name": null,
       "address": null,
@@ -25752,7 +25752,7 @@
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "17LIVE",
     "officialUrl": "https://jp.17.live/",
     "ticketUrl": null,
     "imageUrl": "https://thetv.jp/i/nw/1462195/19337299.jpg?w=1284",
@@ -25765,14 +25765,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T22:45:11.152Z",
-    "updatedAt": "2026-11-28T22:45:11.152Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-0255f88b5caa",
@@ -25832,14 +25832,14 @@
     "startAt": null,
     "endAt": null,
     "venue": {
-      "name": null,
+      "name": "マチニワ",
       "address": null,
       "prefecture": null,
-      "city": null,
+      "city": "八戸市",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "実行委員会",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://toonippo.ismcdn.jp/mwimgs/0/2/1200wm/img_0226ec7d7b8c9d4e846c6410d7980edf364820.jpg",
@@ -25856,10 +25856,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T22:45:11.152Z",
-    "updatedAt": "2026-11-28T22:45:11.152Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-cefce397d3d4",
@@ -25872,17 +25872,17 @@
     "eventTypes": [
       "seminar"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-11-24T00:00:00+09:00",
+    "endAt": "2026-11-24T23:59:00+09:00",
     "venue": {
       "name": null,
       "address": null,
       "prefecture": "福岡県",
-      "city": null,
+      "city": "福岡市中央区",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "福岡県",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://www.nishinippon.co.jp/uploads/image/1964527/sns_IP261126JAA000559000.jpg",
@@ -25895,14 +25895,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-28T22:45:11.152Z",
-    "updatedAt": "2026-11-28T22:45:11.152Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-6b20c93961b6",
@@ -25961,20 +25961,20 @@
     "startAt": "2026-12-26T00:00:00+09:00",
     "endAt": "2026-12-26T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "一橋大学 一橋講堂",
       "address": "山形県酒田市",
       "prefecture": "山形県",
       "city": "酒田市",
       "latitude": 38.914639,
       "longitude": 139.836548
     },
-    "organizer": null,
+    "organizer": "合同会社NK",
     "officialUrl": "https://indigo748329.studio.site/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/194781/3/194781-3-aed9b4b521b8ca3526679f188ab36213-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "一般33,000円（学生割引あり）",
+    "isFree": false,
+    "reservationRequired": true,
     "sourceIds": [
       "src-9408f0054b13"
     ],
@@ -25985,10 +25985,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-29T23:03:37.647Z",
-    "updatedAt": "2026-11-29T23:03:37.647Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-b62f9c502ff3",
@@ -26045,13 +26045,13 @@
     "eventTypes": [
       "other"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-11-27T00:00:00+09:00",
+    "endAt": "2026-11-27T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "カシェットかくれ家ごはん",
       "address": null,
       "prefecture": "宮城県",
-      "city": null,
+      "city": "仙台市青葉区",
       "latitude": null,
       "longitude": null
     },
@@ -26068,14 +26068,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-29T23:03:37.647Z",
-    "updatedAt": "2026-11-29T23:03:37.647Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-0e1d194e96ea",
@@ -26088,13 +26088,13 @@
     "eventTypes": [
       "festival"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-11-28T00:00:00+09:00",
+    "endAt": "2026-11-28T23:59:00+09:00",
     "venue": {
       "name": null,
       "address": null,
       "prefecture": "熊本県",
-      "city": null,
+      "city": "熊本市",
       "latitude": null,
       "longitude": null
     },
@@ -26111,14 +26111,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-29T23:03:37.647Z",
-    "updatedAt": "2026-11-29T23:03:37.647Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-0600ed103259",
@@ -26158,10 +26158,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-01T07:35:09.819Z",
-    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-dccb3c65ba49",
@@ -26184,7 +26184,7 @@
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "株式会社イズミセ",
     "officialUrl": "https://likaman.net/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/32120/436/32120-436-35952f22cc735f77f3038cb8500dba2d-1280x670.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -26201,10 +26201,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-01T07:35:09.819Z",
-    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-7ad5f87ef3b4",
@@ -26245,10 +26245,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-01T07:35:09.819Z",
-    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-adf4314e65cb",
@@ -26264,14 +26264,14 @@
     "startAt": "2026-12-05T00:00:00+09:00",
     "endAt": "2026-12-05T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "庄内空港",
       "address": null,
       "prefecture": "宮崎県",
-      "city": null,
+      "city": "酒田市",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "庄内空港ビル",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://image.gallery.play.jp/ybc-news/articles/0c17fc3c8d3d40f8980a35ed45890e8f/d4ab9f17-c28b-42c3-9948-ce7458a1f8a5.jpg?w=1200",
@@ -26288,16 +26288,16 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-01T07:35:09.819Z",
-    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-b0ed1002ee1c",
     "slug": "e-b0ed1002ee1c",
-    "title": "12月5日京阪電気鉄道「京都・伏見の清酒 利き酒電車@中書島駅」開催",
-    "description": null,
+    "title": "京都・伏見の清酒 利き酒電車＠中書島駅",
+    "description": "伏見の17蔵元がそろえた新酒やにごり酒、大吟醸などの中から好きな銘柄を選び、駅に停まっている電車内とホームで飲み比べるイベントだ。蔵元の人たちも会場に来るほか、パンフレットを使って伏見の街を歩き、提携店で特典を受けられる。",
     "genres": [
       "sake"
     ],
@@ -26307,19 +26307,19 @@
     "startAt": "2026-12-05T00:00:00+09:00",
     "endAt": "2026-12-05T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "京阪電車 中書島駅 4番線の電車内およびホーム",
       "address": null,
       "prefecture": "京都府",
       "city": null,
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "京阪ホールディングス、京阪電気鉄道",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://cfi.railf.jp/cdn-cgi/image/width=400,format=jpeg/thm/2026/12/sq261205_keihan_kikizake.jpg",
-    "price": null,
-    "isFree": null,
+    "price": "無料（別途乗車券または入場券が必要）",
+    "isFree": true,
     "reservationRequired": null,
     "sourceIds": [
       "src-b0ed1002ee1c"
@@ -26331,16 +26331,16 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-01T07:35:09.819Z",
-    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-fe9e8329a70c",
     "slug": "e-fe9e8329a70c",
-    "title": "「若盛 初しぼりの会」12月5、26日に開催 小山市の西堀酒造",
-    "description": null,
+    "title": "若盛 初しぼりの会",
+    "description": "西堀酒造の明治蔵で、しぼっている最中のタンクから詰めた純米吟醸の生原酒を買える恒例の催しだ。試飲もでき、人気の新酒の酒粕詰め放題も行われる。",
     "genres": [
       "sake"
     ],
@@ -26350,20 +26350,20 @@
     "startAt": "2026-12-05T00:00:00+09:00",
     "endAt": "2026-12-05T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "西堀酒造 明治蔵",
       "address": null,
       "prefecture": null,
-      "city": null,
+      "city": "小山市",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "西堀酒造",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://soon.ismcdn.jp/mwimgs/d/7/1200wm/img_d727adc5ac45b1ed4dc52fb802520cd5290504.jpg",
     "price": null,
     "isFree": null,
-    "reservationRequired": null,
+    "reservationRequired": false,
     "sourceIds": [
       "src-fe9e8329a70c"
     ],
@@ -26374,10 +26374,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-01T07:35:09.819Z",
-    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-bd81d025ed19",
@@ -26390,8 +26390,8 @@
     "eventTypes": [
       "other"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-11-28T00:00:00+09:00",
+    "endAt": "2026-11-28T23:59:00+09:00",
     "venue": {
       "name": null,
       "address": null,
@@ -26400,7 +26400,7 @@
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "17LIVE",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://news.mynavi.jp/article/20261130-5445613/ogp_images/ogp.jpg",
@@ -26413,14 +26413,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-01T07:35:09.819Z",
-    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-54de6ec07a78",
@@ -26433,17 +26433,17 @@
     "eventTypes": [
       "festival"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-11-28T00:00:00+09:00",
+    "endAt": "2026-11-28T23:59:00+09:00",
     "venue": {
       "name": null,
       "address": null,
       "prefecture": "熊本県",
-      "city": null,
+      "city": "熊本市",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "株式会社獺祭",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://image.gallery.play.jp/kry-news/articles/08deec84b94244da99fa4e3044adf250/869ff0b8-3225-4ddb-a8c3-c7393f9c6614.jpg?w=1200",
@@ -26456,14 +26456,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-01T07:35:09.819Z",
-    "updatedAt": "2026-12-01T07:35:09.819Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-e693acd51249",
@@ -26503,38 +26503,38 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-02T14:23:32.544Z",
-    "updatedAt": "2026-12-02T14:23:32.544Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-fdd4e6fbad8e",
     "slug": "e-fdd4e6fbad8e",
-    "title": "岡山の地酒と銘菓のマリアージュ、おかやま館で試飲試食イベント",
-    "description": null,
+    "title": "岡山の地酒と銘菓のマリアージュ試飲試食イベント",
+    "description": "岡山県内の7つの酒蔵が造る計9銘柄の地酒を、それぞれに合う岡山の銘菓と一緒に味わえる。器には備前焼を使い、地酒と菓子の組み合わせを楽しめる。",
     "genres": [
       "sake"
     ],
     "eventTypes": [
       "tasting"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-12-04T00:00:00+09:00",
+    "endAt": "2026-12-06T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
+      "name": "晴れの国おかやま館",
+      "address": "岡山市北区表町",
       "prefecture": "岡山県",
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "岡山市北区",
+      "latitude": 34.66399,
+      "longitude": 133.929504
     },
-    "organizer": null,
+    "organizer": "岡山県観光連盟",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://chugoku-np.ismcdn.jp/mwimgs/a/1/-/img_a1145adf4a40ff1cf24b816685ab3980294734.png",
-    "price": null,
-    "isFree": null,
+    "price": "無料",
+    "isFree": true,
     "reservationRequired": null,
     "sourceIds": [
       "src-fdd4e6fbad8e"
@@ -26542,11 +26542,11 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-02T14:23:32.544Z",
-    "updatedAt": "2026-12-02T14:23:32.544Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
@@ -26703,7 +26703,7 @@
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "株式会社HIKKY",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/34617/533/34617-533-96a8cde9a73041058f5690c360d96ae3-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -26720,10 +26720,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-42f972e98de8",
@@ -26744,13 +26744,13 @@
     "endAt": "2026-12-25T23:59:00+09:00",
     "venue": {
       "name": "東京都足立区千住旭町42-1 東武北千住駅2階コンコース",
-      "address": null,
+      "address": "東京都足立区千住旭町42-1",
       "prefecture": "東京都",
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "足立区",
+      "latitude": 35.752808,
+      "longitude": 139.806046
     },
-    "organizer": null,
+    "organizer": "KURAND株式会社",
     "officialUrl": "https://kurand.jp",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/6894/773/6894-773-d3be12e649cbb90050cd4b772c9ab079-1500x1500.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -26767,10 +26767,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-ac990a0e4b1f",
@@ -26786,20 +26786,20 @@
     "startAt": "2026-12-17T00:00:00+09:00",
     "endAt": "2026-12-17T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "居酒屋革命 酔っ手羽 藤が丘駅前店",
       "address": "愛知県名古屋市名東区藤見が丘15",
       "prefecture": "愛知県",
       "city": "名古屋市",
       "latitude": 35.181675,
       "longitude": 137.021744
     },
-    "organizer": null,
+    "organizer": "ENRAVE株式会社",
     "officialUrl": "https://yotteba.co.jp/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/49183/204/49183-204-4c5fbfa5a0ce7603cb8f504d6c64472b-1740x811.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
     "price": null,
     "isFree": null,
-    "reservationRequired": null,
+    "reservationRequired": false,
     "sourceIds": [
       "src-ac990a0e4b1f"
     ],
@@ -26810,10 +26810,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-03T18:44:46.056Z",
-    "updatedAt": "2026-12-03T18:44:46.056Z",
+    "updatedAt": "2026-12-05T17:13:55.975Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-64d3d784653b",

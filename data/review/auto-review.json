@@ -3165,5 +3165,305 @@
     ],
     "todo": [],
     "rejected": []
+  },
+  {
+    "eventId": "evt-92b0bc6c303a",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "開催終了",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.prefecture",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-3752b167235e",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "2026年11月23日にすでに終わった音楽ライブの開催報告で、これから開催されるお酒のイベントではないため。",
+    "filled": [
+      "venue.name",
+      "venue.prefecture",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-159113ce49ff",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "2026年11月28日にすでに開催されたイベントの開催報告記事であり、これから開催されるイベントではないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.prefecture",
+      "venue.city"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-9ae9ce150570",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "ライブ配信アプリ上で34人のライバーが泡盛などの商品を紹介・販売するライブコマースの販促企画であり、一般の人が参加して酒を楽しむ試飲会やフェスなどのイベントではないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-6ee980d2ce4b",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "11月21日にすでに開催されたイベントの様子を伝える開催報告記事のため。",
+    "filled": [
+      "venue.name",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": [
+      "startDate"
+    ]
+  },
+  {
+    "eventId": "evt-cefce397d3d4",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "11月24日にすでに開かれた飲食店関係者向けセミナーの開催報告で、一般の人がこれから参加できるイベントではない。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-9408f0054b13",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "予防歯科・予防医療をテーマにした医療関係者向けのサミットであり、お酒のイベントではないため。",
+    "filled": [
+      "venue.name",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-126019127cee",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "11月27日に開かれたイベントを開催後に伝える記事で、これから開催されるイベントではない。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.city"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-0e1d194e96ea",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "11月28日にすでに開催された「熊本獺祭の会」の開催報告であり、これから開催されるイベントではないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.city"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-0600ed103259",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "クラフトビールブランドの事業承継を知らせる経営情報であり、一般参加型のイベント告知ではない。",
+    "filled": [],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-dccb3c65ba49",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "ECサイトで行うセット商品の抽選販売や福袋販売などの記念セールで、一般の人が会場に足を運んで参加するお酒のイベントではないため。",
+    "filled": [
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-7ad5f87ef3b4",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "ドコモのdポイント還元キャンペーンであり、一般の人が参加するお酒のイベントではないため。",
+    "filled": [],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-adf4314e65cb",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "宮崎県のグルメや土産物を販売する物産イベントで、本文にはお酒の提供や試飲が書かれていないため、お酒のイベントではない。",
+    "filled": [
+      "venue.name",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": [
+      "prefecture"
+    ]
+  },
+  {
+    "eventId": "evt-b0ed1002ee1c",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "開催終了",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-fe9e8329a70c",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "開催終了",
+    "filled": [
+      "title",
+      "description",
+      "venue.name",
+      "venue.city",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-bd81d025ed19",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "ライブ配信アプリ上でライバーが商品を紹介・販売するライブコマース企画であり、一般の人が参加してお酒を楽しむイベントではないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-54de6ec07a78",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "11月28日にすでに開催された「熊本獺祭の会」の開催報告記事であり、これから開催されるイベントの告知ではないため。",
+    "filled": [
+      "startAt",
+      "endAt",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-e693acd51249",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "クリスマス向けのグルメやギフト、スパークリング酒などの商品を紹介する通販特集であり、一般の人が参加するお酒のイベントではないため。",
+    "filled": [],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-fdd4e6fbad8e",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "pending",
+    "reason": "岡山の地酒と銘菓を無料で試飲・試食できる一般向けイベントで、記事配信日の時点ではまだ開催前だったため。",
+    "filled": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue.name",
+      "venue.address",
+      "venue.city",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [
+      "開催日が過去"
+    ],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-d336f0d25880",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "メタバースイベントに合わせて飲食店やカラオケ店が限定メニューやノベルティを出すコラボキャンペーンであり、お酒を主役にした一般参加型のイベントではないため。",
+    "filled": [
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-42f972e98de8",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "駅構内の期間限定ポップアップストアでお酒入りのカプセルトイを販売するもので、試飲や体験を主とするイベントではなく商品販売にあたるため。",
+    "filled": [
+      "venue.address",
+      "venue.city",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-ac990a0e4b1f",
+    "reviewedAt": "2026-12-05T17:13:55.975Z",
+    "decision": "hidden",
+    "reason": "居酒屋の新店舗オープンと、オープン当日に生ビールを1円で出す記念キャンペーンの告知で、お酒のイベントではないため。",
+    "filled": [
+      "venue.name",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
   }
 ]

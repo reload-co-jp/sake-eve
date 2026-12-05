@@ -10650,5 +10650,452 @@
       "publication"
     ],
     "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-92b0bc6c303a",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, venue.prefecture, venue.city, organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-92b0bc6c303a",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 開催終了"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-3752b167235e",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.prefecture, organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-3752b167235e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 2026年11月23日にすでに終わった音楽ライブの開催報告で、これから開催されるお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-159113ce49ff",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.prefecture, venue.city）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-159113ce49ff",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 2026年11月28日にすでに開催されたイベントの開催報告記事であり、これから開催されるイベントではないため。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-9ae9ce150570",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-9ae9ce150570",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ライブ配信アプリ上で34人のライバーが泡盛などの商品を紹介・販売するライブコマースの販促企画であり、一般の人が参加して酒を楽しむ試飲会やフェスなどのイベントではないため。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-6ee980d2ce4b",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.city, organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-6ee980d2ce4b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 11月21日にすでに開催されたイベントの様子を伝える開催報告記事のため。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-cefce397d3d4",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.city, organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-cefce397d3d4",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 11月24日にすでに開かれた飲食店関係者向けセミナーの開催報告で、一般の人がこれから参加できるイベントではない。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-9408f0054b13",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-9408f0054b13",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 予防歯科・予防医療をテーマにした医療関係者向けのサミットであり、お酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-126019127cee",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, venue.city）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-126019127cee",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 11月27日に開かれたイベントを開催後に伝える記事で、これから開催されるイベントではない。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-0e1d194e96ea",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.city）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-0e1d194e96ea",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 11月28日にすでに開催された「熊本獺祭の会」の開催報告であり、これから開催されるイベントではないため。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-0600ed103259",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: クラフトビールブランドの事業承継を知らせる経営情報であり、一般参加型のイベント告知ではない。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-dccb3c65ba49",
+    "action": "update",
+    "changedFields": [
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-dccb3c65ba49",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ECサイトで行うセット商品の抽選販売や福袋販売などの記念セールで、一般の人が会場に足を運んで参加するお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-7ad5f87ef3b4",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ドコモのdポイント還元キャンペーンであり、一般の人が参加するお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-adf4314e65cb",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.city, organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-adf4314e65cb",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 宮崎県のグルメや土産物を販売する物産イベントで、本文にはお酒の提供や試飲が書かれていないため、お酒のイベントではない。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-b0ed1002ee1c",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-b0ed1002ee1c",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 開催終了"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-fe9e8329a70c",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.city, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-fe9e8329a70c",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 開催終了"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-bd81d025ed19",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-bd81d025ed19",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ライブ配信アプリ上でライバーが商品を紹介・販売するライブコマース企画であり、一般の人が参加してお酒を楽しむイベントではないため。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-54de6ec07a78",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.city, organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-54de6ec07a78",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 11月28日にすでに開催された「熊本獺祭の会」の開催報告記事であり、これから開催されるイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-e693acd51249",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: クリスマス向けのグルメやギフト、スパークリング酒などの商品を紹介する通販特集であり、一般の人が参加するお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-fdd4e6fbad8e",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, venue.address, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-d336f0d25880",
+    "action": "update",
+    "changedFields": [
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-d336f0d25880",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: メタバースイベントに合わせて飲食店やカラオケ店が限定メニューやノベルティを出すコラボキャンペーンであり、お酒を主役にした一般参加型のイベントではないため。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-42f972e98de8",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.address, venue.city, organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-42f972e98de8",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 駅構内の期間限定ポップアップストアでお酒入りのカプセルトイを販売するもので、試飲や体験を主とするイベントではなく商品販売にあたるため。"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-ac990a0e4b1f",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-12-05T17:13:55.975Z",
+    "collection": "events",
+    "id": "evt-ac990a0e4b1f",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 居酒屋の新店舗オープンと、オープン当日に生ビールを1円で出す記念キャンペーンの告知で、お酒のイベントではないため。"
   }
 ]
