@@ -28387,5 +28387,48 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "published"
+  },
+  {
+    "id": "evt-99ae13f40a78",
+    "slug": "e-99ae13f40a78",
+    "title": "【札幌市西区】たらこ・明太子製造直売所「マルスイフーズ」が日頃の感謝を込めた“冬の大感謝祭”を７日間限定で開催！",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-11T00:00:00+09:00",
+    "endAt": "2026-12-18T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "〒063-0835 北海道札幌市西区発寒15条3丁目3-80",
+      "prefecture": "北海道",
+      "city": "札幌市",
+      "latitude": 43.104511,
+      "longitude": 141.295837
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/171979/8/171979-8-436ba9db1875c9170b7a9d3c0eeddef6-3900x2600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-99ae13f40a78"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-06T23:06:53.130Z",
+    "updatedAt": "2026-12-06T23:06:53.130Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
   }
 ]

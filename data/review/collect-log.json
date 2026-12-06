@@ -2781,5 +2781,51 @@
     },
     "validationErrors": [],
     "written": false
+  },
+  {
+    "startedAt": "2026-12-06T23:05:14.070Z",
+    "finishedAt": "2026-12-06T23:07:02.306Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得失敗 https://prtimes.jp/main/html/rd/p/000000002.000194939.html: HTTP 404: https://prtimes.jp/main/html/rd/p/000000002.000194939.html / 詳細取得29件 / 失敗1件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "error",
+        "items": 0,
+        "message": "HTTP 500: https://news.ceek.jp/search.cgi?q=%E9%85%92%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88&feed=1"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 200,
+      "irrelevant": 199,
+      "duplicateUrl": 0,
+      "added": 1,
+      "needsReview": 1,
+      "autoPublished": 0,
+      "duplicateCandidates": 0,
+      "autoHidden": 0,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 1
+    },
+    "validationErrors": [],
+    "written": true
   }
 ]
