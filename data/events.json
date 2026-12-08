@@ -28430,5 +28430,699 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
+  },
+  {
+    "id": "evt-728dd9de2ab7",
+    "slug": "e-728dd9de2ab7",
+    "title": "【鵠沼海浜公園 HUG-RIDE PARK】日本三大イルミネーション「湘南の宝石」に今年も参画！光のオブジェが「ツボミ」に進化、『鵠沼クリスマスマルシェ2026』も初開催",
+    "description": null,
+    "genres": [
+      "beer",
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "seminar",
+      "market"
+    ],
+    "startAt": "2026-12-18T00:00:00+09:00",
+    "endAt": "2027-01-11T23:59:00+09:00",
+    "venue": {
+      "name": "鵠沼海浜公園 HUG-RIDE PARK (神奈川県藤沢市鵠沼海岸4丁目4-1)ガーデンゾーン・芝生周辺",
+      "address": null,
+      "prefecture": "神奈川県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://www.odakyu-sc.com/kugenuma_houseki2026/",
+    "ticketUrl": null,
+    "imageUrl": "/images/events/evt-728dd9de2ab7.webp",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-728dd9de2ab7"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "published"
+  },
+  {
+    "id": "evt-9015e3302bc0",
+    "slug": "e-9015e3302bc0",
+    "title": "音色と美食でNYの夜を再現する、一夜限りのラグジュアリー ディナー　ベンジャミン ステーキハウス 六本木店、特別企画「新春ピアノ生演奏イベント」",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2027-01-09T00:00:00+09:00",
+    "endAt": "2027-01-09T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "東京都港区)は",
+      "prefecture": "東京都",
+      "city": "港区",
+      "latitude": 35.658054,
+      "longitude": 139.751663
+    },
+    "organizer": null,
+    "officialUrl": "https://benjaminsteakhouse.jp/location/roppongi/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/19589/141/19589-141-9252f635805db31d911bafe1cc9a3af9-3900x2194.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-9015e3302bc0"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-69368a58dd8b",
+    "slug": "e-69368a58dd8b",
+    "title": "Kuradashi、群馬・栃木の「酒の中村」3店舗に「Kuradashiコーナー」を設置",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "market"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": "群馬県館林市下早川田町708-2",
+      "prefecture": "群馬県",
+      "city": "館林市",
+      "latitude": 36.267921,
+      "longitude": 139.546158
+    },
+    "organizer": null,
+    "officialUrl": "https://nakamura-liquor.jp/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/14485/760/14485-760-e6a70d1cfca5544f0b266d18235705e7-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-69368a58dd8b"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-728733d002c2",
+    "slug": "e-728733d002c2",
+    "title": "全国18蔵が新橋に集結！『にほんしゅ ひと巡り ―新橋 2026―』に千葉の老舗酒蔵『宮崎酒造店』が出展。イベント会場で新銘柄「無粋」「初」「風花」など3種を先行初解禁",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-12T00:00:00+09:00",
+    "endAt": "2026-12-12T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "千葉県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://minenosei.jp/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/111326/49/111326-49-673118364ac4abdd9e6d31b287b88c35-1491x929.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-728733d002c2"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-00e8ca344344",
+    "slug": "e-00e8ca344344",
+    "title": "能登復興を「発酵×お笑い」で応援！「発酵-1グランプリ2026」　12月19日に大阪・心斎橋で初開催",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "tasting"
+    ],
+    "startAt": "2026-12-19T00:00:00+09:00",
+    "endAt": "2026-12-19T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "大阪府",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/195985/1/195985-1-7528dc54f8ee23d86e35a96c887cf37d-1672x941.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-00e8ca344344"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-240b5cacce8e",
+    "slug": "e-240b5cacce8e",
+    "title": "～「GREEN×EXPO 2027」開催に向け全国の飲食店と連携～「GREEN×EXPO 2027 応援店」参加店舗一覧を特設サイトで公開！",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-10-20T00:00:00+09:00",
+    "endAt": "2027-03-19T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://pr.gnavi.co.jp/promo/green-table-fair/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/1511/1723/1511-1723-4fcfdc3da8cb5e9f5105c672489205ec-931x732.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-240b5cacce8e"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-c84923155432",
+    "slug": "e-c84923155432",
+    "title": "山下本気うどんが柏モディで 「周年祭」を開催予定！さらに月に一度の定期キャンペーンも実施！「山下本気うどんの日」を12月11日(金)に開催！",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-11T00:00:00+09:00",
+    "endAt": "2026-12-11T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/27681/400/27681-400-e6c6f0551b8b2a7de49180e8326ac6b1-2880x1252.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-c84923155432"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-f66ca2ddbafa",
+    "slug": "e-f66ca2ddbafa",
+    "title": "白井屋ホテル　群馬県内、全24酒蔵の地酒が楽しめる日本酒バー誕生「SHIROIYA the SAKE BAR MATCHA-TEI/白井屋ザ・酒バー 真茶亭」2027年1月8日（金）オープン",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "festival",
+      "tour"
+    ],
+    "startAt": "2027-01-08T00:00:00+09:00",
+    "endAt": "2027-01-10T23:59:00+09:00",
+    "venue": {
+      "name": "真茶亭(群馬県前橋市本町2-2-15 白井屋ホテル)",
+      "address": "群馬県前橋市本町2-2-15 白井屋ホテル",
+      "prefecture": "群馬県",
+      "city": "前橋市",
+      "latitude": 36.390194,
+      "longitude": 139.069977
+    },
+    "organizer": null,
+    "officialUrl": "https://www.gunma-saketsugu.jp/matchatei/",
+    "ticketUrl": null,
+    "imageUrl": "/images/events/evt-f66ca2ddbafa.webp",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-f66ca2ddbafa"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "published"
+  },
+  {
+    "id": "evt-d7b1af66a765",
+    "slug": "e-d7b1af66a765",
+    "title": "2027年も日本最大級、地酒の祭典『にいがた酒の陣2027』3月に朱鷺メッセにて開催",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting"
+    ],
+    "startAt": "2027-01-05T00:00:00+09:00",
+    "endAt": "2027-01-12T23:59:00+09:00",
+    "venue": {
+      "name": "「朱鷺メッセ」 展示ホール",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://eplus.jp/sakenojin/",
+    "ticketUrl": null,
+    "imageUrl": "https://spice.eplus.jp/images/Ci2u31huyZFx1UntBH1zurZawEhTRszu7hjBAJ1lBBiHRzCP5PYFZGisrFtp7Odh",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-d7b1af66a765"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-2eeaf1857367",
+    "slug": "e-2eeaf1857367",
+    "title": "にぎわい創出イベント“Mフェス\"開催 松山市でお酒やグルメを堪能する大人の週末「銀天横丁」【愛媛】",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2027-02-03T00:00:00+09:00",
+    "endAt": "2027-02-03T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://fnn.ismcdn.jp/mwimgs/a/4/1200/img_a461f93734938b346e1d52b0d184dbec23578.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-2eeaf1857367"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-771b2ffb32fa",
+    "slug": "e-771b2ffb32fa",
+    "title": "「お酒を控えましょう」とは言わない病院…美尻フェスタや心肺蘇生法ディスコで「売上107%増、離職率12%→4.5%」のカラクリ | ビジネス",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-08T00:00:00+09:00",
+    "endAt": "2026-12-08T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://tk.ismcdn.jp/mwimgs/5/c/1200xm/img_5c4b4dfc1c62a7fae6364fdbc8f237aa394521.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-771b2ffb32fa"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-4987ede7c0a0",
+    "slug": "e-4987ede7c0a0",
+    "title": "県産品で\"マリアージュ\" 酒とつまみの新しい組み合わせを楽しむ 百貨店初のイベントが開幕 秋田市",
+    "description": null,
+    "genres": [
+      "wine",
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://image.gallery.play.jp/abs-news/articles/58822f3b66f64beaaea7cd683899d208/4df61415-1041-4d53-b918-3dc4e397b349.jpg?w=1200",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-4987ede7c0a0"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-9bdab736b9c4",
+    "slug": "e-9bdab736b9c4",
+    "title": "小山・ロブレで「クラフトビール祭り」12月12、13日",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-12T00:00:00+09:00",
+    "endAt": "2026-12-12T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://soon.ismcdn.jp/mwimgs/d/5/1200wm/img_d5a600b8fb68c0ced60bff5bc0d10455157500.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-9bdab736b9c4"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-b759f0851f5d",
+    "slug": "e-b759f0851f5d",
+    "title": "《筑波大学の学園祭を満喫》「いいですよ」悠仁さまツーショット撮影に快諾! お酒の席はお預けも「GPA4.0超え」の充実キャンパスライフ《2026年12月Choice》",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-09-21T00:00:00+09:00",
+    "endAt": "2026-09-21T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://jprime.ismcdn.jp/mwimgs/c/2/-/img_c29b5988ad70f8f56f15917d1427f7ac126181.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-b759f0851f5d"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-d5e6c14a0471",
+    "slug": "e-d5e6c14a0471",
+    "title": "高校球児ら飲酒運転防止訴え 八王子市で交通安全イベント",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": null,
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-d5e6c14a0471"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-3e84605273e8",
+    "slug": "e-3e84605273e8",
+    "title": "伏見の清酒まいります 中書島駅 電車内で利き酒イベント",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "tasting"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": null,
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-3e84605273e8"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
   }
 ]

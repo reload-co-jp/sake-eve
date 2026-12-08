@@ -2827,5 +2827,51 @@
     },
     "validationErrors": [],
     "written": true
+  },
+  {
+    "startedAt": "2026-12-08T05:32:29.868Z",
+    "finishedAt": "2026-12-08T05:37:24.440Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://shigahochi.co.jp//articles/A127916P59E: アクセス制限 (HTTP 429) のため中止: https://shigahochi.co.jp//articles/A127916P59E / 詳細取得失敗 https://www.iwanichi.co.jp/2026/12/08/18632209/: fetch failed / 詳細取得失敗 https://natalie.mu/music/news/701529: HTTP 405: https://natalie.mu/music/news/701529 / 詳細取得失敗 https://www.gamer.ne.jp/news/202612060002/: アクセス制限 (HTTP 403) のため中止: https://www.gamer.ne.jp/news/202612060002/ / 詳細取得26件 / 失敗4件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 284,
+      "duplicateUrl": 0,
+      "added": 16,
+      "needsReview": 13,
+      "autoPublished": 2,
+      "duplicateCandidates": 2,
+      "autoHidden": 1,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 3
+    },
+    "validationErrors": [],
+    "written": true
   }
 ]

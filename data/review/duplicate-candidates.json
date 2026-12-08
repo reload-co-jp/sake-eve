@@ -535,5 +535,24 @@
       "similar_title"
     ],
     "detectedAt": "2026-12-03T18:44:46.056Z"
+  },
+  {
+    "eventId": "evt-b759f0851f5d",
+    "candidateEventId": "evt-58c620a9cd12",
+    "score": 0.89,
+    "reasons": [
+      "similar_title",
+      "same_start_date"
+    ],
+    "detectedAt": "2026-12-08T05:37:09.263Z"
+  },
+  {
+    "eventId": "evt-3e84605273e8",
+    "candidateEventId": "evt-58ec6b246a0d",
+    "score": 0.67,
+    "reasons": [
+      "similar_title"
+    ],
+    "detectedAt": "2026-12-08T05:37:09.263Z"
   }
 ]

@@ -21649,5 +21649,527 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-728dd9de2ab7",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000318.000063373.html",
+    "title": "【鵠沼海浜公園 HUG-RIDE PARK】日本三大イルミネーション「湘南の宝石」に今年も参画！光のオブジェが「ツボミ」に進化、『鵠沼クリスマスマルシェ2026』も初開催",
+    "publisher": "株式会社小田急ＳＣディベロップメント",
+    "publishedAt": "2026-12-03T10:00:02+09:00",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "c32922ebcbaaf1783459e13c3b0a9d8f29a3f8e96728f31abb848f4faf7a19e0",
+    "relatedEventIds": [
+      "evt-728dd9de2ab7"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "wine"
+      ],
+      "eventTypes": [
+        "festival",
+        "seminar",
+        "market"
+      ],
+      "startDate": "2026-12-18",
+      "endDate": "2027-01-11",
+      "dateSource": "label",
+      "venueName": "鵠沼海浜公園 HUG-RIDE PARK (神奈川県藤沢市鵠沼海岸4丁目4-1)ガーデンゾーン・芝生周辺",
+      "address": null,
+      "prefecture": "神奈川県",
+      "city": null,
+      "officialUrl": "https://www.odakyu-sc.com/kugenuma_houseki2026/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-9015e3302bc0",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000141.000019589.html",
+    "title": "音色と美食でNYの夜を再現する、一夜限りのラグジュアリー ディナー　ベンジャミン ステーキハウス 六本木店、特別企画「新春ピアノ生演奏イベント」",
+    "publisher": "株式会社オーイズミフーズ",
+    "publishedAt": "2026-12-08T11:30:01+09:00",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "822821c1789c3ac63149f616c4410aef3aa13cf04f56bd33fb6fe30b7d435355",
+    "relatedEventIds": [
+      "evt-9015e3302bc0"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "dateSource": "text",
+      "venueName": null,
+      "address": "東京都港区)は",
+      "prefecture": "東京都",
+      "city": "港区",
+      "officialUrl": "https://benjaminsteakhouse.jp/location/roppongi/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-69368a58dd8b",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000760.000014485.html",
+    "title": "Kuradashi、群馬・栃木の「酒の中村」3店舗に「Kuradashiコーナー」を設置",
+    "publisher": "株式会社クラダシ",
+    "publishedAt": "2026-12-08T11:00:02+09:00",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "fddff53616490ce44726d1cdcd2e6eac9db592ea0dc466e7efa1d88eed4e7918",
+    "relatedEventIds": [
+      "evt-69368a58dd8b"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "market"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": "群馬県館林市下早川田町708-2",
+      "prefecture": "群馬県",
+      "city": "館林市",
+      "officialUrl": "https://nakamura-liquor.jp/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-728733d002c2",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000111326.html",
+    "title": "全国18蔵が新橋に集結！『にほんしゅ ひと巡り ―新橋 2026―』に千葉の老舗酒蔵『宮崎酒造店』が出展。イベント会場で新銘柄「無粋」「初」「風花」など3種を先行初解禁",
+    "publisher": "株式会社穴太ホールディングス",
+    "publishedAt": "2026-12-08T11:30:01+09:00",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "b6acdded5957e3da4a0538789f9791acf837a39d1d583612eb5b944615b79ddd",
+    "relatedEventIds": [
+      "evt-728733d002c2"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": "千葉県",
+      "city": null,
+      "officialUrl": "https://minenosei.jp/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-00e8ca344344",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000195985.html",
+    "title": "能登復興を「発酵×お笑い」で応援！「発酵-1グランプリ2026」　12月19日に大阪・心斎橋で初開催",
+    "publisher": "株式会社里山発酵研究所",
+    "publishedAt": "2026-12-08T10:31:00+09:00",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "cb1258269c2facc70f33be7f1f760b0644de17db2afc6a1d4b54c98d8de2a3d2",
+    "relatedEventIds": [
+      "evt-00e8ca344344"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": "大阪府",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-240b5cacce8e",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000001723.000001511.html",
+    "title": "～「GREEN×EXPO 2027」開催に向け全国の飲食店と連携～「GREEN×EXPO 2027 応援店」参加店舗一覧を特設サイトで公開！",
+    "publisher": "株式会社ぐるなび",
+    "publishedAt": "2026-12-08T11:00:02+09:00",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "b944d5a805b496ec38d6dba08d005400ba19c3b3812debe83c9764e85d29c934",
+    "relatedEventIds": [
+      "evt-240b5cacce8e"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-10-20",
+      "endDate": "2027-03-19",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://pr.gnavi.co.jp/promo/green-table-fair/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-c84923155432",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000400.000027681.html",
+    "title": "山下本気うどんが柏モディで 「周年祭」を開催予定！さらに月に一度の定期キャンペーンも実施！「山下本気うどんの日」を12月11日(金)に開催！",
+    "publisher": "株式会社ガーデン",
+    "publishedAt": "2026-12-08T11:00:02+09:00",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "cede83d96253be8238dc10d3440f89348bcdd6336fd80fb3879dbfa20604ff35",
+    "relatedEventIds": [
+      "evt-c84923155432"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-f66ca2ddbafa",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000203.000052360.html",
+    "title": "白井屋ホテル　群馬県内、全24酒蔵の地酒が楽しめる日本酒バー誕生「SHIROIYA the SAKE BAR MATCHA-TEI/白井屋ザ・酒バー 真茶亭」2027年1月8日（金）オープン",
+    "publisher": "白井屋ホテル株式会社",
+    "publishedAt": "2026-12-08T11:00:04+09:00",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "9bd26404575bce84c43e3b6c5ae0600699cef4cb140900182184e20c4140146c",
+    "relatedEventIds": [
+      "evt-f66ca2ddbafa"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival",
+        "tour"
+      ],
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-10",
+      "dateSource": "label",
+      "venueName": "真茶亭(群馬県前橋市本町2-2-15 白井屋ホテル)",
+      "address": "群馬県前橋市本町2-2-15 白井屋ホテル",
+      "prefecture": "群馬県",
+      "city": "前橋市",
+      "officialUrl": "https://www.gunma-saketsugu.jp/matchatei/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-d7b1af66a765",
+    "sourceType": "news",
+    "url": "http://spice.eplus.jp/articles/350654",
+    "title": "2027年も日本最大級、地酒の祭典『にいがた酒の陣2027』3月に朱鷺メッセにて開催",
+    "publisher": "SPICE（スパイス）｜エンタメ特化型情報メディア スパイス",
+    "publishedAt": "2026-12-08T03:00:00.000Z",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "9cc72f8440479cb4af919fac93e76725167a1dafde44f78e87b71aab085a76de",
+    "relatedEventIds": [
+      "evt-d7b1af66a765"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting"
+      ],
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-12",
+      "dateSource": "label",
+      "venueName": "「朱鷺メッセ」 展示ホール",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://eplus.jp/sakenojin/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-2eeaf1857367",
+    "sourceType": "news",
+    "url": "https://www.fnn.jp/articles/-/1167144",
+    "title": "にぎわい創出イベント“Mフェス\"開催 松山市でお酒やグルメを堪能する大人の週末「銀天横丁」【愛媛】",
+    "publisher": "FNNプライムオンライン",
+    "publishedAt": "2026-12-08T02:55:00.000Z",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "3775f63d5571eef4eed9179ed15b398d334a52e08ad9e7ae6b00b7bdb94152f2",
+    "relatedEventIds": [
+      "evt-2eeaf1857367"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2027-02-03",
+      "endDate": "2027-02-03",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-771b2ffb32fa",
+    "sourceType": "news",
+    "url": "https://toyokeizai.net/articles/-/966512?display=b",
+    "title": "「お酒を控えましょう」とは言わない病院…美尻フェスタや心肺蘇生法ディスコで「売上107%増、離職率12%→4.5%」のカラクリ | ビジネス",
+    "publisher": "東洋経済オンライン",
+    "publishedAt": "2026-12-07T21:15:00.000Z",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "f81d6a5f5a2d203ca5518ad8b2c9f10c943031ae7cf559e377b5ca1f12cd9cd9",
+    "relatedEventIds": [
+      "evt-771b2ffb32fa"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-08",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-4987ede7c0a0",
+    "sourceType": "news",
+    "url": "https://news.ntv.co.jp/category/economy/abeb86acdb92e74a3aa85a31ca40a22a3c",
+    "title": "県産品で\"マリアージュ\" 酒とつまみの新しい組み合わせを楽しむ 百貨店初のイベントが開幕 秋田市",
+    "publisher": "ABS NEWS NNN",
+    "publishedAt": "2026-12-07T08:40:00.000Z",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "b75d6515c05b06200bd4756b9a8e550c81b8e866536c97a6ebf4c144484ca9e1",
+    "relatedEventIds": [
+      "evt-4987ede7c0a0"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine",
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-9bdab736b9c4",
+    "sourceType": "news",
+    "url": "https://www.shimotsuke.co.jp/articles/-/1473134",
+    "title": "小山・ロブレで「クラフトビール祭り」12月12、13日",
+    "publisher": "下野新聞デジタル",
+    "publishedAt": "2026-12-07T05:10:00.000Z",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "614c7cdab95d7a796c2861f7057cc0cbf00e3c12a9d34bf9989e2b541e148464",
+    "relatedEventIds": [
+      "evt-9bdab736b9c4"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-b759f0851f5d",
+    "sourceType": "news",
+    "url": "https://www.jprime.jp/articles/-/45034",
+    "title": "《筑波大学の学園祭を満喫》「いいですよ」悠仁さまツーショット撮影に快諾! お酒の席はお預けも「GPA4.0超え」の充実キャンパスライフ《2026年12月Choice》",
+    "publisher": "週刊女性PRIME",
+    "publishedAt": "2026-12-06T21:45:00.000Z",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "ae78418066cc3ababe1f75710e8a9ab46504e4df4f15975be3ebe052430c7b6f",
+    "relatedEventIds": [
+      "evt-b759f0851f5d"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-09-21",
+      "endDate": "2026-09-21",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-58c620a9cd12"
+      ]
+    }
+  },
+  {
+    "id": "src-d5e6c14a0471",
+    "sourceType": "news",
+    "url": "https://www.fnn.jp/articles/-/1165928",
+    "title": "高校球児ら飲酒運転防止訴え 八王子市で交通安全イベント",
+    "publisher": "FNN : フジテレビ",
+    "publishedAt": "2026-12-05T21:33:00.000Z",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "9727b04c4727c8d739e0f4a3071ef9ee8e386d42ce703c3539b56daa15bd1c34",
+    "relatedEventIds": [
+      "evt-d5e6c14a0471"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-3e84605273e8",
+    "sourceType": "news",
+    "url": "https://www.yomiuri.co.jp/local/kyoto/news/20261205-GYTNT00206/",
+    "title": "伏見の清酒まいります 中書島駅 電車内で利き酒イベント",
+    "publisher": "読売新聞",
+    "publishedAt": "2026-12-05T20:00:00.000Z",
+    "fetchedAt": "2026-12-08T05:37:09.263Z",
+    "contentHash": "0e2e54050bb89528710c0bad7a9435d092212d68959f9552dd567f2f75780adf",
+    "relatedEventIds": [
+      "evt-3e84605273e8"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-58ec6b246a0d"
+      ]
+    }
   }
 ]
