@@ -22171,5 +22171,168 @@
         "evt-58ec6b246a0d"
       ]
     }
+  },
+  {
+    "id": "src-c28f71bbaad2",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000001561.000034897.html",
+    "title": "おふろcafe でサウナあがりのクラフトビール「After SAUNA PILS（アフターサウナピルス）」発売開始",
+    "publisher": "株式会社ONDOホールディングス",
+    "publishedAt": "2026-12-09T10:00:03+09:00",
+    "fetchedAt": "2026-12-09T02:21:45.879Z",
+    "contentHash": "964ab4a3640aa729b6ce03205de687714b91694d2cc5182f24cdf4abd50858f9",
+    "relatedEventIds": [
+      "evt-c28f71bbaad2"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-128429e6014f",
+    "sourceType": "news",
+    "url": "https://brasilnippou.com/ja/articles/261209-22colonia",
+    "title": "JETROプロ向け試食イベント=輸入開始の日本産ホタテなど=スパークリング日本酒も試飲",
+    "publisher": "南米の鼓動をキャッチ！ ブラジル日報",
+    "publishedAt": "2026-12-08T23:00:02.000Z",
+    "fetchedAt": "2026-12-09T02:21:45.879Z",
+    "contentHash": "e39e95bf12f91f1665b5540d80acf3da7312a2a673fe3311c007de8814c672a6",
+    "relatedEventIds": [
+      "evt-128429e6014f"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tasting",
+        "seminar"
+      ],
+      "startDate": "2026-11-23",
+      "endDate": "2026-11-23",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-4f28eaad420a",
+    "sourceType": "news",
+    "url": "https://hicbc.com/magazine/article/?id=radichubu-66070",
+    "title": "ピン芸人のイベント『酒井直斗の独り言2026』の舞台裏と後日談",
+    "publisher": "CBCマガジン",
+    "publishedAt": "2026-12-08T20:55:00.000Z",
+    "fetchedAt": "2026-12-09T02:21:45.879Z",
+    "contentHash": "1b01d5888afc0c38df7e712d0d67a86c3726c8ec6cc10ce1d85c74ce47777698",
+    "relatedEventIds": [
+      "evt-4f28eaad420a"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-bcf94fef78dc",
+    "sourceType": "news",
+    "url": "https://www.oita-press.co.jp/1010000000/2026/12/08/JDC2026120802525",
+    "title": "「飲酒運転根絶を」大分県などがイベントで呼びかけ 忘年会シーズン、チラシなど配布",
+    "publisher": "大分合同新聞",
+    "publishedAt": "2026-12-08T11:18:00.000Z",
+    "fetchedAt": "2026-12-09T02:21:45.879Z",
+    "contentHash": "64e10de5627623efa75cf06e81121c47e87c4ca9f7544091ecdc086e097c7df9",
+    "relatedEventIds": [
+      "evt-bcf94fef78dc"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "seminar"
+      ],
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": "大分県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-ed09de5e8098",
+    "sourceType": "news",
+    "url": "https://izu.keizai.biz/headline/2646/",
+    "title": "沼津・仲見世商店街でクラフトビールフェス 県東部10ブルワリーが集結",
+    "publisher": "沼津経済新聞",
+    "publishedAt": "2026-12-08T09:33:45.000Z",
+    "fetchedAt": "2026-12-09T02:21:45.879Z",
+    "contentHash": "5bb4c5447904ab49259c1b49dcf945031ce851b411c9d094edcd961172530b86",
+    "relatedEventIds": [
+      "evt-ed09de5e8098"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "festival",
+        "seminar",
+        "market"
+      ],
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]
