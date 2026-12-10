@@ -2919,5 +2919,51 @@
     },
     "validationErrors": [],
     "written": true
+  },
+  {
+    "startedAt": "2026-12-10T06:33:02.247Z",
+    "finishedAt": "2026-12-10T06:40:44.476Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "ok",
+        "items": 30,
+        "message": "検索ヒット595件 / 未取得459件 / 候補298件 / 詳細取得30件 / 次回へ繰越268件"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://tetsudo-ch.com/13045792.html: アクセス制限 (HTTP 403) のため中止: https://tetsudo-ch.com/13045792.html / 詳細取得失敗 http://spice.eplus.jp/articles/350532: アクセス制限 (HTTP 403) のため中止: http://spice.eplus.jp/articles/350532 / 詳細取得28件 / 失敗2件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 330,
+      "irrelevant": 284,
+      "duplicateUrl": 4,
+      "added": 42,
+      "needsReview": 33,
+      "autoPublished": 4,
+      "duplicateCandidates": 5,
+      "autoHidden": 9,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 12
+    },
+    "validationErrors": [],
+    "written": true
   }
 ]

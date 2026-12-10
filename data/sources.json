@@ -22334,5 +22334,1388 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-8a527fad2f33",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000047.000140757.html",
+    "title": "新潟県十日町市のリゾートホテル ベルナティオ | 大人気美食イベント「BEL NIGHT-ベルナイト- 二人の副総料理長による饗宴」1/15(金)開催",
+    "publisher": "株式会社当間高原リゾート",
+    "publishedAt": "2026-12-10T14:10:01+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "8e58e62203494730d10fb17673342111884da077e3e226a8c58346e6743a1249",
+    "relatedEventIds": [
+      "evt-8a527fad2f33"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine",
+        "sake"
+      ],
+      "eventTypes": [
+        "festival",
+        "tour"
+      ],
+      "startDate": "2027-01-15",
+      "endDate": "2027-01-15",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": "新潟県",
+      "city": null,
+      "officialUrl": "https://www.belnatio.com",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-e4af322004f7",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000002693.000030117.html",
+    "title": "石川・能登復興支援 食べて応援！ ～旅する気分で地域の食材を味わおう～産地と技の饗宴 石川・能登フェア　開催のお知らせ",
+    "publisher": "日本ホテル株式会社",
+    "publishedAt": "2026-12-10T14:10:01+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "e5825c17cf8fcc5b26d27fcd5f11c79fd1bfae4b075ac0f5ff0ef95b2a260efe",
+    "relatedEventIds": [
+      "evt-e4af322004f7"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-01-12",
+      "endDate": "2027-02-28",
+      "dateSource": "label",
+      "venueName": null,
+      "address": "長野県長野市南石堂町1346番地 / 代表取締役社長兼総支配人:佐藤 匡)の日本料理「しなの」では",
+      "prefecture": "長野県",
+      "city": "長野市",
+      "officialUrl": "https://notomotto.com/fair/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-12ca694c369c",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000027.000084403.html",
+    "title": "第10回さいとう・たかを賞 受賞作決定 ！10周年を記念した特別展も開催",
+    "publisher": "一般社団法人マンガナイト",
+    "publishedAt": "2026-12-10T12:00:02+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "237220a97082984a866297f5dd9397b58c52150719e5069f27e0e51d79c77627",
+    "relatedEventIds": [
+      "evt-12ca694c369c"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-18",
+      "endDate": "2027-03-28",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-f2ae034cc01b",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000789.000017486.html",
+    "title": "【藍屋】年末年始の食卓に福を呼ぶ！「福を招く！縁起物プレゼントキャンペーン」を12月10日（木）より開催",
+    "publisher": "株式会社すかいらーくホールディングス",
+    "publishedAt": "2026-12-10T11:30:01+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "36f057ef2ad5a9e7df3063c9533cff8d5953042532b3a0d402b5e31f28c56cb4",
+    "relatedEventIds": [
+      "evt-f2ae034cc01b"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "whisky",
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://www.skylark.co.jp/aiya/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-21c057161166",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000084250.html",
+    "title": "アプリ不要！スマホ片手に市内25か所の名所を巡る冬のデジタル探訪『加古川デジタルBINGOスタンプラリー』開催中！",
+    "publisher": "加古川市",
+    "publishedAt": "2026-12-10T14:00:02+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "2653332d2ae2848be5319b7a82d19c207b9aacaefc0ab8cf61934f98c8eabd33",
+    "relatedEventIds": [
+      "evt-21c057161166"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-11-21",
+      "endDate": "2027-02-21",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://kakogawa-digi-stamprally.jp/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-4606746fca3f",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000113.000013119.html",
+    "title": "「日常以上、特別未満」の食卓を彩る、南仏のヴァラエタルワイン新ブランド　『Fleurisse（フルリッセ）』12月10日（木）発売",
+    "publisher": "株式会社フィラディス",
+    "publishedAt": "2026-12-10T14:00:02+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "0504815f33809a317c710a920955c4941f3cf6fd7f9f8c8efdb1a5284582b9cc",
+    "relatedEventIds": [
+      "evt-4606746fca3f"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-7fb0622ac446",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000005184.000002581.html",
+    "title": "【サービス開始10周年】年に一度の祭典『DMMオンラインサロン SALON AWARD 2026-2027』2027年1月16日（土）開催決定！",
+    "publisher": "合同会社DMM.com",
+    "publishedAt": "2026-12-10T14:00:02+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "6b8a37326dd0d6c3fc9ce86e8e59ccef407739bd9ea5bee29fdd190c751c8311",
+    "relatedEventIds": [
+      "evt-7fb0622ac446"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "dateSource": "text",
+      "venueName": "DMM本社 24階イベントスペース(東京都港区六本木3-2-1 住友不動産六本木グランドタワー24F)",
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "officialUrl": "https://lp.lounge.dmm.com/salon-award",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-c6e6c37960dd",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000405.000030821.html",
+    "title": "新たな一年の健康と幸運を願う3色の開運ワンタンと鮑が彩る縁起の良い火鍋 4時間かけてじっくり煮込んだ和牛スネ肉の赤ワイン煮込みなど、冬の温かいメニュー 「ラグジュアリーホテルのウィンターディナー」",
+    "publisher": "グランド ハイアット 東京",
+    "publishedAt": "2026-12-10T14:00:02+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "8d9138d764962a15636d84958ff6a83c24adebbd2423ffc9bb6198917da3af41",
+    "relatedEventIds": [
+      "evt-c6e6c37960dd"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-01-18",
+      "endDate": "2027-03-31",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-ccd008ee4363",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000393.000016452.html",
+    "title": "REMY MARTIN フェスティブシーズン限定カクテルをマンダリン オリエンタル 東京「マンダリンバー」にて提供",
+    "publisher": "レミー コアントロー ジャパン 株式会社",
+    "publishedAt": "2026-12-10T14:45:22+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "0d2edddf9c50d777bb38c7079b7d714ba4693152a01996fd0c08b6651307ae13",
+    "relatedEventIds": [
+      "evt-ccd008ee4363"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "cocktail"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-7dd203e204a6",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000011.000179859.html",
+    "title": "コンラッド名古屋、開業後初のカウントダウンイベント「THE ART OF KINTSUGI（ザ・アート オブ 金継ぎ）」を開催",
+    "publisher": "コンラッド名古屋",
+    "publishedAt": "2026-12-10T15:00:15+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "d2a6c53fb8c0a43b171a640d2b22b84293bf6ad8490be159906cbfdca4cdf1cc",
+    "relatedEventIds": [
+      "evt-7dd203e204a6"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "wine",
+        "whisky"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "dateSource": "label",
+      "venueName": "コンラッド名古屋 31階「サンドロップ(SUNDROP)」",
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-5f30fe68b4cc",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000061.000119847.html",
+    "title": "日本酒と和食の店がつくる「酒肴おせち」、全50セット限定雲丹味噌漬けからあん肝燻製パテまで、酒の肴だけを詰めた三つの重",
+    "publisher": "ポラリス・ホールディングス株式会社",
+    "publishedAt": "2026-12-10T15:00:02+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "e22022677c612aa4eea79bd3186e79c7f61a137a6df62dcffb74904d39a8be49",
+    "relatedEventIds": [
+      "evt-5f30fe68b4cc"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "dateSource": "text",
+      "venueName": null,
+      "address": "東京都中央区銀座6-7-6 ラペビル B1F",
+      "prefecture": "東京都",
+      "city": "中央区",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-fd9c901a6d3c",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000010.000106816.html",
+    "title": "「飲む人も飲まない人も」走り終えて交差する。クラフトビール「SESSiON」、約150名のランニングチャレンジと共創しウェルネス領域への取組みをスタート！",
+    "publisher": "ReBoot合同会社",
+    "publishedAt": "2026-12-10T11:49:59+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "5d241ce38bf0569ffdd3e10eaa7347048e5fedb32e00164a92a4e52e68e4f188",
+    "relatedEventIds": [
+      "evt-fd9c901a6d3c"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-10-31",
+      "endDate": "2026-10-31",
+      "dateSource": "text",
+      "venueName": null,
+      "address": "東京都世田谷区",
+      "prefecture": "東京都",
+      "city": "世田谷区",
+      "officialUrl": "https://reboottokyo.jp/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-accb62ea6a2e",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000068.000049106.html",
+    "title": "信州で冬のおこもり【創業100年の温泉宿】無料特典付き《冬のイベント》を開始「蓼科 親湯温泉」",
+    "publisher": "合資会社 親湯温泉",
+    "publishedAt": "2026-12-10T10:03:47+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "cf01afb0de2799ff84eb5566a6cb9b9be5e141155e7b16fb1f301679a298de82",
+    "relatedEventIds": [
+      "evt-accb62ea6a2e"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "wine"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": "2026-12-01",
+      "endDate": "2027-12-03",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-98de7286d448",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000336.000025862.html",
+    "title": "神戸開港160年プレイベント！500機のドローンショーに花火、キッチンカー、クリスマスステージが港に集結「神戸メリケンクリスマス～未来への灯と港の光～」詳細情報を発表！",
+    "publisher": "エイベックス・エンタテインメント株式会社",
+    "publishedAt": "2026-12-09T14:22:07+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "04c1314a0bf26203565ec181803198311777166a4029d4c1a0e1c0583bc279d3",
+    "relatedEventIds": [
+      "evt-98de7286d448"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "wine",
+        "sake",
+        "cocktail"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "dateSource": "text",
+      "venueName": "メリケンパーク メインステージ",
+      "address": null,
+      "prefecture": "兵庫県",
+      "city": null,
+      "officialUrl": "https://sakurasaku-fes.com/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-5d9f2d4cc3ed",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000013.000141483.html",
+    "title": "甘くとろける冬の特別企画！『べんがらクリスマスチョコマルシェ』を2026年12月13日（日）にべんがら村で開催｜福岡県八女市",
+    "publisher": "株式会社YMサービス",
+    "publishedAt": "2026-12-09T10:00:03+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "504d7b5ecc1841308074ce74e3fe37d5ee82d07798164aff1e84042642f78cf0",
+    "relatedEventIds": [
+      "evt-5d9f2d4cc3ed"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "seminar",
+        "market"
+      ],
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "dateSource": "text",
+      "venueName": "べんがら村(福岡県八女市宮野100)",
+      "address": "福岡県八女市宮野100 / 運営会社:株式会社YMサービス 代表取締役 末元 寿一)は",
+      "prefecture": "福岡県",
+      "city": "八女市",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-7586c08185d4",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000004429.000012759.html",
+    "title": "開業5年目で初のコラボビール｜神戸産ぶどうの搾りかすを、地元ブリュワリーがアップサイクルし造ったコラボビール『ROLLING DROP』を12月19日（土）に「f winery」でお披露目",
+    "publisher": "株式会社フェリシモ",
+    "publishedAt": "2026-12-08T15:00:02+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "c5a9d1816c1add6a69c8250cb3c5b2f4e624fef68e67167cac33798b526d5d2c",
+    "relatedEventIds": [
+      "evt-7586c08185d4"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "dateSource": "text",
+      "venueName": "f winery",
+      "address": "〒650-0041 神戸市中央区新港町7-1(フェリシモ本社「Stage Felissimo」1階海側)",
+      "prefecture": "兵庫県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-8ae3011438c3",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000025.000149465.html",
+    "title": "横浜キヤノンイーグルスの開幕戦で「横浜キヤノンイーグルス・クラフトビールフェスティバル」第3回開催決定！横浜のクラフトビール醸造所4社が集結！ (2026年12月20日（日）／日産スタジアム)",
+    "publisher": "横浜ファンカンパニー株式会社",
+    "publishedAt": "2026-12-08T14:00:01+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "75c980e1fc6570fdcce2b9c812b2c563de26778a396a03a283f1857190f0478f",
+    "relatedEventIds": [
+      "evt-8ae3011438c3"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "dateSource": "text",
+      "venueName": "日産スタジアム 西ゲート付近(小机駅方面)",
+      "address": null,
+      "prefecture": "神奈川県",
+      "city": null,
+      "officialUrl": "https://www.canon-eagles.jp/lp/game/20261220.html",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-060dbf4c18a2",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000123.000039741.html",
+    "title": "長濱蒸溜所、おかげさまで10周年。 小さな蒸溜所から始まった挑戦と感謝を胸に、さらなる高みへ。",
+    "publisher": "長浜浪漫ビール株式会社",
+    "publishedAt": "2026-12-08T12:00:02+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "a32a3612d18b3a22fb615d36a17c75e315905f876c2851f92f17ce1e88061fab",
+    "relatedEventIds": [
+      "evt-060dbf4c18a2"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "whisky"
+      ],
+      "eventTypes": [
+        "festival",
+        "tour"
+      ],
+      "startDate": "2016-12-19",
+      "endDate": "2016-12-19",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://www.romanbeer.com/tour-calendar/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-4a49074e5f56",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000028.000084251.html",
+    "title": "【徳島県内限定】ヤットサービール、使う麦芽の約6割を\"資源循環で育てた麦\"に切り替え。ゼロ・ウェイストの町・上勝のブルワリーから",
+    "publisher": "株式会社スペック",
+    "publishedAt": "2026-12-08T10:00:02+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "7c438749592e8b0f7a41d9b0e7abaafa8198768117ba0e58e896e00a7cdf9245",
+    "relatedEventIds": [
+      "evt-4a49074e5f56"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "dateSource": "text",
+      "venueName": "RISE & WIN Brewing Co. BBQ & General Store",
+      "address": null,
+      "prefecture": "徳島県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-f04eacf7fdc6",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000143.000138832.html",
+    "title": "【長野県東御市】「酒と羊」と「信州の長寿ごはん」東御市の豊かな食文化を銀座NAGANOで紹介",
+    "publisher": "東御市",
+    "publishedAt": "2026-12-07T15:38:11+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "1f923562b914c4ca171a027dc1fec196006e28e6a631f96b22bbe7d2835f50bf",
+    "relatedEventIds": [
+      "evt-f04eacf7fdc6"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "wine",
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": "長野県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-06afc4fcd671",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000002358.000016751.html",
+    "title": "丹後王国ブルワリー×コベルコ神戸スティーラーズ コラボデザイン缶ビール３種 12月12日より数量限定発売",
+    "publisher": "株式会社パソナグループ",
+    "publishedAt": "2026-12-07T15:00:02+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "55888fa72db8888739692858f014dc7863685ef67f30cc80840631f0581620b0",
+    "relatedEventIds": [
+      "evt-06afc4fcd671"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": "兵庫県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-27495921f580",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000787.000079445.html",
+    "title": "～富士山静岡交響楽団と贈る名曲＆歌謡祭～『阿佐ヶ谷姉妹ミーツオーケストラ』コンサート関連企画　静岡市内ホテル宿泊プラン受付中",
+    "publisher": "静岡県",
+    "publishedAt": "2026-12-07T14:00:01+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "935d3013ed7c1374233cadfa5d90ce885a3a27ddde0082851490b1a155ebf450",
+    "relatedEventIds": [
+      "evt-27495921f580"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "wine",
+        "whisky",
+        "shochu",
+        "cocktail"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "dateSource": "label",
+      "venueName": "中島屋グランドホテル(静岡県静岡市葵区紺屋町3−10)",
+      "address": null,
+      "prefecture": "静岡県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-2e040a6e1e31",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000239.000015443.html",
+    "title": "ITエンジニア向け転職サービス 転職ドラフトの「ビールスポンサー」、提供本数1万本突破。さらに特設サイトを公開",
+    "publisher": "株式会社リブセンス",
+    "publishedAt": "2026-12-07T13:00:02+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "de08342ed550e3c8a82232f33657967f6bf83dd2ac1cb9ff9455fbc1096b90bf",
+    "relatedEventIds": [
+      "evt-2e040a6e1e31"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2025-01-30",
+      "endDate": "2025-01-30",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-2ed096a1cd32",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000002987.000011305.html",
+    "title": "モクシー大阪梅田、「カウントダウンパーティー2026」を開催",
+    "publisher": "マリオット・インターナショナル",
+    "publishedAt": "2026-12-07T12:57:37+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "d9d216f6de5782dab48daa1bffdf705d518be68dbec533cabc75dd9a17d4cca3",
+    "relatedEventIds": [
+      "evt-2ed096a1cd32"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "wine",
+        "cocktail"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": "大阪府",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-fb904bde5a0a"
+      ]
+    }
+  },
+  {
+    "id": "src-d07555e0c573",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000064268.html",
+    "title": "日本人が手がける3社が共創！朝8時のモーニングから夜のクラフトビールまで　\"作り手と出会う\"複合施設「Makers Yard」ホーチミン市タオディエンに12月15日（火）オープン！",
+    "publisher": "株式会社Luatsu",
+    "publishedAt": "2026-12-07T04:00:01+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "31f756835216e8a7b6260d6c87e9b42b50a34c5b73337884ab8af6cb607e8455",
+    "relatedEventIds": [
+      "evt-d07555e0c573"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "seminar",
+        "market"
+      ],
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "dateSource": "label",
+      "venueName": null,
+      "address": "17 Le Van Mien Street, An Khanh Ward, Ho Chi Minh City, Viet",
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-986b1f036fb2",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000290.000025081.html",
+    "title": "「長い猫ジョッキ」セット通販 第3弾を12月6日開始。保護猫がモデルの「黒猫のおきもちビール」入り猫づくしセット",
+    "publisher": "サンクトガーレン有限会社",
+    "publishedAt": "2026-12-04T14:50:01+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "abdb33056f89cd7bf75f44da45f36124eb0015643e63b8797a8c9939bbc44d35",
+    "relatedEventIds": [
+      "evt-986b1f036fb2"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "dateSource": "text",
+      "venueName": "サンクトガーレン公式オンラインショップ",
+      "address": "神奈川県厚木市金田1137-1",
+      "prefecture": "神奈川県",
+      "city": "厚木市",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-ced2fd93c9b6",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000795.000016651.html",
+    "title": "【イベントレポート】サッカー×バスケ 日本初の2DAYS冠試合を開催",
+    "publisher": "株式会社　ジャパネットホールディングス",
+    "publishedAt": "2026-12-06T18:55:29+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "892be2cefe5bc72b4cc53b5292e33d02607cbe3c56a51c4ccb58697ff7cc0244",
+    "relatedEventIds": [
+      "evt-ced2fd93c9b6"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-722e36180098"
+      ]
+    }
+  },
+  {
+    "id": "src-db9e6aabee68",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000323.000146951.html",
+    "title": "浦和駅「あきた産直市」開催！！！",
+    "publisher": "JR東日本東北総合サービス株式会社",
+    "publishedAt": "2026-12-04T10:00:02+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "daac485f4189ca0913aa0afae28d017024cb427636f0b6269348ddccdeb81442",
+    "relatedEventIds": [
+      "evt-db9e6aabee68"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-13",
+      "dateSource": "text",
+      "venueName": null,
+      "address": "宮城県仙台市青葉区中央4丁目10-3 JMFビル仙台01",
+      "prefecture": "宮城県",
+      "city": "仙台市",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-5394469351c5",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000001685.000073077.html",
+    "title": "“こころ舞いあがる、はれやかな味わい”の新ブランド、「メルシャン・ワインズ　ダンデライオン」が発売から３カ月※1で年間販売目標を達成！",
+    "publisher": "キリンホールディングス株式会社",
+    "publishedAt": "2026-12-10T15:00:02+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "f15f0a484f08eb6162a333846eeff9a703b79c89f3ebd5fa1d215f050a4332f5",
+    "relatedEventIds": [
+      "evt-5394469351c5"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2027-08-25",
+      "endDate": "2027-08-25",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-2652792c7064",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000025.000057543.html",
+    "title": "おもてなしセレクション2026【最高金賞】受賞！ 100年後の乾杯を守る日本酒「作 for 2126」",
+    "publisher": "株式会社さくら酒店",
+    "publishedAt": "2026-12-10T13:17:24+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "4042c6902bb59f8803ddc46db6ee79bb7b3694d413463f0883f8e6e674fdec58",
+    "relatedEventIds": [
+      "evt-2652792c7064"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-04-08",
+      "endDate": "2026-04-08",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://omotenashinippon.jp/selection",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-52b4ee638bef",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000340.000078302.html",
+    "title": "開催中！まだ間に合う【奏の森リゾート×初音ミク】コラボ第3弾",
+    "publisher": "株式会社オウルテック",
+    "publishedAt": "2026-12-10T11:10:01+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "c65d61148baf11ad46b8f3601f6fced4dda30b4b25b3ed11083aa7b6c2b07785",
+    "relatedEventIds": [
+      "evt-52b4ee638bef"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "tour"
+      ],
+      "startDate": "2026-11-21",
+      "endDate": "2026-12-20",
+      "dateSource": "label",
+      "venueName": "奏の森リゾート 〒414-0052 静岡県伊東市十足325-1",
+      "address": "静岡県伊東市十足325-1",
+      "prefecture": "静岡県",
+      "city": "伊東市",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-d3ba547698f6",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000106893.html",
+    "title": "東京のオーストラリアを巡る新しいスタイルのランニングイベント『Free10Running × Aussie Vibes』",
+    "publisher": "ハートデータ株式会社",
+    "publishedAt": "2026-12-10T10:47:00+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "381ff594a3aa58149507ece2102b47044d3bedbb242e34d27bd48c06b88f228c",
+    "relatedEventIds": [
+      "evt-d3ba547698f6"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "dateSource": "label",
+      "venueName": null,
+      "address": "千葉県館山市出野尾577-1 共同創業者:大嶋バニッサ)は",
+      "prefecture": "千葉県",
+      "city": "館山市",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-29402000ff82",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000197.000145570.html",
+    "title": "【いよいよ明日、11日間のバーボンの祭典がフィナーレを迎える！】ウッドフォードリザーブで表現する3つの冬の情景。12月11日(金)の特別な一夜を彩るバーボンカクテル3種を大公開！",
+    "publisher": "株式会社ロイヤルマイル",
+    "publishedAt": "2026-12-10T09:55:49+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "726d1561a96c2de3e8def04716109a9e8bf15588a08896c260415a35c7109841",
+    "relatedEventIds": [
+      "evt-29402000ff82"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "cocktail"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting"
+      ],
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
+      "dateSource": "label",
+      "venueName": "BAR 東京バーボンクラブ",
+      "address": "東京都新宿区新宿3-11-13 新宿土地建物第3ビル B1-A Google map",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "officialUrl": "https://www.woodfordreserve.com/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-a905ce925446",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000196.000145570.html",
+    "title": "【一日限りの特別な機会！】台湾のウイスキー「カバラン 宜蘭」と「Mr. Brown Coffee」が織りなすオリジナルカクテル「Mrs. Brown」を公開！12月19日(土) 新宿にて提供！",
+    "publisher": "株式会社ロイヤルマイル",
+    "publishedAt": "2026-12-09T18:00:53+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "a5f827134341b72d504dcec14cc5c77b6abd0b3eae3fd7c729a263326862e704",
+    "relatedEventIds": [
+      "evt-a905ce925446"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "whisky",
+        "cocktail"
+      ],
+      "eventTypes": [
+        "tasting",
+        "seminar"
+      ],
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "dateSource": "label",
+      "venueName": "BAR 新宿 ウイスキーサロン Google map",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-e399e244ce52"
+      ]
+    }
+  },
+  {
+    "id": "src-00b93ca4e7a4",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000062.000159436.html",
+    "title": "日本最大級の魚介グルメフェス「SAKANA＆JAPAN FESTIVAL 2026 in お台場」に出店しました",
+    "publisher": "マリンフーズ株式会社",
+    "publishedAt": "2026-12-09T09:00:01+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "031c9604f60011a3d1fb20a0994714eadfdb4537d7acc4d9f6681698b9f53dfb",
+    "relatedEventIds": [
+      "evt-00b93ca4e7a4"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival",
+        "market"
+      ],
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-06",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-a78fc7b449d6",
+        "evt-547a3156d946"
+      ]
+    }
+  },
+  {
+    "id": "src-594a4a60fa09",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000191.000145570.html",
+    "title": "【一日限り・10名限定・早割20％OFF】最高金賞を受賞したいちご園から産地直送！苺カクテルとデザートの贅沢なペアリングコースを東京・新宿のBAR LASTWORDで12月26日（土）初開催！",
+    "publisher": "株式会社ロイヤルマイル",
+    "publishedAt": "2026-12-09T08:30:01+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "25f7e4154223de9173b81cf9a0feb28b815ec9556b264a27cd6602e29f1448d2",
+    "relatedEventIds": [
+      "evt-594a4a60fa09"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "cocktail"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-15",
+      "dateSource": "label",
+      "venueName": "BAR LASTWORD(東京・新宿) Google map",
+      "address": "東京都新宿区新宿三丁目",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "officialUrl": "https://kumakawaichigo.studio.site/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-d6437945e260",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000194.000145570.html",
+    "title": "【1周年祭を締めくくる、一夜限りの特別な夜！】ゲストバーテンダーとDJ、2名のスペシャルゲストを大公開！バーボン専門バー「BAR 東京バーボンクラブ」で12月11日(金)フィナーレイベント開催！",
+    "publisher": "株式会社ロイヤルマイル",
+    "publishedAt": "2026-12-08T18:37:08+09:00",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "94a87f0c066471d2efb8b163af2a929386ef6b9b1a3560c8ba65013753df3d36",
+    "relatedEventIds": [
+      "evt-d6437945e260"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "wine",
+        "whisky",
+        "cocktail"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting"
+      ],
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
+      "dateSource": "label",
+      "venueName": "BAR 東京バーボンクラブ",
+      "address": "東京都新宿区新宿3-11-13 新宿土地建物第3ビル B1-A Google map",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-b5466ac3e7b0",
+    "sourceType": "news",
+    "url": "https://tetsudo-ch.com/13045792.html",
+    "title": "雪が100万枚降る江戸の夜って何!? 太秦映画村「太秦江戸酒場~雪夜の宴~」12月12・13日開催、京都8蔵の日本酒飲み放題と討ち入りショーをこむぎが徹底予習",
+    "publisher": "鉄道チャンネル",
+    "publishedAt": "2026-12-09T22:00:36.000Z",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "314b92eff9f4afbdac174f790a01394bffad74b4ba5425dd45d6b1558c5999f3",
+    "relatedEventIds": [
+      "evt-b5466ac3e7b0"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": "京都府",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-ea58d97002c4",
+    "sourceType": "news",
+    "url": "https://fukui.keizai.biz/headline/1483/",
+    "title": "三方五湖で「DJクルーズ」開催へ 船上でレコード、地酒飲み比べも",
+    "publisher": "福井経済新聞",
+    "publishedAt": "2026-12-09T12:21:11.000Z",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "8eb06af9093887578e34ca9a8dc33b7932324f2fdd33c07718c7c8ed7b2cff97",
+    "relatedEventIds": [
+      "evt-ea58d97002c4"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-60a7b8798c79",
+    "sourceType": "news",
+    "url": "https://www.yomiuri.co.jp/igoshougi/ryuoh/blog/20261209-SYT8T8685251/",
+    "title": "ウイスキーを初試飲した藤井聡太竜王、スモーク1%の違いを「無響室」で味覚と嗅覚を研ぎ澄ませ見抜く「第一感に従った」…薩摩酒造の工場を見学<指宿祝賀会>",
+    "publisher": "読売新聞",
+    "publishedAt": "2026-12-09T08:30:05.000Z",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "0ab64b2513154ad6be8233e745ac060eea0b10b2427cdcda205a4c23b8d53a59",
+    "relatedEventIds": [
+      "evt-60a7b8798c79"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "whisky",
+        "sake"
+      ],
+      "eventTypes": [
+        "tasting",
+        "tour"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-45123a59125d",
+    "sourceType": "news",
+    "url": "https://news.ntv.co.jp/category/society/ts10463f0a325d44fe99e1c83527a1c5ad",
+    "title": "毎月8日は「信州地酒で乾杯の日」 長野市で信州産の地酒を楽しむイベント「毎回来るたびに新しい発見が…」【長野】",
+    "publisher": "テレビ信州NEWS NNN",
+    "publishedAt": "2026-12-09T03:10:00.000Z",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "a2f9bc12d9ef870cd2f554d4ea29423c469c9ec6b22d1c87279dfcb573acf55b",
+    "relatedEventIds": [
+      "evt-45123a59125d"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-00c0adda910b",
+    "sourceType": "news",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261209de88777",
+    "title": "長野 「信州地酒で乾杯の日」にあわせてイベント",
+    "publisher": "NHKニュース",
+    "publishedAt": "2026-12-09T02:37:00.000Z",
+    "fetchedAt": "2026-12-10T06:39:59.913Z",
+    "contentHash": "b16f4c8a6416393a6dbcc55c5d11b74c1c20172774b0efab56f3b07be7c49ea0",
+    "relatedEventIds": [
+      "evt-00c0adda910b"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]

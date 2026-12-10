@@ -554,5 +554,52 @@
       "similar_title"
     ],
     "detectedAt": "2026-12-08T05:37:09.263Z"
+  },
+  {
+    "eventId": "evt-2ed096a1cd32",
+    "candidateEventId": "evt-fb904bde5a0a",
+    "score": 0.57,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-12-10T06:39:59.913Z"
+  },
+  {
+    "eventId": "evt-ced2fd93c9b6",
+    "candidateEventId": "evt-722e36180098",
+    "score": 0.58,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-12-10T06:39:59.913Z"
+  },
+  {
+    "eventId": "evt-a905ce925446",
+    "candidateEventId": "evt-e399e244ce52",
+    "score": 0.37,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-12-10T06:39:59.913Z"
+  },
+  {
+    "eventId": "evt-00b93ca4e7a4",
+    "candidateEventId": "evt-a78fc7b449d6",
+    "score": 0.66,
+    "reasons": [
+      "similar_title",
+      "same_start_date"
+    ],
+    "detectedAt": "2026-12-10T06:39:59.913Z"
+  },
+  {
+    "eventId": "evt-00b93ca4e7a4",
+    "candidateEventId": "evt-547a3156d946",
+    "score": 0.64,
+    "reasons": [
+      "similar_title",
+      "same_start_date"
+    ],
+    "detectedAt": "2026-12-10T06:39:59.913Z"
   }
 ]
