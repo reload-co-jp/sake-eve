@@ -11887,5 +11887,35 @@
       "publication"
     ],
     "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-11T08:25:04.669Z",
+    "collection": "events",
+    "id": "evt-fee5af52e923",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-12-11T08:25:04.669Z",
+    "collection": "events",
+    "id": "evt-d25827e5e854",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-11T08:25:04.669Z",
+    "collection": "events",
+    "id": "evt-b80d5e5c9176",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
   }
 ]

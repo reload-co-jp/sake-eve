@@ -23717,5 +23717,298 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-74825f55c4d5",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000186051.html",
+    "title": "名古屋・黒川の謎解きカフェ「なぞねこ」、年末年始も営業。大晦日12月31日も「相席デー」を開催＆ポイント2倍キャンペーン実施",
+    "publisher": "なぞねこ",
+    "publishedAt": "2026-12-11T14:48:40+09:00",
+    "fetchedAt": "2026-12-11T08:25:04.669Z",
+    "contentHash": "0fe1e03ce960e1e5fe56e2196141630839ab74c6536d7ea8810eee3d9a030a67",
+    "relatedEventIds": [
+      "evt-74825f55c4d5"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-fee5af52e923",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000004121.000025003.html",
+    "title": "本年最後の物産展！北海道と九州の美味が大集結 年末のごちそうがそろう「師走の北海道と九州グルメフェア」開催！",
+    "publisher": "株式会社　大丸松坂屋百貨店",
+    "publishedAt": "2026-12-11T13:30:20+09:00",
+    "fetchedAt": "2026-12-11T08:25:04.669Z",
+    "contentHash": "cb7bf74ba596a3edfe8f8252b88fb01718da0ee6502e6680f0851d69f16e10ba",
+    "relatedEventIds": [
+      "evt-fee5af52e923"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "dateSource": "label",
+      "venueName": "松坂屋静岡店 本館8階 大催事場",
+      "address": null,
+      "prefecture": "静岡県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-d25827e5e854",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000074.000114883.html",
+    "title": "小4以下ジュニア大会を初開催、決勝は延長タイブレークの激戦！物流会社が挑む少年野球大会『ベイサイドカップ』、2カテゴリー同時決勝で熱狂",
+    "publisher": "株式会社ダイワコーポレーション",
+    "publishedAt": "2026-12-11T14:00:01+09:00",
+    "fetchedAt": "2026-12-11T08:25:04.669Z",
+    "contentHash": "0bcb3f394a61b1204cd31b9d5e7708eecb7842f0813a685d61f20ed0a3cd0921",
+    "relatedEventIds": [
+      "evt-d25827e5e854"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "shochu"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "dateSource": "text",
+      "venueName": null,
+      "address": "東京都品川区",
+      "prefecture": "東京都",
+      "city": "品川区",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-fc11b760612c",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000001231.000010701.html",
+    "title": "アニメ映画『超かぐや姫！』の世界を音楽で楽しむ　『RE CREATION STORE POPUP』開催",
+    "publisher": "ヤマハ株式会社",
+    "publishedAt": "2026-12-11T13:13:32+09:00",
+    "fetchedAt": "2026-12-11T08:25:04.669Z",
+    "contentHash": "dea1abf06b6d2fbbafc0267d0f16a98c4a5d08d78b4c025019a054e52a826102",
+    "relatedEventIds": [
+      "evt-fc11b760612c"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "cocktail"
+      ],
+      "eventTypes": [
+        "festival",
+        "seminar"
+      ],
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-31",
+      "dateSource": "label",
+      "venueName": "Yamaha Sound Crossing Shibuya(ヤマハサウンドクロッシング渋谷)",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://www.cho-kaguyahime.com",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-bad2a56d9f27",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000004558.000011710.html",
+    "title": "『トクスリ5兄弟をよろしく！』で2025KBS演技大賞受賞！韓流第１世代俳優アン・ジェウク　2027年2月21日（日）約８年ぶりのファンミーティング開催決定！",
+    "publisher": "ぴあ株式会社",
+    "publishedAt": "2026-12-11T15:00:01+09:00",
+    "fetchedAt": "2026-12-11T08:25:04.669Z",
+    "contentHash": "7e07370f97306f94202bd0863b86b3e9247bb6c46f652fce5ff0503bbd64e404",
+    "relatedEventIds": [
+      "evt-bad2a56d9f27"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-21",
+      "dateSource": "text",
+      "venueName": "ニッショーホール(東京都港区虎ノ門2-9-16 日本消防会館)",
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-8c64d68cb216",
+    "sourceType": "news",
+    "url": "https://miyazaki.keizai.biz/headline/2569/",
+    "title": "宮崎で辰巳琢郎さんと生産者が集うワインイベント 再来年開業ワイナリーも",
+    "publisher": "ひなた宮崎経済新聞",
+    "publishedAt": "2026-12-11T06:30:35.000Z",
+    "fetchedAt": "2026-12-11T08:25:04.669Z",
+    "contentHash": "c7d3f3152ce2e538dc00d59b2bb601079cb8bddb8b35fe206230b09c12686f6a",
+    "relatedEventIds": [
+      "evt-8c64d68cb216"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting",
+        "market"
+      ],
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-ae982ec7f533",
+    "sourceType": "news",
+    "url": "https://meieki.keizai.biz/headline/3836/",
+    "title": "名駅経済新聞2026、年間PVランキング1位は日本酒飲み歩きイベント",
+    "publisher": "名駅経済新聞",
+    "publishedAt": "2026-12-11T02:50:09.000Z",
+    "fetchedAt": "2026-12-11T08:25:04.669Z",
+    "contentHash": "1c3ce8c9def405c25edf8af910f0cbf585ee04b9e062c2c2bd7f4e44ad56bd8f",
+    "relatedEventIds": [
+      "evt-ae982ec7f533"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival",
+        "market"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-b80d5e5c9176",
+    "sourceType": "news",
+    "url": "https://www.fnn.jp/articles/-/1169056",
+    "title": "郡山市のファンが大集合!地元の食材や酒が楽しめる交流会を都内で開催",
+    "publisher": "FNNプライムオンライン",
+    "publishedAt": "2026-12-10T08:45:00.000Z",
+    "fetchedAt": "2026-12-11T08:25:04.669Z",
+    "contentHash": "8fd11ed45c7f0505c20c8121342c5c8504c87d954975d425df389862a53be430",
+    "relatedEventIds": [
+      "evt-b80d5e5c9176"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-0ca2e49c823f",
+    "sourceType": "news",
+    "url": "https://www.shimotsuke.co.jp/articles/-/1475052",
+    "title": "無料試飲をグレードアップ、19、20日に外池酒造店で「酒蔵まつり」",
+    "publisher": "下野新聞デジタル",
+    "publishedAt": "2026-12-10T05:00:00.000Z",
+    "fetchedAt": "2026-12-11T08:25:04.669Z",
+    "contentHash": "edf56bc1f0f0055e4e8d835ea67386585fc3372f9b5c353996ada32ac0eef25e",
+    "relatedEventIds": [
+      "evt-0ca2e49c823f"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]

@@ -31178,5 +31178,397 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
+  },
+  {
+    "id": "evt-74825f55c4d5",
+    "slug": "e-74825f55c4d5",
+    "title": "名古屋・黒川の謎解きカフェ「なぞねこ」、年末年始も営業。大晦日12月31日も「相席デー」を開催＆ポイント2倍キャンペーン実施",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-31T00:00:00+09:00",
+    "endAt": "2026-12-31T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/186051/5/186051-5-a0f93f425dd719ab8c7f047559064dbc-1080x1350.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-74825f55c4d5"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-fee5af52e923",
+    "slug": "e-fee5af52e923",
+    "title": "本年最後の物産展！北海道と九州の美味が大集結 年末のごちそうがそろう「師走の北海道と九州グルメフェア」開催！",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-17T00:00:00+09:00",
+    "endAt": "2026-12-17T23:59:00+09:00",
+    "venue": {
+      "name": "松坂屋静岡店 本館8階 大催事場",
+      "address": null,
+      "prefecture": "静岡県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "/images/events/evt-fee5af52e923.webp",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-fee5af52e923"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "published"
+  },
+  {
+    "id": "evt-d25827e5e854",
+    "slug": "e-d25827e5e854",
+    "title": "小4以下ジュニア大会を初開催、決勝は延長タイブレークの激戦！物流会社が挑む少年野球大会『ベイサイドカップ』、2カテゴリー同時決勝で熱狂",
+    "description": null,
+    "genres": [
+      "shochu"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-05T00:00:00+09:00",
+    "endAt": "2026-12-05T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "東京都品川区",
+      "prefecture": "東京都",
+      "city": "品川区",
+      "latitude": 35.608997,
+      "longitude": 139.730225
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/114883/74/114883-74-821baf3e92577cd46ed88107b0ad4a06-920x450.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-d25827e5e854"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-fc11b760612c",
+    "slug": "e-fc11b760612c",
+    "title": "アニメ映画『超かぐや姫！』の世界を音楽で楽しむ　『RE CREATION STORE POPUP』開催",
+    "description": null,
+    "genres": [
+      "cocktail"
+    ],
+    "eventTypes": [
+      "festival",
+      "seminar"
+    ],
+    "startAt": "2026-12-27T00:00:00+09:00",
+    "endAt": "2027-01-31T23:59:00+09:00",
+    "venue": {
+      "name": "Yamaha Sound Crossing Shibuya(ヤマハサウンドクロッシング渋谷)",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://www.cho-kaguyahime.com",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/10701/1231/10701-1231-6108b0ce8ba98883cd7cccdb0facb248-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-fc11b760612c"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-bad2a56d9f27",
+    "slug": "e-bad2a56d9f27",
+    "title": "『トクスリ5兄弟をよろしく！』で2025KBS演技大賞受賞！韓流第１世代俳優アン・ジェウク　2027年2月21日（日）約８年ぶりのファンミーティング開催決定！",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2027-02-21T00:00:00+09:00",
+    "endAt": "2027-02-21T23:59:00+09:00",
+    "venue": {
+      "name": "ニッショーホール(東京都港区虎ノ門2-9-16 日本消防会館)",
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/11710/4558/11710-4558-becdd27652236722a529094655382d91-993x1404.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-bad2a56d9f27"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-8c64d68cb216",
+    "slug": "e-8c64d68cb216",
+    "title": "宮崎で辰巳琢郎さんと生産者が集うワインイベント 再来年開業ワイナリーも",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting",
+      "market"
+    ],
+    "startAt": "2026-12-19T00:00:00+09:00",
+    "endAt": "2026-12-19T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://images.keizai.biz/miyazaki_keizai/headline/1796970844_photo.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-8c64d68cb216"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-ae982ec7f533",
+    "slug": "e-ae982ec7f533",
+    "title": "名駅経済新聞2026、年間PVランキング1位は日本酒飲み歩きイベント",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "festival",
+      "market"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://images.keizai.biz/meieki_keizai/headline/1796957318_photo.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-ae982ec7f533"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-b80d5e5c9176",
+    "slug": "e-b80d5e5c9176",
+    "title": "郡山市のファンが大集合!地元の食材や酒が楽しめる交流会を都内で開催",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-05T00:00:00+09:00",
+    "endAt": "2026-12-05T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://fnn.ismcdn.jp/mwimgs/8/2/1200/img_82d6c6ed0dfb7182b3f4b29b26dab84d34015.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-b80d5e5c9176"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-0ca2e49c823f",
+    "slug": "e-0ca2e49c823f",
+    "title": "無料試飲をグレードアップ、19、20日に外池酒造店で「酒蔵まつり」",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://soon.ismcdn.jp/mwimgs/e/0/1200wm/img_e0f4a9f25a685942528f3e6c91eebe37194721.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-0ca2e49c823f"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
   }
 ]
