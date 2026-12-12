@@ -601,5 +601,14 @@
       "same_start_date"
     ],
     "detectedAt": "2026-12-10T06:39:59.913Z"
+  },
+  {
+    "eventId": "evt-5241015520e5",
+    "candidateEventId": "evt-a905ce925446",
+    "score": 0.33,
+    "reasons": [
+      "same_start_date"
+    ],
+    "detectedAt": "2026-12-12T08:40:40.027Z"
   }
 ]

@@ -24010,5 +24010,74 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-5241015520e5",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000200.000145570.html",
+    "title": "【一日限りの特別な機会！】「カバラン 宜蘭」と金柑で名作カクテルをアレンジ！今回のイベントのために特別開発した新作「Jin Ding ジンディン（金の釘）」を12月19日(土) 新宿にて提供！",
+    "publisher": "株式会社ロイヤルマイル",
+    "publishedAt": "2026-12-12T08:30:02+09:00",
+    "fetchedAt": "2026-12-12T08:40:40.027Z",
+    "contentHash": "66e7666cfbdd7bde9e50df43cc64922207a7b270f036c27223d5868baf360444",
+    "relatedEventIds": [
+      "evt-5241015520e5"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "cocktail"
+      ],
+      "eventTypes": [
+        "tasting",
+        "seminar"
+      ],
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-a905ce925446"
+      ]
+    }
+  },
+  {
+    "id": "src-c058d178d465",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000120.000011787.html",
+    "title": "何が聴ける？ 何が当たる？ 12月14日からの『FM大阪 LAUGH & MUSIC 大感謝祭！』ゲスト、音楽特集、グルメプレゼントなど1週間のメニューが決定！",
+    "publisher": "株式会社エフエム大阪",
+    "publishedAt": "2026-12-11T19:30:01+09:00",
+    "fetchedAt": "2026-12-12T08:40:40.027Z",
+    "contentHash": "6655080b37a18f8b3b09b57b6e25f2cb31a0b422450daf5bde63f0ea2bc313ee",
+    "relatedEventIds": [
+      "evt-c058d178d465"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "wine"
+      ],
+      "eventTypes": [
+        "festival",
+        "market"
+      ],
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": "大阪府",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]

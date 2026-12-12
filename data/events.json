@@ -28730,10 +28730,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-08T05:37:09.263Z",
-    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-12T08:40:40.027Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-f66ca2ddbafa",
@@ -30211,10 +30211,10 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-12T08:40:40.027Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-06afc4fcd671",
@@ -31567,6 +31567,95 @@
     "lastVerifiedAt": null,
     "createdAt": "2026-12-11T08:25:04.669Z",
     "updatedAt": "2026-12-11T08:25:04.669Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-5241015520e5",
+    "slug": "e-5241015520e5",
+    "title": "【一日限りの特別な機会！】「カバラン 宜蘭」と金柑で名作カクテルをアレンジ！今回のイベントのために特別開発した新作「Jin Ding ジンディン（金の釘）」を12月19日(土) 新宿にて提供！",
+    "description": null,
+    "genres": [
+      "cocktail"
+    ],
+    "eventTypes": [
+      "tasting",
+      "seminar"
+    ],
+    "startAt": "2026-12-19T00:00:00+09:00",
+    "endAt": "2026-12-19T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/145570/200/145570-200-bc6ad37e8f53f0db07feb1f07f93556f-1600x900.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-5241015520e5"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-12T08:40:40.027Z",
+    "updatedAt": "2026-12-12T08:40:40.027Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-c058d178d465",
+    "slug": "e-c058d178d465",
+    "title": "何が聴ける？ 何が当たる？ 12月14日からの『FM大阪 LAUGH & MUSIC 大感謝祭！』ゲスト、音楽特集、グルメプレゼントなど1週間のメニューが決定！",
+    "description": null,
+    "genres": [
+      "beer",
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "market"
+    ],
+    "startAt": "2026-12-14T00:00:00+09:00",
+    "endAt": "2026-12-14T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "大阪府",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/11787/120/11787-120-fbe959dbac1057d781e6462a4b15d5f3-1420x600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-c058d178d465"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-12T08:40:40.027Z",
+    "updatedAt": "2026-12-12T08:40:40.027Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
