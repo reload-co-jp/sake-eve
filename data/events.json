@@ -28601,10 +28601,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-08T05:37:09.263Z",
-    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-00e8ca344344",
@@ -28991,10 +28991,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-08T05:37:09.263Z",
-    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-b759f0851f5d",
@@ -29338,10 +29338,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-09T02:21:45.879Z",
-    "updatedAt": "2026-12-09T02:21:45.879Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-8a527fad2f33",
@@ -30254,10 +30254,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-27495921f580",
@@ -31659,5 +31659,1404 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
+  },
+  {
+    "id": "evt-4be9743bfcea",
+    "slug": "e-4be9743bfcea",
+    "title": "12月19日・20日アール・ベル・アンジェ釧路貴賓館　ドレス試着や会場見学ができる「ブライダルフェア」を開催",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "tour"
+    ],
+    "startAt": "2026-12-19T00:00:00+09:00",
+    "endAt": "2026-12-19T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/84326/396/84326-396-c8b45366c73044c366443218a48e1bf4-2990x2057.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-4be9743bfcea"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-816ffd2d8cda",
+    "slug": "e-816ffd2d8cda",
+    "title": "“推し酒グランプリ”開催！「新政」を含む甘酸日本酒8種の中で、あなたの推しはどれ？ フルーティな酸味のある日本酒No.1をお客様の投票で決定！｜日本酒原価酒蔵 池袋本店",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-13T00:00:00+09:00",
+    "endAt": "2026-12-31T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "東京都豊島区南池袋1-19-4 幸伸ビル B1F",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "latitude": 35.727509,
+      "longitude": 139.712097
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/55180/602/55180-602-89ea07e5919d9144f55816d7bf1e8eef-1448x1086.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-816ffd2d8cda"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-89eaa497d362",
+    "slug": "e-89eaa497d362",
+    "title": "【1月15日(金)19:00～渋谷】代理店を探す企業と販路を持つ営業プロを直接マッチング！翌日の商談につなげる「営業チャネル開拓マッチング会」を開催！！",
+    "description": null,
+    "genres": [
+      "beer",
+      "cocktail"
+    ],
+    "eventTypes": [
+      "seminar"
+    ],
+    "startAt": "2027-01-15T00:00:00+09:00",
+    "endAt": "2027-01-15T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://peatix.com/event/5288515",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/61977/534/61977-534-5194c37518cd3a302bb5bd485aadacea-1840x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-89eaa497d362"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-948e6987317d",
+    "slug": "e-948e6987317d",
+    "title": "【1月7日(木)19:00～渋谷】過去開催で約30名が参加、案件受注やコラボも！クリエイターと企業をつなぐ「渋谷クリエイター新年会」を開催！！",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "seminar"
+    ],
+    "startAt": "2027-01-07T00:00:00+09:00",
+    "endAt": "2027-01-07T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://peatix.com/event/5302517",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/61977/533/61977-533-8398847a4805f5947b22d81c667ad174-1840x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-948e6987317d"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-04457f038a0d",
+    "slug": "e-04457f038a0d",
+    "title": "日本の祭りと文化が、冬の札幌でひとつになる 「ぴあPresents さっぽろ冬まつり inプレミストドーム」開催決定!!",
+    "description": null,
+    "genres": [
+      "beer",
+      "wine",
+      "sake"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2027-02-12T00:00:00+09:00",
+    "endAt": "2027-02-12T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "北海道",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://www.winterfes.com/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/11710/4557/11710-4557-acc65e6623ccbe7171d9734f628b2a93-1280x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-04457f038a0d"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-5e2207042e5c",
+    "slug": "e-5e2207042e5c",
+    "title": "【12/23～12/31】横浜ポルタ初出店。SNSで話題の「酒ガチャ」のイベント「クランド 酒ガチャ POP UP STORE」を開催",
+    "description": null,
+    "genres": [
+      "beer",
+      "wine",
+      "whisky",
+      "sake",
+      "shochu"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-23T00:00:00+09:00",
+    "endAt": "2026-12-31T23:59:00+09:00",
+    "venue": {
+      "name": "〒220-0011 神奈川県横浜市西区高島2-16",
+      "address": null,
+      "prefecture": "神奈川県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://kurand.jp",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/6894/775/6894-775-26360e1680d01926dfd04f77d9594ebf-1500x1500.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-5e2207042e5c"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-a327469d362e",
+    "slug": "e-a327469d362e",
+    "title": "富士山を望むワイナリーで迎える新年。中伊豆ワイナリー シャトーT.Sで1月1日・2日にお正月イベントを開催",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2027-01-01T00:00:00+09:00",
+    "endAt": "2027-01-01T23:59:00+09:00",
+    "venue": {
+      "name": "ぐらっぱの丘 10:00~12:00",
+      "address": "・中伊豆ワイナリー シャトーT.S 〒410-2501 静岡県伊豆市下白岩1433-27",
+      "prefecture": "静岡県",
+      "city": "伊豆市",
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://nakaizuwinery.com/",
+    "ticketUrl": null,
+    "imageUrl": "/images/events/evt-a327469d362e.webp",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-a327469d362e"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "published"
+  },
+  {
+    "id": "evt-4ac6aff90d16",
+    "slug": "e-4ac6aff90d16",
+    "title": "【博多リバレインモール】クリスマス シュトーレン販売会 第2弾 今週末開催！",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "market"
+    ],
+    "startAt": "2026-12-12T00:00:00+09:00",
+    "endAt": "2026-12-12T23:59:00+09:00",
+    "venue": {
+      "name": "博多リバレインモール (福岡市博多区下川端町3番1号)",
+      "address": "福岡市博多区)では",
+      "prefecture": "福岡県",
+      "city": null,
+      "latitude": 33.590897,
+      "longitude": 130.414352
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/160791/111/160791-111-7ef12cf330ffd8528b456e43d6eeb4bd-2048x1152.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-4ac6aff90d16"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-e67fc2e8de8c",
+    "slug": "e-e67fc2e8de8c",
+    "title": "長野の初摘みりんごから生まれたクラフトジン「tekaro GIN First Harvest」、12月11日より一般販売開始",
+    "description": null,
+    "genres": [
+      "gin"
+    ],
+    "eventTypes": [
+      "tasting"
+    ],
+    "startAt": "2026-09-17T00:00:00+09:00",
+    "endAt": "2026-10-30T23:59:00+09:00",
+    "venue": {
+      "name": "select gallery & bar “baku”(東京都・北千住)",
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/190945/3/190945-3-3f5119235aa5e86a7d2d65dbe0eba1cd-2500x1667.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-e67fc2e8de8c"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-dd94c9b2ae2b",
+    "slug": "e-dd94c9b2ae2b",
+    "title": "新道蒸溜所、一年の熟成と探究を振り返る「SHINDO YEAR-END NOTE 2026」を12月10日より数量限定発売。",
+    "description": null,
+    "genres": [
+      "whisky"
+    ],
+    "eventTypes": [
+      "tasting"
+    ],
+    "startAt": "2026-12-10T00:00:00+09:00",
+    "endAt": "2026-12-10T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "福岡県朝倉市比良松626-1",
+      "prefecture": "福岡県",
+      "city": "朝倉市",
+      "latitude": 33.387608,
+      "longitude": 130.73175
+    },
+    "organizer": null,
+    "officialUrl": "https://shindo-lab.jp/products/shindo-year-end-note-2026/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/131349/12/131349-12-c557b69cc22470d46702a58da021a6aa-2560x1440.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-dd94c9b2ae2b"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-560d33088bd7",
+    "slug": "e-560d33088bd7",
+    "title": "“ノンアル”で“駅1分”の新しいスナック「のんある酒場のニュースナック」期間限定開店！",
+    "description": null,
+    "genres": [
+      "wine",
+      "whisky",
+      "cocktail"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-09T00:00:00+09:00",
+    "endAt": "2026-12-29T23:59:00+09:00",
+    "venue": {
+      "name": "渋谷二丁目エリア「渋谷 スナック横丁®」内",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://shibuya.snackyokocho.com/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/119510/47/119510-47-9b8409fc5e4dabdcd623ea44c4a090ab-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-560d33088bd7"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-a25160bd6c99",
+    "slug": "e-a25160bd6c99",
+    "title": "＼とっておきのおいしいワインとペアリングメニューで「ひろしま旅気分」／　「HIROSHIMA Wine Fes 2026」in TAUを開催します！",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting"
+    ],
+    "startAt": "2026-11-27T00:00:00+09:00",
+    "endAt": "2026-11-29T23:59:00+09:00",
+    "venue": {
+      "name": "ひろしまブランドショップTAU(東京都中央区銀座1-6-10)",
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/13653/698/13653-698-9c2e64e887085e29857d21e6da946415-846x464.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-a25160bd6c99"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-986573d75f59",
+    "slug": "e-986573d75f59",
+    "title": "千葉市でワインを醸す「千葉ワイナリー」、新酒の完成を祝う収穫祭​「CHIBA WINE FESTIVAL」を11月28日（土）に開催！​",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "seminar"
+    ],
+    "startAt": "2026-11-28T00:00:00+09:00",
+    "endAt": "2026-11-28T23:59:00+09:00",
+    "venue": {
+      "name": "千葉ワイナリー/トミオヴィレッジ高品​",
+      "address": "千葉県千葉市若葉区高品町250-1 ​",
+      "prefecture": "千葉県",
+      "city": "千葉市",
+      "latitude": 35.622448,
+      "longitude": 140.13768
+    },
+    "organizer": null,
+    "officialUrl": "https://chibawinery.com/wp-content/themes/chiba-winery/chiba-wine-festival.html",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/149064/28/149064-28-507b813dcc1e2a754e05ac66b9c5e2be-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-986573d75f59"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-6edf395ae955",
+    "slug": "e-6edf395ae955",
+    "title": "瀬戸内の魚と備後のワインが福山に集結！「第9回 備後フィッシュ＆備後福山ワインフェス2026」開催",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-11-03T00:00:00+09:00",
+    "endAt": "2026-11-03T23:59:00+09:00",
+    "venue": {
+      "name": "福山城公園プロムナード(ふくやま美術館前広場)",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://note.com/bingofishandwine",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/192106/1/192106-1-f536ce25923ec772958ce303e22084af-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-6edf395ae955"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-6d5d3df8694d",
+    "slug": "e-6d5d3df8694d",
+    "title": "日本最古のワインフェス。１９７０年代から続く大丸東京店の名物催事　第１０８回　世界の酒とチーズフェスティバル",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-10-07T00:00:00+09:00",
+    "endAt": "2026-10-12T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/5342/2515/5342-2515-c2b46db8053e9c6843bb851101ad7d06-945x2598.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-6d5d3df8694d"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-86c9c92af7c6",
+    "slug": "e-86c9c92af7c6",
+    "title": "「横須賀ワインフェスティバル2026」 秋色のヴェルニー公園で開催！10月9日（金）～12日（月・祝）の4日間！",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-10-09T00:00:00+09:00",
+    "endAt": "2026-10-12T23:59:00+09:00",
+    "venue": {
+      "name": "ヴェルニー公園(横須賀市汐入町1-1)",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/44297/47/44297-47-534aa8e9a17f3d7565ab23870ba05220-3579x2551.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-86c9c92af7c6"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-3af0154bb0fc",
+    "slug": "e-3af0154bb0fc",
+    "title": "西日本最大級のワインフェス『Thanks Wine 2026』豪華ゲストが\"感謝\"のために広島の地に上陸！ありがとうで繋がる最高の2日間",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-07-04T00:00:00+09:00",
+    "endAt": "2026-07-04T23:59:00+09:00",
+    "venue": {
+      "name": "ひろしまゲートパーク",
+      "address": null,
+      "prefecture": "広島県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://www.thankswines.com",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/177620/2/177620-2-8414dca88b0bc08674da77df23123a20-1184x1382.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-3af0154bb0fc"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-725f1c0b8a49",
+    "slug": "e-725f1c0b8a49",
+    "title": "トランジットのソムリエ達によるワインイベント第8弾！『TRANSIT WINE FES’ 2026 Vol.8』が開催決定。",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting",
+      "seminar"
+    ],
+    "startAt": "2026-05-31T00:00:00+09:00",
+    "endAt": "2026-05-31T23:59:00+09:00",
+    "venue": {
+      "name": "THE UPPER(東京都千代田区丸の内1-3-4 MARUNOUCHI TERRACE 10F)",
+      "address": "東京都千代田区丸の内1丁目3-4 丸の内テラス 9・ 10階",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "latitude": 35.684296,
+      "longitude": 139.76355
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/40062/445/40062-445-d0b48ea616d0fe51ccac01cfcad74587-920x450.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-725f1c0b8a49"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-34476208cc2e",
+    "slug": "e-34476208cc2e",
+    "title": "【SAKURA WINE FESTIVAL 2026】ワインを飲んでクエスト攻略!?公式アプリ連動の新機能「サケクエ」が登場！",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting"
+    ],
+    "startAt": "2026-04-03T00:00:00+09:00",
+    "endAt": "2026-04-03T23:59:00+09:00",
+    "venue": {
+      "name": "矢場公園(名古屋市中区)",
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/48223/198/48223-198-1ea713e9875387e1dc751e1322e933bb-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-34476208cc2e"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-57e27965e15a",
+    "slug": "e-57e27965e15a",
+    "title": "広島発！「ありがとう」をテーマにした新しいワインフェス7/4(土)・5(日)の２日間『Thanks Wine 2026』開催決定",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-07-04T00:00:00+09:00",
+    "endAt": "2026-07-05T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "広島県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://www.thankswines.com/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/177620/1/177620-1-3ba12d3f2f665601ff9087c60df37e26-3544x2478.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-57e27965e15a"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-d364fbc9e599",
+    "slug": "e-d364fbc9e599",
+    "title": "南陽市のワイナリーが一堂に集まる！南陽ワインフェス2026が開催",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-05-23T00:00:00+09:00",
+    "endAt": "2026-05-23T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/129399/24/129399-24-752dcf718c48e691aedd84dd48cb864a-640x427.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-d364fbc9e599"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-e5d93bc4f2de",
+    "slug": "e-e5d93bc4f2de",
+    "title": "【ワインのお供となるフード発表】「SAKURA WINE FESTIVAL 2026」",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting"
+    ],
+    "startAt": "2026-04-03T00:00:00+09:00",
+    "endAt": "2026-04-03T23:59:00+09:00",
+    "venue": {
+      "name": "矢場公園(名古屋市中区)",
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/48223/194/48223-194-cef8f99ddbc5bcecd958a7ca79400ce6-3900x2194.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-e5d93bc4f2de"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-9be838aabb7e",
+    "slug": "e-9be838aabb7e",
+    "title": "「SAKURA WINE FESTIVAL 2026」金曜日限定\"プレミアムナイト\"開催",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting"
+    ],
+    "startAt": "2026-04-03T00:00:00+09:00",
+    "endAt": "2026-04-03T23:59:00+09:00",
+    "venue": {
+      "name": "矢場公園(名古屋市中区)",
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/48223/195/48223-195-f102245acf2b25233127f82491923e25-3900x2194.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-9be838aabb7e"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-655375bc3f86",
+    "slug": "e-655375bc3f86",
+    "title": "4/3(金)・4(土)・5(日)開催「SAKURA WINE FESTIVAL 2026」96銘柄のワインリスト発表！",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting"
+    ],
+    "startAt": "2026-04-03T00:00:00+09:00",
+    "endAt": "2026-04-04T23:59:00+09:00",
+    "venue": {
+      "name": "矢場公園(名古屋市中区)",
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/48223/191/48223-191-5f2de3066ca911f05965a6deb9b54c23-3900x2194.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-655375bc3f86"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-66d81f2a3019",
+    "slug": "e-66d81f2a3019",
+    "title": "春爛漫の3日間!「SAKURA WINE FESTIVAL 2026」開催決定！",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting"
+    ],
+    "startAt": "2026-04-03T00:00:00+09:00",
+    "endAt": "2026-04-03T23:59:00+09:00",
+    "venue": {
+      "name": "矢場公園(名古屋市中区)",
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/48223/188/48223-188-41cee784759879fbf2ae7aa86dd7f067-3334x1876.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-66d81f2a3019"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-9c0caa5563f0",
+    "slug": "e-9c0caa5563f0",
+    "title": "日本ワインの国内最高峰イベント「はらぺこフェスティバル2026 Produce by NEW VALLEY」開催決定！なんと今回は渋谷で２日間開催（開催日：2026年2月28日（土）&3月1日（日））",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-02-28T00:00:00+09:00",
+    "endAt": "2026-02-28T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/170078/4/170078-4-eac72922ba72ab8d96540a4ae280a98f-920x450.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-9c0caa5563f0"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-c4dda6bc4ebc",
+    "slug": "e-c4dda6bc4ebc",
+    "title": "虎ノ門ヒルズで「TORANOMON HILLS WINE FES」開催。",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting"
+    ],
+    "startAt": "2025-10-30T00:00:00+09:00",
+    "endAt": "2025-11-01T23:59:00+09:00",
+    "venue": {
+      "name": "虎ノ門ヒルズ ステーションタワー B2F ステーションアトリウム",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://www.toranomonhills.com/events/2025/10/0198.html",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/40062/386/40062-386-89f110ababcf1bd260e0ad87c1422886-1920x1080.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-c4dda6bc4ebc"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-45304ebab22e",
+    "slug": "e-45304ebab22e",
+    "title": "二子玉川の自然の中で国内最大級のワインフェス「Tamagawa Riverside Wine Fes」を開催（開催日：11月2日（日））",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2025-11-02T00:00:00+09:00",
+    "endAt": "2025-11-02T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/170078/1/170078-1-d6a739592ac508e95db2c75f236a5cd9-920x450.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-45304ebab22e"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-84c6171e126c",
+    "slug": "e-84c6171e126c",
+    "title": "著名ワイナリーやソムリエ厳選の特別なワインを手軽に楽しめるイベント「TORANOMON HILLS WINE FES」 開催",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting"
+    ],
+    "startAt": "2025-10-30T00:00:00+09:00",
+    "endAt": "2025-10-30T23:59:00+09:00",
+    "venue": {
+      "name": "虎ノ門ヒルズ ステーションタワー B2F ステーションアトリウム",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://www.toranomonhills.com/events/2025/10/0198.html",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/48109/315/48109-315-5b9101a37b298f6eea20b4032b89899d-3900x1189.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-84c6171e126c"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-2e45eecc9173",
+    "slug": "e-2e45eecc9173",
+    "title": "ソムリエ界のレジェンド 阿部 誠氏が来場！トランジット主催ワインイベント第7弾開催決定。",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting",
+      "seminar"
+    ],
+    "startAt": "2025-05-25T00:00:00+09:00",
+    "endAt": "2025-05-25T23:59:00+09:00",
+    "venue": {
+      "name": "THE UPPER(東京都千代田区丸の内1-3-4 MARUNOUCHI TERRACE 10F)",
+      "address": "東京都千代田区丸の内1丁目3-4 丸の内テラス 9・ 10階",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "latitude": 35.684296,
+      "longitude": 139.76355
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/40062/342/40062-342-cae823bda3ad539b77eededa8539222d-3900x2925.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-2e45eecc9173"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-179dd87bfab3",
+    "slug": "e-179dd87bfab3",
+    "title": "【東京カレンダー×トランジット】ワインラバーに好評を博した『東カレPremium Wine Fes』、2025.05.11（日）丸の内『THE UPPER』にて開催決定！",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2025-05-11T00:00:00+09:00",
+    "endAt": "2025-05-11T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/32791/82/32791-82-82bd8edd86cfc9dacaf6fc19e9552a09-254x191.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-179dd87bfab3"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-d44f060af538",
+    "slug": "e-d44f060af538",
+    "title": "[イベントレポート]名古屋随一の桜の名所・鶴舞公園で開催『SAKURA WINE FESTIVAL 2025』に4,000人以上が来場！",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting"
+    ],
+    "startAt": "2025-03-29T00:00:00+09:00",
+    "endAt": "2025-03-29T23:59:00+09:00",
+    "venue": {
+      "name": "鶴舞公園 奏楽堂前 特設会場(愛知県名古屋市昭和区鶴舞1丁目1−49)",
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/48223/141/48223-141-14d0c5bc5735509337cacfd5faed59ab-2000x1333.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-d44f060af538"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
   }
 ]
