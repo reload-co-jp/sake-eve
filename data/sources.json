@@ -25143,5 +25143,1192 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-5427b396afb7",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000001881.000129774.html",
+    "title": "【LINE MUSIC】LINE MUSICで観覧券プレゼントキャンペーンを開催！歌唱曲プレイリストを聴いて「第68回 輝く！日本レコード大賞」へご招待",
+    "publisher": "LINEヤフー株式会社",
+    "publishedAt": "2026-12-14T12:00:35+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "879d2a43bc231eae44720a4e7a912628dfe9a7aa81a65a6a7d600df530456b55",
+    "relatedEventIds": [
+      "evt-5427b396afb7"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-20",
+      "dateSource": "label",
+      "venueName": "新国立劇場 中劇場",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://lin.ee/3u05LWu",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-b92fb591aba6",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000113.000088452.html",
+    "title": "【イベントレポート】明電舎が語る、技術伝承を仕組みにする6つのステップ 「Skillnote」導入企業17社・28名が参加",
+    "publisher": "株式会社Skillnote",
+    "publishedAt": "2026-12-14T11:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "b8a11e1401de16ef255d7d29e672a9fd40e3d2ac07fee41e0f7d6826a925e9f6",
+    "relatedEventIds": [
+      "evt-b92fb591aba6"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "seminar"
+      ],
+      "startDate": "2026-10-16",
+      "endDate": "2026-10-16",
+      "dateSource": "text",
+      "venueName": null,
+      "address": "東京都港区芝5-29-19 7階",
+      "prefecture": "東京都",
+      "city": "港区",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-9a541258ea59",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000687.000013584.html",
+    "title": "旅先でも、自分をいたわる時間を。ドクターエア、三崎宿との「三浦半島くつろぎ旅 プレゼントキャンペーン」を開催いたしました。",
+    "publisher": "株式会社ドリームファクトリー",
+    "publishedAt": "2026-12-14T10:30:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "523c2d3030cf3c1a8878ed64838d201863c11e2009d72f21d5a6c270d8fc661e",
+    "relatedEventIds": [
+      "evt-9a541258ea59"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-01-14",
+      "endDate": "2027-02-25",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-735aad877b85",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000202.000145570.html",
+    "title": "【いよいよ12月19日(土)開催！】台湾ウイスキー「カバラン」のオリジナルカクテル全3種類の提供価格が決定！一日限り・40名限定の特別イベント！",
+    "publisher": "株式会社ロイヤルマイル",
+    "publishedAt": "2026-12-14T14:45:34+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "1afd5f8318dc494bcc71a4cfc72979a9de428e56ee71ceb7ca8f86f161ebed85",
+    "relatedEventIds": [
+      "evt-735aad877b85"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "whisky",
+        "cocktail"
+      ],
+      "eventTypes": [
+        "tasting",
+        "seminar"
+      ],
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-a905ce925446"
+      ]
+    }
+  },
+  {
+    "id": "src-d79e16f34246",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000013.000061520.html",
+    "title": "【千葉の酒蔵、駅に大集結】県内28蔵・約140種の日本酒と酒肴、県内作家の器を集めた『CHIBA SAKE & CRAFT FESTIVAL 2027』を2027年3月22日(祝)ペリエ千葉で初開催！",
+    "publisher": "株式会社バリューテーブル",
+    "publishedAt": "2026-12-14T14:29:14+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "78cd695bc2a31f20d382451afbd2c8c6431298c0cfe3feb73045ba6af4dd2dcd",
+    "relatedEventIds": [
+      "evt-d79e16f34246"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting",
+        "brewery_open_day",
+        "seminar"
+      ],
+      "startDate": "2027-03-22",
+      "endDate": "2027-03-22",
+      "dateSource": "text",
+      "venueName": "ペリエ千葉7Fペリエホール(JR千葉駅直結)",
+      "address": null,
+      "prefecture": "千葉県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-aa8f75b43c7d",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000086.000096005.html",
+    "title": "セキュリティ・キャンプ2027ミニ（大阪開催）専門講座",
+    "publisher": "一般社団法人セキュリティ・キャンプ協議会",
+    "publishedAt": "2026-12-14T14:09:01+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "07ee51efe51f205f18eab0fcc303873318b266d4dcd877ac94eaec3829416eba",
+    "relatedEventIds": [
+      "evt-aa8f75b43c7d"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "seminar"
+      ],
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "dateSource": "label",
+      "venueName": null,
+      "address": "東京都千代田区平河町二丁目16-1 平河町森タワー(株式会社ラック内)",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "officialUrl": "https://www.security-camp.or.jp/minicamp/osaka2027.html",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-1bda1930a3b8",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000119.000166147.html",
+    "title": "伝統と誇りを懸けた熱戦が閉幕！『第37回東京六大学対抗自転車競技大会』千葉JPFドームにて開催",
+    "publisher": "株式会社ＪＰＦ",
+    "publishedAt": "2026-12-14T15:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "d2d4189de997832f03603711c21088a8a204a4663cb7752a562f6ee73c7ed36c",
+    "relatedEventIds": [
+      "evt-1bda1930a3b8"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "dateSource": "text",
+      "venueName": "千葉JPFドーム(千葉県千葉市中央区弁天4-1-1)",
+      "address": null,
+      "prefecture": "千葉県",
+      "city": null,
+      "officialUrl": "https://chiba-jpf-dome.com/information/37rokudaigaku/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-f36d8bd75adf",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000001455.000012974.html",
+    "title": "片瀬江ノ島駅がマルシェに！特急ロマンスカーを飲食スペースとして開放　１２月２３日から３日間限定で「ロマンスカーマルシェ in 片瀬江ノ島駅」を開催",
+    "publisher": "小田急電鉄株式会社",
+    "publishedAt": "2026-12-14T14:00:01+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "aa42e04cdebfbc471f0422e0948989469b370c0c0c5e6e480ba873b76d6ee0e3",
+    "relatedEventIds": [
+      "evt-f36d8bd75adf"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "wine"
+      ],
+      "eventTypes": [
+        "market"
+      ],
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "dateSource": "text",
+      "venueName": null,
+      "address": "神奈川県藤沢市片瀬海岸2-15-3)",
+      "prefecture": "神奈川県",
+      "city": "藤沢市",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-c382349012a7",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000535.000061977.html",
+    "title": "【1月18日(月)19:00～渋谷】「お互いに大好きな人だけを呼ぶ」経営者限定の少人数会食を開催！肩書を越えて本音と未来を語り合う特別な交流の場！！",
+    "publisher": "KOBUSHI MARKETING合同会社",
+    "publishedAt": "2026-12-14T10:10:01+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "8d4171ad5da9ed2fd4880f75516cea2fa5e1a5de19b45ff9b6ca347a109168c7",
+    "relatedEventIds": [
+      "evt-c382349012a7"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "cocktail"
+      ],
+      "eventTypes": [
+        "seminar"
+      ],
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-18",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://peatix.com/event/5293378",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-262f8d3c2c46",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000063.000109360.html",
+    "title": "ジェフユナイテッド市原・千葉の観戦イベントにて 1Day Steel Cup を使用",
+    "publisher": "大和製罐株式会社",
+    "publishedAt": "2026-12-14T10:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "d12c90d72c479d21664a31ffaa31807507914df47e8b91e8ea6b32a6a9ebd52a",
+    "relatedEventIds": [
+      "evt-262f8d3c2c46"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-11-28",
+      "endDate": "2026-11-28",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": "千葉県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-228fe28ba75d",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000147.000070704.html",
+    "title": "今年も春日部市役所にクリスマスがやってくる！光と音楽に包まれるクリスマスマーケットを開催",
+    "publisher": "アルファクラブ武蔵野株式会社",
+    "publishedAt": "2026-12-14T10:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "2efbfc05abd788953fccde12347e27ac2e605778601cf1e267365473ab081bfc",
+    "relatedEventIds": [
+      "evt-228fe28ba75d"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "wine"
+      ],
+      "eventTypes": [
+        "festival",
+        "seminar",
+        "market"
+      ],
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "dateSource": "label",
+      "venueName": "まちなかステージ",
+      "address": "埼玉県春日部市中央7丁目2番地1(春日部市役所まちなかひろば・ひだまりホール)",
+      "prefecture": "埼玉県",
+      "city": "春日部市",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-bfd3ea64bbd8",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000001372.000095932.html",
+    "title": "【梅小路ポテル京都】「冬のポテル子ども祭り！」小学生以下の添い寝・朝食が無料に！12月14日より宿泊開始　家族全員分の京都水族館‧ 京都鉄道博物館の入場券もついてこんなにお得！～冬のお得プランまとめ～",
+    "publisher": "株式会社JR西日本ホテルズ",
+    "publishedAt": "2026-12-14T13:30:01+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "11558e7b405bd47d02b0f492f2800b3273103d69b67cdd5126d8d2be12d25a0e",
+    "relatedEventIds": [
+      "evt-bfd3ea64bbd8"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "wine",
+        "whisky"
+      ],
+      "eventTypes": [
+        "festival",
+        "seminar"
+      ],
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": "京都府",
+      "city": null,
+      "officialUrl": "https://jrwest-hotels.jp/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-cbd6dd6ff429",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000003140.000008372.html",
+    "title": "【～パリ発、チョコレートの祭典～サロン・デュ・ショコラ 2027開催】25回目のアニバーサリーイヤー！ショコラは「贈る文化」から「つながる文化」へ。",
+    "publisher": "株式会社　三越伊勢丹ホールディングス",
+    "publishedAt": "2026-12-14T13:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "979eb00337da725f3d1f66114b1dda257810490fc5fccb97dc4c4a68a07c130f",
+    "relatedEventIds": [
+      "evt-cbd6dd6ff429"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-18",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-f27df0e49bcc",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000002083.000007398.html",
+    "title": "【インターゲートホテルズ】年末年始限定の特別サービスのご案内　開催時期：2026年12月31日（木）／ 2027年1月1日（金・元日）～3日（日）",
+    "publisher": "株式会社グランビスタ　ホテル＆リゾート",
+    "publishedAt": "2026-12-14T11:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "126bb619088c0165d5d786270100411d3b1137cd930716a31af036da89d56a9d",
+    "relatedEventIds": [
+      "evt-f27df0e49bcc"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "wine",
+        "sake",
+        "cocktail"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "dateSource": "label",
+      "venueName": "インターゲートラウンジ",
+      "address": "東京都千代田区内神田2-3-4 S-GATE大手町北5F",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "officialUrl": "https://www.intergatehotels.jp/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-7beb9561bcda",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000947.000033602.html",
+    "title": "【マンガで読むワイン入門書】「知る」と「飲む」を繰り返し、ワインの魅力を満喫しよう！『そろそろワイン通になりたいのでちょっと本気で飲んでみます』発売（12/16）。",
+    "publisher": "株式会社　大和書房",
+    "publishedAt": "2026-12-14T10:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "52cc58ade88d698318200dfbf2dc08153cd4eadb6d9fc69c1f7fd1cf39e488dd",
+    "relatedEventIds": [
+      "evt-7beb9561bcda"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "tasting",
+        "tour"
+      ],
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-e492967f06e6",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000790.000003821.html",
+    "title": "【名古屋】鶴舞公園のクリスマスマーケットにわかさ生活が出展！12月18日(金)～20日(日)開催",
+    "publisher": "株式会社わかさ生活",
+    "publishedAt": "2026-12-14T10:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "a1afd38db004bdd226af0607affc0788222ee89225b0213a4498c21c09525dc7",
+    "relatedEventIds": [
+      "evt-e492967f06e6"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "wine",
+        "cocktail"
+      ],
+      "eventTypes": [
+        "market"
+      ],
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "dateSource": "label",
+      "venueName": null,
+      "address": "〒460-0011 名古屋市中区大須2-18-6",
+      "prefecture": "愛知県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-51529244a035",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000137.000048223.html",
+    "title": "全97銘柄のワインが集結「SAKURA WINE FESTIVAL 2025」グルメラインナップ・コンテンツ発表！",
+    "publisher": "株式会社ZIP-FM",
+    "publishedAt": "2025-03-14T12:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "de496d5429bfbf5a79088b3d63826b66a251b8d85ff21a47f3c46840ba856f89",
+    "relatedEventIds": [
+      "evt-51529244a035"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting"
+      ],
+      "startDate": "2025-03-29",
+      "endDate": "2025-03-29",
+      "dateSource": "text",
+      "venueName": "鶴舞公園 奏楽堂前 特設会場(愛知県名古屋市昭和区鶴舞1丁目1−49)",
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-d44f060af538"
+      ]
+    }
+  },
+  {
+    "id": "src-15cce6fc2866",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000002204.000005342.html",
+    "title": "日本最古のワインフェス、約２万本出品　第１０５回　世界の酒とチーズフェスティバル",
+    "publisher": "株式会社大丸松坂屋百貨店",
+    "publishedAt": "2025-03-12T15:00:09+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "bbc3ef3a0e4b49feb51aa22429b44d53dc9c334922b1b48a667b09e1f6c6d927",
+    "relatedEventIds": [
+      "evt-15cce6fc2866"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2025-04-09",
+      "endDate": "2025-04-14",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-6d5d3df8694d"
+      ]
+    }
+  },
+  {
+    "id": "src-4b1a6cadd10c",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000133.000048223.html",
+    "title": "3月29日（土）30日（日）開催「SAKURA WINE FESTIVAL 2025」イベント史上最多！97銘柄のワインリスト発表！",
+    "publisher": "株式会社ZIP-FM",
+    "publishedAt": "2025-02-28T12:00:03+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "1863dd7e763c7da66e8e6f6c4dd31e464d27b2390af6a271abe8c4d0149b6d4b",
+    "relatedEventIds": [
+      "evt-4b1a6cadd10c"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting"
+      ],
+      "startDate": "2025-03-29",
+      "endDate": "2025-03-29",
+      "dateSource": "text",
+      "venueName": "鶴舞公園 奏楽堂前 特設会場(愛知県名古屋市昭和区鶴舞1丁目1−49)",
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-655375bc3f86",
+        "evt-d44f060af538",
+        "evt-51529244a035"
+      ]
+    }
+  },
+  {
+    "id": "src-e5aef5c25117",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000129.000048223.html",
+    "title": "3月29日（土）30日（日）の2日間「SAKURA WINE FESTIVAL 2025」開催決定！",
+    "publisher": "株式会社ZIP-FM",
+    "publishedAt": "2025-02-07T12:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "d3d07e09737fcb90e86cca93c4828b04f5fa4c9f0ea1b3303963b054d45842bb",
+    "relatedEventIds": [
+      "evt-e5aef5c25117"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting"
+      ],
+      "startDate": "2025-03-29",
+      "endDate": "2025-03-29",
+      "dateSource": "text",
+      "venueName": "鶴舞公園 奏楽堂前 特設会場(愛知県名古屋市昭和区鶴舞1丁目1−49)",
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-e5d93bc4f2de",
+        "evt-66d81f2a3019",
+        "evt-d44f060af538",
+        "evt-51529244a035",
+        "evt-4b1a6cadd10c"
+      ]
+    }
+  },
+  {
+    "id": "src-89d0a8c91834",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000141645.html",
+    "title": "【2年ぶりの復活】最大540種類・1000本のワインと絶品グルメが楽しめる六本木フード＆ワインフェスを11月3連休に開催",
+    "publisher": "株式会社ソムリエ",
+    "publishedAt": "2024-10-04T13:11:05+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "2d873bc35444331da3af481247645322b8fa153d32307328c6198c4c98970f9d",
+    "relatedEventIds": [
+      "evt-89d0a8c91834"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting"
+      ],
+      "startDate": "2024-11-02",
+      "endDate": "2024-11-03",
+      "dateSource": "text",
+      "venueName": "六本木ワインと食の総合ビル",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-ffef10c6405d",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000659.000010391.html",
+    "title": "大阪城天守閣を望むルーフトップで100種のワインと美食、音楽を愉しむ「RAKU ICHI - RAKU ZA Wine Fes」",
+    "publisher": "株式会社ポジティブドリームパーソンズ",
+    "publishedAt": "2024-10-02T15:00:01+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "5a500a2d6ac39f0e5fa7a1e7dc8f6eaa6495d615f7b4e3a4a1d6ff1febdd18e5",
+    "relatedEventIds": [
+      "evt-ffef10c6405d"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2024-11-01",
+      "endDate": "2024-11-01",
+      "dateSource": "text",
+      "venueName": "BLUE BIRDS ROOF TOP TERRACE(ブルーバーズ ルーフトップテラス)",
+      "address": null,
+      "prefecture": "大阪府",
+      "city": null,
+      "officialUrl": "https://www.landmark-osaka.com/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-2160ab136307",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000002113.000005342.html",
+    "title": "日本最古のワインフェス、約２万本出品　第１０４回　世界の酒とチーズフェスティバル",
+    "publisher": "株式会社大丸松坂屋百貨店",
+    "publishedAt": "2024-09-25T16:41:49+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "425a8054186f9f06b8dd5a542db592acbb6b62428453374ba508e9937ef77643",
+    "relatedEventIds": [
+      "evt-2160ab136307"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2024-10-02",
+      "endDate": "2024-10-07",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-6d5d3df8694d",
+        "evt-15cce6fc2866"
+      ]
+    }
+  },
+  {
+    "id": "src-335612bd67d8",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000060.000032791.html",
+    "title": "【東京カレンダー×トランジット】希少性の高いワインを堪能できるイベント『東カレPREMIUM WINE FES』を、2024.09.14（土）丸の内『THE UPPER』にて開催！",
+    "publisher": "東京カレンダー株式会社",
+    "publishedAt": "2024-07-30T11:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "f1c9091ccc8f20cb4c01d0cf0f8a70fb4741b1f4174f46b6d3a3ab858198f418",
+    "relatedEventIds": [
+      "evt-335612bd67d8"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2024-09-14",
+      "endDate": "2024-09-14",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-0cd073514c1f",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000288.000040062.html",
+    "title": "トランジットが最新のグルメ情報誌「東京カレンダー」とイベント『東カレ PREMIUM WINE FES』を丸の内〈THE UPPER〉で開催。",
+    "publisher": "株式会社トランジットホールディングス",
+    "publishedAt": "2024-07-30T11:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "321f640e43dd74d89209bc44ac94a2f501bd5c265fe9636d87ce6028388f9837",
+    "relatedEventIds": [
+      "evt-0cd073514c1f"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2024-09-14",
+      "endDate": "2024-09-14",
+      "dateSource": "label",
+      "venueName": null,
+      "address": "東京都千代田区丸の内1丁目3-4丸の内テラス9・10階",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "officialUrl": "https://peatix.com/event/4043067",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-335612bd67d8"
+      ]
+    }
+  },
+  {
+    "id": "src-b0efe3c45f8d",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000307.000034658.html",
+    "title": "第３弾リリース！！横浜で初開催！6/29(土)・30(日)「YOKOHAMA SAKE SQUARE 2024～ヨコハマ サケ スクエア 2024～」日本酒によくあうフード、コンテンツ発表！",
+    "publisher": "横浜エフエム放送株式会社",
+    "publishedAt": "2024-06-07T12:00:22+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "6a19c29702733a0f7c9708e26dcad10fce00792cd23ae9d6f3f72e348f36965e",
+    "relatedEventIds": [
+      "evt-b0efe3c45f8d"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting"
+      ],
+      "startDate": "2024-06-30",
+      "endDate": "2024-06-30",
+      "dateSource": "label",
+      "venueName": "横浜赤レンガ倉庫",
+      "address": null,
+      "prefecture": "神奈川県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-027841aacc89",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000043.000060409.html",
+    "title": "白馬村GWイベント「GREEN HAKUBA」今年も開催！",
+    "publisher": "一般社団法人白馬村観光局",
+    "publishedAt": "2024-04-24T08:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "59c4e9f2359457a1908686c1b3592b8330d51fa79e2d3ce105a22f9fbc71d190",
+    "relatedEventIds": [
+      "evt-027841aacc89"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival",
+        "market"
+      ],
+      "startDate": "2024-04-30",
+      "endDate": "2024-05-02",
+      "dateSource": "label",
+      "venueName": "白馬グリーンスポーツの森",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://iwatake-mountain-resort.com",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-73cf6913e4b7",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000002008.000005342.html",
+    "title": "日本最古のワインフェス。ロゼ＆オレンジワインも！第１０３回　世界の酒とチーズフェスティバル",
+    "publisher": "株式会社大丸松坂屋百貨店",
+    "publishedAt": "2024-03-26T15:00:22+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "3d84cd8ea312ac82f9b1134205e048b5f750806888d6138eeb48ff6cddc896a8",
+    "relatedEventIds": [
+      "evt-73cf6913e4b7"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2024-04-03",
+      "endDate": "2024-04-08",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-6d5d3df8694d",
+        "evt-15cce6fc2866",
+        "evt-2160ab136307"
+      ]
+    }
+  },
+  {
+    "id": "src-548780fcf6f3",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000079.000048223.html",
+    "title": "「SAKURA WINE FESTIVAL 2024」3月30日(土)31日(日)鶴舞公園にて開催！ワインのお供となるフード6店舗発表！",
+    "publisher": "株式会社ZIP-FM",
+    "publishedAt": "2024-03-15T12:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "893195c818affa053d5183bbd9a2e16cca242f6cfa3264b51128746b7eaa3bc5",
+    "relatedEventIds": [
+      "evt-548780fcf6f3"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting"
+      ],
+      "startDate": "2024-03-30",
+      "endDate": "2024-03-30",
+      "dateSource": "text",
+      "venueName": "鶴舞公園 奏楽堂前 特設会場(愛知県名古屋市昭和区鶴舞1丁目1−49)",
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-49743acfe84b",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000077.000048223.html",
+    "title": "名古屋随一の桜の名所・鶴舞公園で開催！3月30日(土)31日(日)「SAKURA WINE FESTIVAL2024」過去最多となる全84銘柄のワイン発表！",
+    "publisher": "株式会社ZIP-FM",
+    "publishedAt": "2024-03-01T12:00:03+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "9bba35140437477ce6e06259a46de8aa6d940cd1f1d837513e6bd8d05c9be391",
+    "relatedEventIds": [
+      "evt-49743acfe84b"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting"
+      ],
+      "startDate": "2024-03-30",
+      "endDate": "2024-03-30",
+      "dateSource": "text",
+      "venueName": "鶴舞公園 奏楽堂前 特設会場(愛知県名古屋市昭和区鶴舞1丁目1−49)",
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-d44f060af538",
+        "evt-548780fcf6f3"
+      ]
+    }
+  },
+  {
+    "id": "src-7fa6cc59629f",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000150.000048109.html",
+    "title": "世界各国の希少なワインが揃うフェスや専門店の特設バーなどが登場！虎ノ門ヒルズでワインイベント「Toranomon Hills WINE & DINE」を初開催",
+    "publisher": "森ビル株式会社",
+    "publishedAt": "2024-02-21T16:16:12+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "a98cf2738ae00db44a39b253a8f5a03c1529748816e670c6d239f00d5a3976b0",
+    "relatedEventIds": [
+      "evt-7fa6cc59629f"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting"
+      ],
+      "startDate": "2024-03-15",
+      "endDate": "2024-03-15",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://www.andaztokyo.jp/restaurants/jp/news/detail/637/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-8b7d742e8316",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000001058.000014948.html",
+    "title": "20回目の記念開催！ やきものワールド in ポートメッセなごや テーマは、「春祝」",
+    "publisher": "テレビ愛知株式会社",
+    "publishedAt": "2026-12-09T12:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "42f9959bdea1c294194f09fd4fc1a488cd156712b6458d1f4d555b8871c6d152",
+    "relatedEventIds": [
+      "evt-8b7d742e8316"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "wine",
+        "whisky",
+        "sake",
+        "shochu"
+      ],
+      "eventTypes": [
+        "tasting",
+        "seminar",
+        "market"
+      ],
+      "startDate": "2027-03-04",
+      "endDate": "2027-03-08",
+      "dateSource": "label",
+      "venueName": "ポートメッセなごや 第一展示館名古屋市港区金城ふ頭2-2",
+      "address": null,
+      "prefecture": "愛知県",
+      "city": null,
+      "officialUrl": "https://yakimonoworld.jp/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-9a0f62fc6ff2",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000351.000022125.html",
+    "title": "「なんでも酒やカクヤス」が、世界40カ国・約2,000品目を取り揃えた本格ワイン専門店「KAKUYASU Wine」を代々木上原に本日オープン",
+    "publisher": "株式会社ひとまいる",
+    "publishedAt": "2026-12-04T11:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "4408259894272f3ecf51979429a365d941249e628213ae4c6baaf100bedd6530",
+    "relatedEventIds": [
+      "evt-9a0f62fc6ff2"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "tasting",
+        "seminar"
+      ],
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-06",
+      "dateSource": "label",
+      "venueName": null,
+      "address": "東京都渋谷区元代々木町12-8 佐竹ビル",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "officialUrl": "https://www.kakuyasu.co.jp/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-9e5351951e8d",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000189.000145570.html",
+    "title": "【国内数量限定発売の「ピーティスト」2銘柄を比較試飲！】世界最高賞受賞銘柄も味わえる台湾ウイスキー「カバラン」の特別テイスティングセミナー、全5銘柄が決定！12月19日(土) 新宿にて開催！",
+    "publisher": "株式会社ロイヤルマイル",
+    "publishedAt": "2026-12-04T09:30:01+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "b60fb78ea300ad8cfd2f9f363a87c350fb54530324997d7b30e272d846aa2cf8",
+    "relatedEventIds": [
+      "evt-9e5351951e8d"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "whisky"
+      ],
+      "eventTypes": [
+        "tasting",
+        "seminar"
+      ],
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-e399e244ce52",
+        "evt-a905ce925446"
+      ]
+    }
+  },
+  {
+    "id": "src-32c3c40e3b0e",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000186926.html",
+    "title": "【受賞発表】初開催「東北 クラフトサケ Award 2026」、今年の一本は福島県のhaccoba「zairai [海 sea]」に決定",
+    "publisher": "辺境同盟実行委員会",
+    "publishedAt": "2026-12-02T15:00:02+09:00",
+    "fetchedAt": "2026-12-14T07:02:07.770Z",
+    "contentHash": "126f413e64e550412e265c16728695836e805abf90acbb0bd77281ebc030a3e0",
+    "relatedEventIds": [
+      "evt-32c3c40e3b0e"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "wine",
+        "sake",
+        "shochu"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": "2026-11-28",
+      "endDate": "2026-11-28",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": "福島県",
+      "city": null,
+      "officialUrl": "https://henkyo-domei.jp",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]
