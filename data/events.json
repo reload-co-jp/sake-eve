@@ -31655,10 +31655,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-12T08:40:40.027Z",
-    "updatedAt": "2026-12-12T08:40:40.027Z",
+    "updatedAt": "2026-12-15T13:14:17.365Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-4be9743bfcea",
@@ -33583,10 +33583,10 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-14T07:02:07.770Z",
-    "updatedAt": "2026-12-14T07:02:07.770Z",
+    "updatedAt": "2026-12-15T13:14:17.365Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-cbd6dd6ff429",
@@ -34599,5 +34599,266 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "hidden"
+  },
+  {
+    "id": "evt-0e889989b9ba",
+    "slug": "e-0e889989b9ba",
+    "title": "開始価格1万1千円から。ピアジェ「ポロ」やロレックス「チェリーニ」などヴィンテージウォッチ11本が揃う週次オークション「COLLECTOR'S AUCTION」を12月15日（火）9時より開催。",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-15T00:00:00+09:00",
+    "endAt": "2026-12-18T23:59:00+09:00",
+    "venue": {
+      "name": "PRINCIPE PRIVE - Epoca d'Oro 公式サイト",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/16079/939/16079-939-15ee09e530e96cfcb3e070eee973e7c1-1080x1350.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-0e889989b9ba"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-15T13:14:17.365Z",
+    "updatedAt": "2026-12-15T13:14:17.365Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-3acbe5b7fe78",
+    "slug": "e-3acbe5b7fe78",
+    "title": "【開催レポート】シニア経営人材の経験資産を次世代へつなぐ「パートナー懇親会」を12月8日に開催",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-08T00:00:00+09:00",
+    "endAt": "2026-12-08T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "東京都千代田区内幸町1-1-1 帝国ホテルタワー6階",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "latitude": 35.671375,
+      "longitude": 139.758057
+    },
+    "organizer": null,
+    "officialUrl": "https://pro-j.co.jp/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/144400/73/144400-73-a5be2ef51d02648fc183bf1a1b3bed81-3900x2925.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-3acbe5b7fe78"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-15T13:14:17.365Z",
+    "updatedAt": "2026-12-15T13:14:17.365Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-348febbf1c89",
+    "slug": "e-348febbf1c89",
+    "title": "三幸学園 美容・ブライダル系専門学校、11月1日～11月30日開催の外部コンテスト10大会で多数受賞～全国大会優勝やグランプリなど日頃の技術研鑽と人間力の成果を結実～",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-11-01T00:00:00+09:00",
+    "endAt": "2026-11-30T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "東京都文京区",
+      "prefecture": "東京都",
+      "city": "文京区",
+      "latitude": 35.707817,
+      "longitude": 139.752655
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/32495/186/32495-186-9d7e80b723fce064b644184ee8886538-3900x2925.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-348febbf1c89"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-15T13:14:17.365Z",
+    "updatedAt": "2026-12-15T13:14:17.365Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-10a22a6dfd14",
+    "slug": "e-10a22a6dfd14",
+    "title": "【宝酒造】松竹梅白壁蔵「澪」〈イチゴのような香り〉【数量限定】発売",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2027-01-12T00:00:00+09:00",
+    "endAt": "2027-01-12T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/166337/149/166337-149-e0e9048a0001e20b9c5fafd1dd8361c1-3690x2640.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-10a22a6dfd14"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-15T13:14:17.365Z",
+    "updatedAt": "2026-12-15T13:14:17.365Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-dcc112257704",
+    "slug": "e-dcc112257704",
+    "title": "【宝酒造】寶「丸おろしスタンド」〈２種のいちごサワー〉期間限定新発売",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2027-01-12T00:00:00+09:00",
+    "endAt": "2027-01-12T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/166337/148/166337-148-562afbe626fabb472ff2f2d5b6721368-2214x1584.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-dcc112257704"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-15T13:14:17.365Z",
+    "updatedAt": "2026-12-15T13:14:17.365Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-4a081e95c8cd",
+    "slug": "e-4a081e95c8cd",
+    "title": "【宝酒造】タカラ「焼酎ハイボール」＜愛媛産いよかん割り＞1月12日(火)数量限定発売",
+    "description": null,
+    "genres": [
+      "whisky",
+      "sake",
+      "shochu",
+      "cocktail"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2027-01-12T00:00:00+09:00",
+    "endAt": "2027-01-12T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/166337/147/166337-147-6a694427a218a38491390239ddbee86e-2952x2112.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-4a081e95c8cd"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-15T13:14:17.365Z",
+    "updatedAt": "2026-12-15T13:14:17.365Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
   }
 ]

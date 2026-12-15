@@ -26330,5 +26330,200 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-0e889989b9ba",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000939.000016079.html",
+    "title": "開始価格1万1千円から。ピアジェ「ポロ」やロレックス「チェリーニ」などヴィンテージウォッチ11本が揃う週次オークション「COLLECTOR'S AUCTION」を12月15日（火）9時より開催。",
+    "publisher": "株式会社PRINCIPE prive",
+    "publishedAt": "2026-12-15T09:30:02+09:00",
+    "fetchedAt": "2026-12-15T13:14:17.365Z",
+    "contentHash": "d69b4038ba4a8a537a6f19d7b6695804f4a14f5399a6fdc27dc04082d9cf2238",
+    "relatedEventIds": [
+      "evt-0e889989b9ba"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-18",
+      "dateSource": "label",
+      "venueName": "PRINCIPE PRIVE - Epoca d'Oro 公式サイト",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-3acbe5b7fe78",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000073.000144400.html",
+    "title": "【開催レポート】シニア経営人材の経験資産を次世代へつなぐ「パートナー懇親会」を12月8日に開催",
+    "publisher": "株式会社プロ人材機構",
+    "publishedAt": "2026-12-15T09:10:01+09:00",
+    "fetchedAt": "2026-12-15T13:14:17.365Z",
+    "contentHash": "2cc7c099f16827359c631d93d5f8ed9fec779d3d07fd261c4efcc996ad232379",
+    "relatedEventIds": [
+      "evt-3acbe5b7fe78"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-08",
+      "dateSource": "text",
+      "venueName": null,
+      "address": "東京都千代田区内幸町1-1-1 帝国ホテルタワー6階",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "officialUrl": "https://pro-j.co.jp/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-348febbf1c89",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000186.000032495.html",
+    "title": "三幸学園 美容・ブライダル系専門学校、11月1日～11月30日開催の外部コンテスト10大会で多数受賞～全国大会優勝やグランプリなど日頃の技術研鑽と人間力の成果を結実～",
+    "publisher": "学校法人三幸学園",
+    "publishedAt": "2026-12-15T09:00:02+09:00",
+    "fetchedAt": "2026-12-15T13:14:17.365Z",
+    "contentHash": "48da05dbe6835193fbed8fcb9a2df33587a8d704c6db7b93db2e0e65702c2a31",
+    "relatedEventIds": [
+      "evt-348febbf1c89"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30",
+      "dateSource": "label",
+      "venueName": null,
+      "address": "東京都文京区",
+      "prefecture": "東京都",
+      "city": "文京区",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-10a22a6dfd14",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000149.000166337.html",
+    "title": "【宝酒造】松竹梅白壁蔵「澪」〈イチゴのような香り〉【数量限定】発売",
+    "publisher": "宝ホールディングス株式会社",
+    "publishedAt": "2026-12-15T17:10:01+09:00",
+    "fetchedAt": "2026-12-15T13:14:17.365Z",
+    "contentHash": "22143d0f46ab218bf75007edb165cd5d9ae3f6a8259576d9bd22147bb7216643",
+    "relatedEventIds": [
+      "evt-10a22a6dfd14"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-12",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-dcc112257704",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000148.000166337.html",
+    "title": "【宝酒造】寶「丸おろしスタンド」〈２種のいちごサワー〉期間限定新発売",
+    "publisher": "宝ホールディングス株式会社",
+    "publishedAt": "2026-12-15T17:10:01+09:00",
+    "fetchedAt": "2026-12-15T13:14:17.365Z",
+    "contentHash": "edf38c88bffbd964b2be2453d5d07f8277e35b1d50929b5a6dcbe31626945121",
+    "relatedEventIds": [
+      "evt-dcc112257704"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-12",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-4a081e95c8cd",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000147.000166337.html",
+    "title": "【宝酒造】タカラ「焼酎ハイボール」＜愛媛産いよかん割り＞1月12日(火)数量限定発売",
+    "publisher": "宝ホールディングス株式会社",
+    "publishedAt": "2026-12-15T16:50:02+09:00",
+    "fetchedAt": "2026-12-15T13:14:17.365Z",
+    "contentHash": "d22ef618c254844bd4cafe2d72d2663dbc46a839431092d1c176336551bdc46f",
+    "relatedEventIds": [
+      "evt-4a081e95c8cd"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "whisky",
+        "sake",
+        "shochu",
+        "cocktail"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-12",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]
