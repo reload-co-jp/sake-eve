@@ -33715,10 +33715,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-14T07:02:07.770Z",
-    "updatedAt": "2026-12-14T07:02:07.770Z",
+    "updatedAt": "2026-12-16T23:24:04.363Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-e492967f06e6",
@@ -35077,5 +35077,178 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "hidden"
+  },
+  {
+    "id": "evt-ce7e1d968f31",
+    "slug": "e-ce7e1d968f31",
+    "title": "【カールスジュニア 池袋サンシャイン通り店】12月21日（月）グランドオープンに先駆け、メディア内覧・試食会を開催直火焼きパティの看板バーガーを“池袋で一足早く”実食！",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-21T00:00:00+09:00",
+    "endAt": "2026-12-21T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "〒170-0013 東京都豊島区東池袋1丁目21−13 aune池袋 2階",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "latitude": 35.730656,
+      "longitude": 139.715973
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/43540/215/43540-215-ddf14cb62dc73abcf3190618fe1a70a6-2048x733.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-ce7e1d968f31"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-16T23:24:04.363Z",
+    "updatedAt": "2026-12-16T23:24:04.363Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-9cf3f220e051",
+    "slug": "e-9cf3f220e051",
+    "title": "不動産投資を「一周回った」投資家が\"Bar経営\"にたどり着いたワケとは？【12月19日（土）11時よりWEB開催】",
+    "description": null,
+    "genres": [
+      "whisky"
+    ],
+    "eventTypes": [
+      "seminar"
+    ],
+    "startAt": "2026-12-19T00:00:00+09:00",
+    "endAt": "2026-12-19T23:59:00+09:00",
+    "venue": {
+      "name": "オンライン",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://goldonline.co.jp/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/30719/256/30719-256-84619e06ee0126e1307765480e9cd3e9-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-9cf3f220e051"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-16T23:24:04.363Z",
+    "updatedAt": "2026-12-16T23:24:04.363Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-f37dd8f6b818",
+    "slug": "e-f37dd8f6b818",
+    "title": "【台湾茶・京番茶を使ったカクテルから、パイナップルケーキをイメージした一杯まで！】台湾と日本の食文化を「カバラン」で表現した特別開発の3種類を初公開！12月19日(土) 新宿に全6種類が集結！",
+    "description": null,
+    "genres": [
+      "cocktail"
+    ],
+    "eventTypes": [
+      "tasting",
+      "seminar"
+    ],
+    "startAt": "2026-12-19T00:00:00+09:00",
+    "endAt": "2026-12-19T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/145570/203/145570-203-107b1d2f1aa0632d0da8860c44287700-1280x720.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-f37dd8f6b818"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-16T23:24:04.363Z",
+    "updatedAt": "2026-12-16T23:24:04.363Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-7eedc67cd8a6",
+    "slug": "e-7eedc67cd8a6",
+    "title": "“幻\"の両国駅3番線で「おでんで熱燗ステーション」開催 燗酒コンテスト入賞酒や熱々おでんを堪能",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "tour"
+    ],
+    "startAt": "2027-01-28T00:00:00+09:00",
+    "endAt": "2027-01-31T23:59:00+09:00",
+    "venue": {
+      "name": "JR両国駅3番線ホーム",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://img-mdpr.freetls.fastly.net/article/PwBv/nm/PwBvmd8V1J3MiWDG5Ht2vzVLoLgbsAhIHdRN_uJ811Y.jpg?width=1400&disable=upscale&auto=webp",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-7eedc67cd8a6"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-16T23:24:04.363Z",
+    "updatedAt": "2026-12-16T23:24:04.363Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
   }
 ]

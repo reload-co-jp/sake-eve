@@ -12547,5 +12547,15 @@
       "publication"
     ],
     "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-16T23:24:04.363Z",
+    "collection": "events",
+    "id": "evt-7beb9561bcda",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
   }
 ]

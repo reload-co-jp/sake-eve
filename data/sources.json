@@ -26689,5 +26689,134 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-ce7e1d968f31",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000215.000043540.html",
+    "title": "【カールスジュニア 池袋サンシャイン通り店】12月21日（月）グランドオープンに先駆け、メディア内覧・試食会を開催直火焼きパティの看板バーガーを“池袋で一足早く”実食！",
+    "publisher": "株式会社アレフ",
+    "publishedAt": "2026-12-16T14:00:02+09:00",
+    "fetchedAt": "2026-12-16T23:24:04.363Z",
+    "contentHash": "f51421261ac62e974478fbc384bce38b196a87937d5bf79fad6b5807813e8333",
+    "relatedEventIds": [
+      "evt-ce7e1d968f31"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
+      "dateSource": "text",
+      "venueName": null,
+      "address": "〒170-0013 東京都豊島区東池袋1丁目21−13 aune池袋 2階",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-9cf3f220e051",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000256.000030719.html",
+    "title": "不動産投資を「一周回った」投資家が\"Bar経営\"にたどり着いたワケとは？【12月19日（土）11時よりWEB開催】",
+    "publisher": "株式会社ゴールドオンライン",
+    "publishedAt": "2026-12-16T18:17:10+09:00",
+    "fetchedAt": "2026-12-16T23:24:04.363Z",
+    "contentHash": "3b89c13462a71b67535a179e947022d26bd5a99a92a3803b05092a63beb582ec",
+    "relatedEventIds": [
+      "evt-9cf3f220e051"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "whisky"
+      ],
+      "eventTypes": [
+        "seminar"
+      ],
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "dateSource": "text",
+      "venueName": "オンライン",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://goldonline.co.jp/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-f37dd8f6b818",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000203.000145570.html",
+    "title": "【台湾茶・京番茶を使ったカクテルから、パイナップルケーキをイメージした一杯まで！】台湾と日本の食文化を「カバラン」で表現した特別開発の3種類を初公開！12月19日(土) 新宿に全6種類が集結！",
+    "publisher": "株式会社ロイヤルマイル",
+    "publishedAt": "2026-12-15T09:50:39+09:00",
+    "fetchedAt": "2026-12-16T23:24:04.363Z",
+    "contentHash": "d5a84655dcfb8581074ab26daed4a212a06b8b7fe72d6e509c699b0db486976a",
+    "relatedEventIds": [
+      "evt-f37dd8f6b818"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "cocktail"
+      ],
+      "eventTypes": [
+        "tasting",
+        "seminar"
+      ],
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-7eedc67cd8a6",
+    "sourceType": "news",
+    "url": "https://mdpr.jp/travel/detail/4893904",
+    "title": "“幻\"の両国駅3番線で「おでんで熱燗ステーション」開催 燗酒コンテスト入賞酒や熱々おでんを堪能",
+    "publisher": "女子旅プレス",
+    "publishedAt": "2026-12-16T08:49:51.000Z",
+    "fetchedAt": "2026-12-16T23:24:04.363Z",
+    "contentHash": "776354171b1d369245aa5792f4760601c7b3aab6c1a2d6789b112150cb70bff9",
+    "relatedEventIds": [
+      "evt-7eedc67cd8a6"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tour"
+      ],
+      "startDate": "2027-01-28",
+      "endDate": "2027-01-31",
+      "dateSource": "label",
+      "venueName": "JR両国駅3番線ホーム",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]
