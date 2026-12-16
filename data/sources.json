@@ -26525,5 +26525,169 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-85b3ee3ff3ae",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000030.000114764.html",
+    "title": "「THE 50 BEST RESTAURANTS ASIA（アジアのベストレストラン50）」の2027年度授賞式を昨年に引き続き香港にて開催",
+    "publisher": "William Reed Ltd",
+    "publishedAt": "2026-12-16T16:00:02+09:00",
+    "fetchedAt": "2026-12-16T07:56:20.459Z",
+    "contentHash": "ef8c34f83d812ad9679d7abe7927de58216d8f2380fdee7e992d6aeac0c71a3c",
+    "relatedEventIds": [
+      "evt-85b3ee3ff3ae"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "sake"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2027-03-17",
+      "endDate": "2027-03-17",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-f0cc6b16c0f1",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000047.000080835.html",
+    "title": "熱海の蒸溜所「SEACLIFF」と共同開発したオリジナルクラフトジン「ATAMI KORAKUEN CRAFT GIN by SEACLIFF」を2026年12月20日（日）より提供開始！",
+    "publisher": "株式会社東京ドーム・リゾートオペレーションズ",
+    "publishedAt": "2026-12-16T16:00:02+09:00",
+    "fetchedAt": "2026-12-16T07:56:20.459Z",
+    "contentHash": "d1aef00666baaa4ec2d2f08732b434329dffe3d9f6ae2053880354a19ffa9321",
+    "relatedEventIds": [
+      "evt-f0cc6b16c0f1"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "whisky",
+        "gin"
+      ],
+      "eventTypes": [
+        "market"
+      ],
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "dateSource": "text",
+      "venueName": "静岡県熱海市和田浜南町10-1",
+      "address": "静岡県熱海市和田浜南町10-1",
+      "prefecture": "静岡県",
+      "city": "熱海市",
+      "officialUrl": "https://shop.seacliff.jp/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-33b6e452f711",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000275.000023251.html",
+    "title": "『酒処 鍋小屋 2027 supported by ダイショー』詳細決定 横浜赤レンガ倉庫にて1月16日（土）より開催 18種類の絶品ご当地鍋＆100種類超の日本酒を堪能",
+    "publisher": "株式会社横浜赤レンガ",
+    "publishedAt": "2026-12-16T13:00:02+09:00",
+    "fetchedAt": "2026-12-16T07:56:20.459Z",
+    "contentHash": "309e6a73adfbd7178bfa182148a360a188884486fd8c065a96c1b5dc1c6e2277",
+    "relatedEventIds": [
+      "evt-33b6e452f711"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-27",
+      "dateSource": "label",
+      "venueName": "イベント会場内 ダイショー特設ブース",
+      "address": null,
+      "prefecture": "神奈川県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-7f774797d32b"
+      ]
+    }
+  },
+  {
+    "id": "src-4543f64fe046",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000423.000039442.html",
+    "title": "至高のラーメンがTCKを熱くする！年末恒例グルメフェス「TCK年末の拉麺大賞典2026」出店店舗が決定！",
+    "publisher": "特別区競馬組合",
+    "publishedAt": "2026-12-16T13:00:02+09:00",
+    "fetchedAt": "2026-12-16T07:56:20.459Z",
+    "contentHash": "e6a19f5576d9daeea10f77c2000d295edcca65bdc913d26ed694472b954e7af9",
+    "relatedEventIds": [
+      "evt-4543f64fe046"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-31",
+      "dateSource": "text",
+      "venueName": "ウマイルスクエア",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-66be1dc6b0be",
+    "sourceType": "news",
+    "url": "https://www.niigata-nippo.co.jp/articles/-/962310",
+    "title": "東京・銀座に日本酒ファン集結!新潟の銘酒や酒かす料理に舌鼓♪「ザ・ニイガタ」で県産品PRイベント",
+    "publisher": "新潟日報",
+    "publishedAt": "2026-12-16T01:30:00.000Z",
+    "fetchedAt": "2026-12-16T07:56:20.459Z",
+    "contentHash": "1f0ef110d4d465d6a2134e09a02e0bb7080407ed4b918358b04d196193f4fd5f",
+    "relatedEventIds": [
+      "evt-66be1dc6b0be"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tour"
+      ],
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-01",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]

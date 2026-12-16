@@ -30433,10 +30433,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-16T07:56:20.459Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-986b1f036fb2",
@@ -30911,10 +30911,10 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-16T07:56:20.459Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-d6437945e260",
@@ -34860,5 +34860,222 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
+  },
+  {
+    "id": "evt-85b3ee3ff3ae",
+    "slug": "e-85b3ee3ff3ae",
+    "title": "「THE 50 BEST RESTAURANTS ASIA（アジアのベストレストラン50）」の2027年度授賞式を昨年に引き続き香港にて開催",
+    "description": null,
+    "genres": [
+      "beer",
+      "sake"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2027-03-17T00:00:00+09:00",
+    "endAt": "2027-03-17T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/114764/30/114764-30-5fa1977e48d8e7607e27c6ef55d42480-940x415.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-85b3ee3ff3ae"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-16T07:56:20.459Z",
+    "updatedAt": "2026-12-16T07:56:20.459Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-f0cc6b16c0f1",
+    "slug": "e-f0cc6b16c0f1",
+    "title": "熱海の蒸溜所「SEACLIFF」と共同開発したオリジナルクラフトジン「ATAMI KORAKUEN CRAFT GIN by SEACLIFF」を2026年12月20日（日）より提供開始！",
+    "description": null,
+    "genres": [
+      "whisky",
+      "gin"
+    ],
+    "eventTypes": [
+      "market"
+    ],
+    "startAt": "2026-12-20T00:00:00+09:00",
+    "endAt": "2026-12-20T23:59:00+09:00",
+    "venue": {
+      "name": "静岡県熱海市和田浜南町10-1",
+      "address": "静岡県熱海市和田浜南町10-1",
+      "prefecture": "静岡県",
+      "city": "熱海市",
+      "latitude": 35.088181,
+      "longitude": 139.079361
+    },
+    "organizer": null,
+    "officialUrl": "https://shop.seacliff.jp/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/80835/47/80835-47-2ae667b8df082010373cc8dcb35a7f11-2000x1334.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-f0cc6b16c0f1"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-16T07:56:20.459Z",
+    "updatedAt": "2026-12-16T07:56:20.459Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-33b6e452f711",
+    "slug": "e-33b6e452f711",
+    "title": "『酒処 鍋小屋 2027 supported by ダイショー』詳細決定 横浜赤レンガ倉庫にて1月16日（土）より開催 18種類の絶品ご当地鍋＆100種類超の日本酒を堪能",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2027-01-16T00:00:00+09:00",
+    "endAt": "2027-01-27T23:59:00+09:00",
+    "venue": {
+      "name": "イベント会場内 ダイショー特設ブース",
+      "address": null,
+      "prefecture": "神奈川県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/23251/275/23251-275-3de5cf9372a847aa09af8ef2426893c8-1280x701.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-33b6e452f711"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-16T07:56:20.459Z",
+    "updatedAt": "2026-12-16T07:56:20.459Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-4543f64fe046",
+    "slug": "e-4543f64fe046",
+    "title": "至高のラーメンがTCKを熱くする！年末恒例グルメフェス「TCK年末の拉麺大賞典2026」出店店舗が決定！",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-29T00:00:00+09:00",
+    "endAt": "2026-12-31T23:59:00+09:00",
+    "venue": {
+      "name": "ウマイルスクエア",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/39442/423/39442-423-a94b5fe4c62f257d97d20934c21aa01c-600x288.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-4543f64fe046"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-16T07:56:20.459Z",
+    "updatedAt": "2026-12-16T07:56:20.459Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-66be1dc6b0be",
+    "slug": "e-66be1dc6b0be",
+    "title": "東京・銀座に日本酒ファン集結!新潟の銘酒や酒かす料理に舌鼓♪「ザ・ニイガタ」で県産品PRイベント",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "tour"
+    ],
+    "startAt": "2026-11-30T00:00:00+09:00",
+    "endAt": "2026-12-01T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://niigata-nippo.ismcdn.jp/mwimgs/8/9/1200m/img_8913e4a1a27cf8ffc27f77b01786497e146524.jpg?rd=202611051124",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-66be1dc6b0be"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-16T07:56:20.459Z",
+    "updatedAt": "2026-12-16T07:56:20.459Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
   }
 ]
