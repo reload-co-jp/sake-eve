@@ -26818,5 +26818,107 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-5052efd061f2",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000162427.html",
+    "title": "【サケノミライズ×和醸和楽】U30限定・はじめての日本酒講座「Hello, SAKE」を開講｜全国4蔵の造り手から学ぶ",
+    "publisher": "学醸界",
+    "publishedAt": "2026-12-15T10:30:01+09:00",
+    "fetchedAt": "2026-12-17T21:01:21.665Z",
+    "contentHash": "d69a1b8faf318937b42e2454b082c962117004140310f717dba2942fbd865d04",
+    "relatedEventIds": [
+      "evt-5052efd061f2"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tasting",
+        "seminar",
+        "tour"
+      ],
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-42d16c22128a",
+    "sourceType": "news",
+    "url": "https://thetv.jp/news/detail/1468957/",
+    "title": "太田和彦×あおい有紀が日本酒と居酒屋の魅力を語る 「新・居酒屋百選」トークライブが渋谷で開催決定",
+    "publisher": "WEBザテレビジョン",
+    "publishedAt": "2026-12-17T10:25:38.000Z",
+    "fetchedAt": "2026-12-17T21:01:21.665Z",
+    "contentHash": "ea830e53304a5feaa98e13b248b69996338a434bfd0d3ec4181231449b7b9f1f",
+    "relatedEventIds": [
+      "evt-42d16c22128a"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tasting",
+        "seminar",
+        "tour"
+      ],
+      "startDate": "2027-02-11",
+      "endDate": "2027-02-11",
+      "dateSource": "label",
+      "venueName": "LOFT9 Shibuya(東京都渋谷区円山町1-5 1F キノハウス)",
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-70ac85344f1d",
+    "sourceType": "news",
+    "url": "https://www.jetro.go.jp/biznews/2026/12/5f4f2a2458d55d1f.html",
+    "title": "ジェトロ、クロアチアの酒類見本市「ZGRAPPA」で日本酒マスタークラスを開催",
+    "publisher": "日本貿易振興機構",
+    "publishedAt": "2026-12-17T00:40:00.000Z",
+    "fetchedAt": "2026-12-17T21:01:21.665Z",
+    "contentHash": "8ddbd825992e15f08ecad6d2bf407df5d7c2fba678e4b5dd95f9362a401b8d92",
+    "relatedEventIds": [
+      "evt-70ac85344f1d"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting",
+        "seminar"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]

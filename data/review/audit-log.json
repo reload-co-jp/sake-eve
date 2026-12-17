@@ -12557,5 +12557,15 @@
       "publication"
     ],
     "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-17T21:01:21.665Z",
+    "collection": "events",
+    "id": "evt-42d16c22128a",
+    "action": "published",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 収集時の自動公開"
   }
 ]
