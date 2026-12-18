@@ -28426,10 +28426,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-06T23:06:53.130Z",
-    "updatedAt": "2026-12-06T23:06:53.130Z",
+    "updatedAt": "2026-12-18T21:00:35.191Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-728dd9de2ab7",
@@ -33759,10 +33759,10 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-14T07:02:07.770Z",
-    "updatedAt": "2026-12-14T07:02:07.770Z",
+    "updatedAt": "2026-12-18T21:00:35.191Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-51529244a035",
@@ -34638,10 +34638,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-15T13:14:17.365Z",
-    "updatedAt": "2026-12-15T13:14:17.365Z",
+    "updatedAt": "2026-12-18T21:00:35.191Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-3acbe5b7fe78",
@@ -35385,5 +35385,309 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
+  },
+  {
+    "id": "evt-7b865a23d332",
+    "slug": "e-7b865a23d332",
+    "title": "【黒毛和牛焼肉 凱旋門】松阪牛のわずか数％しか存在しない“最高峰の幻”「特産松阪牛」を総料理長が現地で2頭競り落とし！凱旋門全6店舗にて「特産松阪牛フェア」を12月12日より開催",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-12T00:00:00+09:00",
+    "endAt": "2026-12-12T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "千葉県八千代市",
+      "prefecture": "千葉県",
+      "city": "八千代市",
+      "latitude": 35.7225,
+      "longitude": 140.099731
+    },
+    "organizer": null,
+    "officialUrl": "https://akamon.co.jp/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/126403/7/126403-7-7cf21da0d111617587a33242fa293b0c-3128x1637.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-7b865a23d332"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-18T21:00:35.191Z",
+    "updatedAt": "2026-12-18T21:00:35.191Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-1c377e7ca210",
+    "slug": "e-1c377e7ca210",
+    "title": "「D&I AWARD 2026」大賞受賞企業が決定 ― チェンジウェーブグループ取締役・酒井穣が審査員を務めました",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://diaward.jobrainbow.jp/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/38460/268/38460-268-eed281bf3202155f7fde0fb4ce7e6582-1200x643.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-1c377e7ca210"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-18T21:00:35.191Z",
+    "updatedAt": "2026-12-18T21:00:35.191Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-c0d99133636d",
+    "slug": "e-c0d99133636d",
+    "title": "50社以上・100名超が神戸に集結。中小企業の現場発AI実装事例を共有した「SYNQAI ユーザー会 2026」を開催",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-14T00:00:00+09:00",
+    "endAt": "2026-12-14T23:59:00+09:00",
+    "venue": {
+      "name": "ステージフェリシモホール(フェリシモ本社ビル1F/兵庫県神戸市中央区新港町)※懇親会は同館内(f winery のワイン",
+      "address": null,
+      "prefecture": "兵庫県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://utage-system.com/r/hijqdCMBwoXb/register",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/175965/4/175965-4-1eabc16b5aa7e32011fa0eb40cbe66fb-1476x772.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-c0d99133636d"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-18T21:00:35.191Z",
+    "updatedAt": "2026-12-18T21:00:35.191Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-e6946d4e7e9a",
+    "slug": "e-e6946d4e7e9a",
+    "title": "いかめし・日本酒…道南の魅力、外国人にPR 倶知安のスキー場でイベント",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting",
+      "seminar"
+    ],
+    "startAt": "2027-01-03T00:00:00+09:00",
+    "endAt": "2027-01-03T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://static.hokkaido-np.co.jp/image/article/size1/6/b/9/b/6b9b84a70a8162796446b753f8c79b28_1.webp?20261219055252",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-e6946d4e7e9a"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-18T21:00:35.191Z",
+    "updatedAt": "2026-12-18T21:00:35.191Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-dab6148747b9",
+    "slug": "e-dab6148747b9",
+    "title": "岩国の日本酒製造の獺祭・桜井一宏社長、国内外の被災地に総額1・3億円寄付した理由語る",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://chugoku-np.ismcdn.jp/mwimgs/7/9/-/img_792bab52d25f16013582fcbd3ba500fb2600852.png",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-dab6148747b9"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-18T21:00:35.191Z",
+    "updatedAt": "2026-12-18T21:00:35.191Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-0937c3254209",
+    "slug": "e-0937c3254209",
+    "title": "新酒飲み比べ楽しもう 21~25日、宇都宮オリオンスクエアで飲食イベント",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "market"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://soon.ismcdn.jp/mwimgs/d/6/1200wm/img_d61ea557c95b99204e1f0a3504dc496d102517.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-0937c3254209"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-18T21:00:35.191Z",
+    "updatedAt": "2026-12-18T21:00:35.191Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-ca2c37ce36e2",
+    "slug": "e-ca2c37ce36e2",
+    "title": "サッポロビールの50年の挑戦が生んだ日本ワインはどんな味? 造り手とプロが教える見どころワインが描く自然と人『グランポレール』で体験する日本ワインの現在 イベントリポート",
+    "description": null,
+    "genres": [
+      "beer",
+      "wine"
+    ],
+    "eventTypes": [
+      "tasting"
+    ],
+    "startAt": "2026-11-28T00:00:00+09:00",
+    "endAt": "2026-11-28T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://jbpress.ismcdn.jp/mwimgs/9/3/-/img_93dc53e9269b359ee22c7efb76736a1d1069647.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-ca2c37ce36e2"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-18T21:00:35.191Z",
+    "updatedAt": "2026-12-18T21:00:35.191Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
   }
 ]

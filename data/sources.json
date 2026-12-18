@@ -26920,5 +26920,232 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-7b865a23d332",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000007.000126403.html",
+    "title": "【黒毛和牛焼肉 凱旋門】松阪牛のわずか数％しか存在しない“最高峰の幻”「特産松阪牛」を総料理長が現地で2頭競り落とし！凱旋門全6店舗にて「特産松阪牛フェア」を12月12日より開催",
+    "publisher": "株式会社赤門",
+    "publishedAt": "2026-12-18T10:45:45+09:00",
+    "fetchedAt": "2026-12-18T21:00:35.191Z",
+    "contentHash": "5d72ad60b3552dc8838f842f43fc9b0fca73c1dfc0fa22fd31ddda7d5a128f8c",
+    "relatedEventIds": [
+      "evt-7b865a23d332"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "dateSource": "label",
+      "venueName": null,
+      "address": "千葉県八千代市",
+      "prefecture": "千葉県",
+      "city": "八千代市",
+      "officialUrl": "https://akamon.co.jp/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-1c377e7ca210",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000268.000038460.html",
+    "title": "「D&I AWARD 2026」大賞受賞企業が決定 ― チェンジウェーブグループ取締役・酒井穣が審査員を務めました",
+    "publisher": "株式会社チェンジウェーブグループ",
+    "publishedAt": "2026-12-18T10:00:02+09:00",
+    "fetchedAt": "2026-12-18T21:00:35.191Z",
+    "contentHash": "7c763dedcf5dc12786f67d30898fb595320fa60bb23da15624b6145c0452c94c",
+    "relatedEventIds": [
+      "evt-1c377e7ca210"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://diaward.jobrainbow.jp/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-c0d99133636d",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000175965.html",
+    "title": "50社以上・100名超が神戸に集結。中小企業の現場発AI実装事例を共有した「SYNQAI ユーザー会 2026」を開催",
+    "publisher": "株式会社SYNQAI",
+    "publishedAt": "2026-12-18T10:00:02+09:00",
+    "fetchedAt": "2026-12-18T21:00:35.191Z",
+    "contentHash": "2c3453c4f33d157edaf5259b8b43b59e5f50d5cbf8842a195a89863ed3e82251",
+    "relatedEventIds": [
+      "evt-c0d99133636d"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "dateSource": "text",
+      "venueName": "ステージフェリシモホール(フェリシモ本社ビル1F/兵庫県神戸市中央区新港町)※懇親会は同館内(f winery のワイン",
+      "address": null,
+      "prefecture": "兵庫県",
+      "city": null,
+      "officialUrl": "https://utage-system.com/r/hijqdCMBwoXb/register",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-e6946d4e7e9a",
+    "sourceType": "news",
+    "url": "https://www.hokkaido-np.co.jp/article/1429560/",
+    "title": "いかめし・日本酒…道南の魅力、外国人にPR 倶知安のスキー場でイベント",
+    "publisher": "北海道新聞デジタル",
+    "publishedAt": "2026-12-18T10:06:07.000Z",
+    "fetchedAt": "2026-12-18T21:00:35.191Z",
+    "contentHash": "f5dadde80ccfb3a01cb66a05691b39b49b3498cd4828b63601646f695f2374d0",
+    "relatedEventIds": [
+      "evt-e6946d4e7e9a"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting",
+        "seminar"
+      ],
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-dab6148747b9",
+    "sourceType": "news",
+    "url": "https://www.chugoku-np.co.jp/articles/-/935607",
+    "title": "岩国の日本酒製造の獺祭・桜井一宏社長、国内外の被災地に総額1・3億円寄付した理由語る",
+    "publisher": "岩国の日本酒製造の獺祭・桜井一宏社長、国内外の被災地に総額1・3億円寄付した理由語る | 中国新聞デジタル",
+    "publishedAt": "2026-12-18T08:58:00.000Z",
+    "fetchedAt": "2026-12-18T21:00:35.191Z",
+    "contentHash": "7e72b3d309a00e9b7ffc1b35e504c3e1cefbef69d056a932319b8d3c597cd38c",
+    "relatedEventIds": [
+      "evt-dab6148747b9"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-0937c3254209",
+    "sourceType": "news",
+    "url": "https://www.shimotsuke.co.jp/articles/-/1480212",
+    "title": "新酒飲み比べ楽しもう 21~25日、宇都宮オリオンスクエアで飲食イベント",
+    "publisher": "下野新聞デジタル",
+    "publishedAt": "2026-12-18T05:00:00.000Z",
+    "fetchedAt": "2026-12-18T21:00:35.191Z",
+    "contentHash": "a1bde5903dda765151e6c5f5c893d0846c8932cdba14514b7c873e3ceddbea57",
+    "relatedEventIds": [
+      "evt-0937c3254209"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "market"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-ca2c37ce36e2",
+    "sourceType": "news",
+    "url": "https://jbpress.ismedia.jp/articles/-/98522",
+    "title": "サッポロビールの50年の挑戦が生んだ日本ワインはどんな味? 造り手とプロが教える見どころワインが描く自然と人『グランポレール』で体験する日本ワインの現在 イベントリポート",
+    "publisher": "JBpress autograph",
+    "publishedAt": "2026-12-17T21:00:00.000Z",
+    "fetchedAt": "2026-12-18T21:00:35.191Z",
+    "contentHash": "3975bcb5dd8196abdfe40ee9e015d6b7731431dbac0a7d0399743e2a29213afa",
+    "relatedEventIds": [
+      "evt-ca2c37ce36e2"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "wine"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": "2026-11-28",
+      "endDate": "2026-11-28",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]
