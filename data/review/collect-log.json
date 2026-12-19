@@ -3379,5 +3379,51 @@
     },
     "validationErrors": [],
     "written": true
+  },
+  {
+    "startedAt": "2026-12-19T20:01:36.826Z",
+    "finishedAt": "2026-12-19T20:06:05.986Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得25件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://natalie.mu/comic/news/703622: HTTP 405: https://natalie.mu/comic/news/703622 / 詳細取得失敗 https://tetsudo-ch.com/13047587.html: アクセス制限 (HTTP 403) のため中止: https://tetsudo-ch.com/13047587.html / 詳細取得失敗 http://spice.eplus.jp/articles/351316: アクセス制限 (HTTP 403) のため中止: http://spice.eplus.jp/articles/351316 / 詳細取得失敗 https://www.wwdjapan.com/articles/2578515: アクセス制限 (HTTP 403) のため中止: https://www.wwdjapan.com/articles/2578515 / 詳細取得失敗 https://natalie.mu/comic/news/703387: HTTP 405: https://natalie.mu/comic/news/703387 / 詳細取得22件 / 失敗5件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 291,
+      "duplicateUrl": 5,
+      "added": 4,
+      "needsReview": 4,
+      "autoPublished": 0,
+      "duplicateCandidates": 0,
+      "autoHidden": 13,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 0
+    },
+    "validationErrors": [],
+    "written": true
   }
 ]

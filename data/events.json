@@ -28644,10 +28644,10 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-08T05:37:09.263Z",
-    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-240b5cacce8e",
@@ -29949,10 +29949,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-5d9f2d4cc3ed",
@@ -30036,10 +30036,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-8ae3011438c3",
@@ -30824,10 +30824,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-00b93ca4e7a4",
@@ -31435,10 +31435,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-11T08:25:04.669Z",
-    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-ae982ec7f533",
@@ -31610,10 +31610,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-12T08:40:40.027Z",
-    "updatedAt": "2026-12-12T08:40:40.027Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-c058d178d465",
@@ -31698,10 +31698,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-13T06:51:51.523Z",
-    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-816ffd2d8cda",
@@ -33228,10 +33228,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-14T07:02:07.770Z",
-    "updatedAt": "2026-12-14T07:02:07.770Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-d79e16f34246",
@@ -34549,10 +34549,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-14T07:02:07.770Z",
-    "updatedAt": "2026-12-14T07:02:07.770Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-32c3c40e3b0e",
@@ -35159,10 +35159,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-16T23:24:04.363Z",
-    "updatedAt": "2026-12-16T23:24:04.363Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-f37dd8f6b818",
@@ -35203,10 +35203,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-16T23:24:04.363Z",
-    "updatedAt": "2026-12-16T23:24:04.363Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-7eedc67cd8a6",
@@ -35689,5 +35689,179 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "hidden"
+  },
+  {
+    "id": "evt-70e87a5f1e62",
+    "slug": "e-70e87a5f1e62",
+    "title": "2026年度パブリックアフェアーズプロフェッショナル養成講座（ベーシックコース）を開催いたしました",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "seminar"
+    ],
+    "startAt": "2026-10-22T00:00:00+09:00",
+    "endAt": "2026-10-22T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/42181/171/42181-171-a39613773b865af8c95bb0c2e9e0a79f-1557x1089.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-70e87a5f1e62"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-19T20:05:54.066Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-9e767d784e95",
+    "slug": "e-9e767d784e95",
+    "title": "上海で6県が特産品や観光地のPRイベント 日本酒の試飲などで賑わう",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "tasting"
+    ],
+    "startAt": "2026-12-15T00:00:00+09:00",
+    "endAt": "2026-12-15T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://txbiz.tv-tokyo.co.jp/images/thumbnail/txn/20261219_tn_ns104_2e80c1e2edaf0ffe_9.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-9e767d784e95"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-19T20:05:54.066Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-de6d243ecfe8",
+    "slug": "e-de6d243ecfe8",
+    "title": "全国各地の蔵元が集結した「にごり酢まつり2026」注目のにごり酢&冬におすすめの食べ方をご紹介",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://getnews.jp/img/archives/2026/12/nigorisu1-1024x683.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-de6d243ecfe8"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-19T20:05:54.066Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-9bb301964c3a",
+    "slug": "e-9bb301964c3a",
+    "title": "新年の上野公園で広島グルメ三昧!「広島ふるさと祭り2027」入場無料で開催、日本酒100銘柄利き酒チケは12/27まで販売の早割チケがおトク?",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "festival",
+      "tasting"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "広島県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": null,
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-9bb301964c3a"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-19T20:05:54.066Z",
+    "updatedAt": "2026-12-19T20:05:54.066Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
   }
 ]

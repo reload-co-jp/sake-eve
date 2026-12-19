@@ -27147,5 +27147,135 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-70e87a5f1e62",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000171.000042181.html",
+    "title": "2026年度パブリックアフェアーズプロフェッショナル養成講座（ベーシックコース）を開催いたしました",
+    "publisher": "一般社団法人 日本パブリックアフェアーズ協会",
+    "publishedAt": "2026-12-17T14:00:02+09:00",
+    "fetchedAt": "2026-12-19T20:05:54.066Z",
+    "contentHash": "f2acb4710742458e9a3aa853c836e548abd1e505ffe3d7c315674fec22ecfa65",
+    "relatedEventIds": [
+      "evt-70e87a5f1e62"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "seminar"
+      ],
+      "startDate": "2026-10-22",
+      "endDate": "2026-10-22",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-9e767d784e95",
+    "sourceType": "news",
+    "url": "https://txbiz.tv-tokyo.co.jp/txn/news_txn/post_354724",
+    "title": "上海で6県が特産品や観光地のPRイベント 日本酒の試飲などで賑わう",
+    "publisher": "テレビ東京",
+    "publishedAt": "2026-12-19T08:20:00.000Z",
+    "fetchedAt": "2026-12-19T20:05:54.066Z",
+    "contentHash": "6aa04e92afb456bcf474462dadd6cb7fad40974d131b73250a237bf8908d1772",
+    "relatedEventIds": [
+      "evt-9e767d784e95"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-de6d243ecfe8",
+    "sourceType": "news",
+    "url": "https://getnews.jp/archives/3760280",
+    "title": "全国各地の蔵元が集結した「にごり酢まつり2026」注目のにごり酢&冬におすすめの食べ方をご紹介",
+    "publisher": "ガジェット通信 GetNews",
+    "publishedAt": "2026-12-19T01:00:14.000Z",
+    "fetchedAt": "2026-12-19T20:05:54.066Z",
+    "contentHash": "3220f6a9d010878a31b7ee0b1f092607008bd5d4b4f96a38144f627a57e2dd12",
+    "relatedEventIds": [
+      "evt-de6d243ecfe8"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-9bb301964c3a",
+    "sourceType": "news",
+    "url": "https://tetsudo-ch.com/13047929.html",
+    "title": "新年の上野公園で広島グルメ三昧!「広島ふるさと祭り2027」入場無料で開催、日本酒100銘柄利き酒チケは12/27まで販売の早割チケがおトク?",
+    "publisher": "鉄道チャンネル",
+    "publishedAt": "2026-12-18T21:00:41.000Z",
+    "fetchedAt": "2026-12-19T20:05:54.066Z",
+    "contentHash": "b2f847c17dc6e31d80cc1da2da616c27ea0028d8f7d1aa17c4103bbb7a5a0c92",
+    "relatedEventIds": [
+      "evt-9bb301964c3a"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival",
+        "tasting"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": "広島県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]
