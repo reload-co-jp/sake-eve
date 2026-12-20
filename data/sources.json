@@ -27277,5 +27277,37 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-451eb8a3bafe",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000363.000054393.html",
+    "title": "【2月15日(月)】ホリイフードサービス（東証STD3077）取締役・CCH 高鍬社長を囲む経営者交流会を開催",
+    "publisher": "株式会社IR Robotics",
+    "publishedAt": "2026-12-19T11:10:02+09:00",
+    "fetchedAt": "2026-12-20T20:31:40.758Z",
+    "contentHash": "30cf30e3b9998d380bd6f372cce2129193a60176659d3a2609ad9f3bbb969ecd",
+    "relatedEventIds": [
+      "evt-451eb8a3bafe"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-15",
+      "dateSource": "label",
+      "venueName": "都内某所",
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://www.irrobo-community.jp/event-details/cch-kokuwashachowokakomubenkyokai-shokujikai",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]
