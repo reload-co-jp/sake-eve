@@ -27309,5 +27309,70 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-2a1e2814640d",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000196398.html",
+    "title": "AI粒子画像解析ソフト「AIPAS」、「nano tech大賞 2026年12月展」アナリティクス賞を受賞",
+    "publisher": "BLUE TAG株式会社",
+    "publishedAt": "2026-12-21T11:00:02+09:00",
+    "fetchedAt": "2026-12-21T23:32:01.054Z",
+    "contentHash": "99fb9f5f69b97d355642c32e83e7f3b15144fbbd236ea757d044ee10c6c74bcf",
+    "relatedEventIds": [
+      "evt-2a1e2814640d"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-18",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://www.aipas-software.com/award?utm_source=prtimes&utm_medium=press",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-b190b6b9fa27",
+    "sourceType": "news",
+    "url": "https://qetic.jp/music/tresol-15th-anniversary-live-toe/481319/",
+    "title": "toeの出演が決定、福岡の音楽酒場TRESOLが15周年記念ライブをDRUM LOGOSで開催",
+    "publisher": "Qetic",
+    "publishedAt": "2026-12-21T08:05:37.000Z",
+    "fetchedAt": "2026-12-21T23:32:01.054Z",
+    "contentHash": "1afbd425361ba1ec71e0a64990ab29064a6a4e1af604d70aab7c4bac2fc9b32b",
+    "relatedEventIds": [
+      "evt-b190b6b9fa27"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "festival",
+        "tour"
+      ],
+      "startDate": "2027-03-17",
+      "endDate": "2027-03-17",
+      "dateSource": "label",
+      "venueName": "福岡・DRUM LOGOS",
+      "address": null,
+      "prefecture": "福岡県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]

@@ -35116,10 +35116,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-16T23:24:04.363Z",
-    "updatedAt": "2026-12-16T23:24:04.363Z",
+    "updatedAt": "2026-12-21T23:32:01.054Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-9cf3f220e051",
@@ -35906,5 +35906,92 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
+  },
+  {
+    "id": "evt-2a1e2814640d",
+    "slug": "e-2a1e2814640d",
+    "title": "AI粒子画像解析ソフト「AIPAS」、「nano tech大賞 2026年12月展」アナリティクス賞を受賞",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-16T00:00:00+09:00",
+    "endAt": "2026-12-18T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://www.aipas-software.com/award?utm_source=prtimes&utm_medium=press",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/196398/1/196398-1-c832d2a76584452a2b767a48046a1810-1200x630.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-2a1e2814640d"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-21T23:32:01.054Z",
+    "updatedAt": "2026-12-21T23:32:01.054Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-b190b6b9fa27",
+    "slug": "e-b190b6b9fa27",
+    "title": "toeの出演が決定、福岡の音楽酒場TRESOLが15周年記念ライブをDRUM LOGOSで開催",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "festival",
+      "tour"
+    ],
+    "startAt": "2027-03-17T00:00:00+09:00",
+    "endAt": "2027-03-17T23:59:00+09:00",
+    "venue": {
+      "name": "福岡・DRUM LOGOS",
+      "address": null,
+      "prefecture": "福岡県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "/images/events/evt-b190b6b9fa27.webp",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-b190b6b9fa27"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-21T23:32:01.054Z",
+    "updatedAt": "2026-12-21T23:32:01.054Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "published"
   }
 ]
