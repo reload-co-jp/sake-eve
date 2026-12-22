@@ -14061,5 +14061,16 @@
       "publication"
     ],
     "note": "ウェブ検索で確認: 開催終了（12月8日のイベントの報道）"
+  },
+  {
+    "at": "2026-12-22T05:35:02.028Z",
+    "collection": "events",
+    "id": "evt-816ffd2d8cda",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "出典と日程・会場・料金を照合し、開催中のため公開（12月31日まで）"
   }
 ]

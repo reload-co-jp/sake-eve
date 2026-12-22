@@ -31740,13 +31740,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "unverified",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-13T06:51:51.523Z",
-    "updatedAt": "2026-12-22T03:23:37.548Z",
+    "updatedAt": "2026-12-22T05:35:02.028Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-89eaa497d362",
