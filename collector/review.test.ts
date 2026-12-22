@@ -218,6 +218,58 @@ describe("applyReview", () => {
     )
     expect(r.record.todo).toContain("開催日が出典と異なる")
   })
+
+  describe("end date", () => {
+    const body = `${BODY}\n会期：2026年11月21日（土）〜11月23日（月）`
+    const threeDays = q("2026-11-23", "〜11月23日（月）")
+    const stored = (end: string | null) =>
+      event({
+        startAt: "2026-11-21T00:00:00+09:00",
+        endAt: end && `${end}T23:59:00+09:00`,
+      })
+    const review = (e: Event, endDate = threeDays, now = NOW) => {
+      const a = answer({ endDate })
+      return applyReview(e, a, checkFacts(a, body, PUB), { ...ctx, now })
+    }
+
+    it("holds an event whose stored end differs from the source, without overwriting it", () => {
+      const r = review(stored("2026-11-21"))
+      expect(r.record).toMatchObject({
+        decision: "pending",
+        todo: ["終了日が出典と異なる"],
+      })
+      expect(r.event.endAt).toBe("2026-11-21T23:59:00+09:00")
+    })
+
+    it("publishes when the end matches, and fills a missing end", () => {
+      expect(review(stored("2026-11-23")).record.decision).toBe("published")
+      const r = review(stored(null))
+      expect(r.record.decision).toBe("published")
+      expect(r.record.filled).toContain("endAt")
+      expect(r.event.endAt).toBe("2026-11-23T23:59:00+09:00")
+    })
+
+    it("does not hide an event that is still running according to the source", () => {
+      const r = review(
+        stored("2026-11-21"),
+        threeDays,
+        "2026-11-22T03:00:00.000Z"
+      )
+      expect(r.record.decision).toBe("pending")
+      expect(r.record.todo).toContain("終了日が出典と異なる")
+    })
+
+    it("holds an end date that the source does not confirm", () => {
+      const unquoted = q("2026-11-23", "11月23日まで開催")
+      expect(review(event(), unquoted).record.todo).toEqual(["終了日"])
+      expect(review(stored("2026-11-23"), q(null)).record.todo).toEqual([
+        "終了日",
+      ])
+      expect(review(stored("2026-11-21"), q(null)).record.decision).toBe(
+        "published"
+      )
+    })
+  })
 })
 
 it("parseAnswer reads the JSON object out of model output", () => {

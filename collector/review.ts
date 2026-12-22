@@ -239,7 +239,12 @@ export const checkFacts = (
       startDate = null
     }
   }
-  if (!startDate || !isYmd(endDate) || endDate < startDate) endDate = startDate
+  // No fallback to the start date: an unconfirmed end must not pass as a one-day event.
+  if (!startDate) endDate = null
+  else if (endDate !== null && (!isYmd(endDate) || endDate < startDate)) {
+    rejected.push("endDate")
+    endDate = null
+  }
   const address = take("address", a.address)
   let prefecture = take("prefecture", a.prefecture)
   if (
@@ -341,6 +346,14 @@ export const applyReview = (
     if (next.status === "unknown") next.status = "scheduled"
     filled.push("startAt", "endAt")
   }
+  const sameStart =
+    !!next.startAt &&
+    !!facts.startDate &&
+    jstDay(next.startAt) === facts.startDate
+  if (sameStart && facts.endDate && !next.endAt) {
+    next.endAt = `${facts.endDate}T23:59:00+09:00`
+    filled.push("endAt")
+  }
   const v = next.venue
   for (const k of ["name", "address", "prefecture", "city"] as const) {
     const value = facts[k === "name" ? "venueName" : k]
@@ -363,7 +376,14 @@ export const applyReview = (
   const todo: string[] = []
   let decision: ReviewDecision = "pending"
   let reason = answer.reason
-  const last = next.endAt ?? next.startAt
+  const recorded = next.endAt ?? next.startAt
+  // The source may run longer than the stored end; do not hide an event still going on.
+  const sourceEnd =
+    sameStart && facts.endDate ? `${facts.endDate}T23:59:00+09:00` : null
+  const last =
+    recorded && sourceEnd && Date.parse(sourceEnd) > Date.parse(recorded)
+      ? sourceEnd
+      : recorded
   if (!answer.isEvent) {
     decision = "hidden"
   } else if (last && Date.parse(last) < Date.parse(now)) {
@@ -377,6 +397,17 @@ export const applyReview = (
     // Confirmed values must match what the event already holds (an editor may have typed others).
     if (facts.startDate && next.startAt?.slice(0, 10) !== facts.startDate)
       todo.push("開催日が出典と異なる")
+    if (sameStart && recorded) {
+      const end = jstDay(recorded)
+      if (facts.endDate) {
+        if (end !== facts.endDate) todo.push("終了日が出典と異なる")
+      } else if (
+        // The source's end date could not be confirmed, or only we claim several days.
+        checked.rejected.includes("endDate") ||
+        end !== facts.startDate
+      )
+        todo.push("終了日")
+    }
     if (
       next.startAt &&
       next.startAt.slice(0, 10) < jstDay(now) &&
