@@ -14072,5 +14072,35 @@
       "verificationStatus"
     ],
     "note": "出典と日程・会場・料金を照合し、開催中のため公開（12月31日まで）"
+  },
+  {
+    "at": "2026-12-22T09:39:32.985Z",
+    "collection": "events",
+    "id": "evt-a327469d362e",
+    "action": "update",
+    "changedFields": [
+      "endAt"
+    ],
+    "note": "出典と照合: 終了日を1月2日に修正"
+  },
+  {
+    "at": "2026-12-22T09:39:32.985Z",
+    "collection": "events",
+    "id": "evt-f27df0e49bcc",
+    "action": "update",
+    "changedFields": [
+      "endAt"
+    ],
+    "note": "出典と照合: 終了日を1月3日に修正"
+  },
+  {
+    "at": "2026-12-22T09:39:32.985Z",
+    "collection": "events",
+    "id": "evt-0337b5740a02",
+    "action": "update",
+    "changedFields": [
+      "startAt"
+    ],
+    "note": "出典と照合: 開始日を11月7日に修正"
   }
 ]
