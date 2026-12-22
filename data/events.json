@@ -19215,8 +19215,8 @@
   {
     "id": "evt-7f774797d32b",
     "slug": "e-7f774797d32b",
-    "title": "鍋料理フェス「酒処 鍋小屋 2027」ご当地鍋&日本酒や昭和レトロな商店街、横浜赤レンガ倉庫で",
-    "description": null,
+    "title": "酒処 鍋小屋 2027 supported by ダイショー",
+    "description": "全国18種類のご当地鍋と100種類を超える日本酒を、少量ずつ食べ比べ・飲み比べできる冬の催しだ。こたつで鍋を作れる席や昭和レトロな商店街、カラオケ対決やお笑いのステージも楽しめる。",
     "genres": [
       "sake"
     ],
@@ -19236,12 +19236,13 @@
     "organizer": null,
     "officialUrl": null,
     "ticketUrl": null,
-    "imageUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/23251/275/23251-275-3de5cf9372a847aa09af8ef2426893c8-1280x701.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
     "price": null,
     "isFree": true,
     "reservationRequired": null,
     "sourceIds": [
-      "src-7f774797d32b"
+      "src-7f774797d32b",
+      "src-33b6e452f711"
     ],
     "producerIds": [],
     "productIds": [],
@@ -19250,7 +19251,7 @@
     "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-18T23:20:54.997Z",
-    "updatedAt": "2026-12-22T03:50:01.539Z",
+    "updatedAt": "2026-12-22T03:50:38.401Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "published"
@@ -34948,49 +34949,6 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "hidden"
-  },
-  {
-    "id": "evt-33b6e452f711",
-    "slug": "e-33b6e452f711",
-    "title": "酒処 鍋小屋 2027 supported by ダイショー",
-    "description": "全国18種類のご当地鍋と100種類を超える日本酒を、少量ずつ食べ比べ・飲み比べできる冬の催しだ。こたつで鍋を作れる席や昭和レトロな商店街、カラオケ対決やお笑いのステージも楽しめる。",
-    "genres": [
-      "sake"
-    ],
-    "eventTypes": [
-      "other"
-    ],
-    "startAt": "2027-01-16T00:00:00+09:00",
-    "endAt": "2027-01-27T23:59:00+09:00",
-    "venue": {
-      "name": "イベント会場内 ダイショー特設ブース",
-      "address": null,
-      "prefecture": "神奈川県",
-      "city": "横浜市",
-      "latitude": null,
-      "longitude": null
-    },
-    "organizer": null,
-    "officialUrl": null,
-    "ticketUrl": null,
-    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/23251/275/23251-275-3de5cf9372a847aa09af8ef2426893c8-1280x701.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
-    "sourceIds": [
-      "src-33b6e452f711"
-    ],
-    "producerIds": [],
-    "productIds": [],
-    "articleIds": [],
-    "status": "scheduled",
-    "verificationStatus": "needs_review",
-    "lastVerifiedAt": null,
-    "createdAt": "2026-12-16T07:56:20.459Z",
-    "updatedAt": "2026-12-22T03:23:37.548Z",
-    "dateOnly": true,
-    "isSample": false,
-    "publication": "pending"
   },
   {
     "id": "evt-4543f64fe046",

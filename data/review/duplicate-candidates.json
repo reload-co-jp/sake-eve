@@ -924,15 +924,5 @@
       "same_start_date"
     ],
     "detectedAt": "2026-12-14T07:02:07.770Z"
-  },
-  {
-    "eventId": "evt-33b6e452f711",
-    "candidateEventId": "evt-7f774797d32b",
-    "score": 0.36,
-    "reasons": [
-      "same_start_date",
-      "same_prefecture"
-    ],
-    "detectedAt": "2026-12-16T07:56:20.459Z"
   }
 ]

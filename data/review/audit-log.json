@@ -13920,5 +13920,19 @@
       "endAt"
     ],
     "note": "主催者のリリース（PR TIMES 000000275.000023251）と照合: 終了日を1月31日に修正"
+  },
+  {
+    "at": "2026-12-22T03:50:38.401Z",
+    "collection": "events",
+    "id": "evt-7f774797d32b",
+    "action": "merge",
+    "changedFields": [
+      "title",
+      "description",
+      "imageUrl",
+      "sourceIds",
+      "updatedAt"
+    ],
+    "note": "統合して削除: evt-33b6e452f711（酒処 鍋小屋 2027 supported by ダイショー）"
   }
 ]
