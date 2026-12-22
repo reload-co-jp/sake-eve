@@ -14102,5 +14102,15 @@
       "startAt"
     ],
     "note": "出典と照合: 開始日を11月7日に修正"
+  },
+  {
+    "at": "2026-12-22T21:53:13.319Z",
+    "collection": "events",
+    "id": "evt-c4fe40ac6c6b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
   }
 ]

@@ -27404,5 +27404,133 @@
     ],
     "processingStatus": "processed",
     "extractedFields": null
+  },
+  {
+    "id": "src-3ee929bfc53e",
+    "sourceType": "news",
+    "url": "https://news.ntv.co.jp/category/life/ct238ef85e36c641dba48246122f5f95a3",
+    "title": "名駅「ナナちゃんストリート」で年末年始イベント開催 2026年の衣装を振り返る「ナナコレ2026」 新年は「ナナちゃんおみくじ」で運試し!? “年越しそば\"や“甘酒\"の提供も",
+    "publisher": "中京テレビNEWS NNN",
+    "publishedAt": "2026-12-22T09:00:00.000Z",
+    "fetchedAt": "2026-12-22T21:53:13.319Z",
+    "contentHash": "9f8bccc7a3d586ce583af5f749cfd54703fab27dbd0e1d18757862d35197a77e",
+    "relatedEventIds": [
+      "evt-3ee929bfc53e"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-c4fe40ac6c6b",
+    "sourceType": "news",
+    "url": "https://www.4gamer.net/games/858/G085898/20261222010/",
+    "title": "「No, I'm not a Human」,密造酒が作れる「ムーンシャイン・アップデート」を配信。新規エンディング&イベントも追加",
+    "publisher": "4Gamer.net",
+    "publishedAt": "2026-12-22T04:08:07.000Z",
+    "fetchedAt": "2026-12-22T21:53:13.319Z",
+    "contentHash": "5fda41b788a698aecb53387904aff66aa438e86ad04672f38ee9b2301d731e85",
+    "relatedEventIds": [
+      "evt-c4fe40ac6c6b"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2025-09-15",
+      "endDate": "2025-09-15",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-ac5a55d17710",
+    "sourceType": "news",
+    "url": "https://www.fashion-press.net/news/154977",
+    "title": "「こたつ屋台フェス」浅草花やしきで初開催、冬の遊園地を眺めながらおでん&日本酒",
+    "publisher": "ファッションプレス",
+    "publishedAt": "2026-12-22T02:55:00.000Z",
+    "fetchedAt": "2026-12-22T21:53:13.319Z",
+    "contentHash": "f0abdfbd46c0462c148bec0eb63d731cefc861ac2f9340d0e6f4aa073a963641",
+    "relatedEventIds": [
+      "evt-ac5a55d17710"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-07",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-b7f83b113fc4",
+    "sourceType": "news",
+    "url": "https://www.tvguide.or.jp/news/news-5528835/",
+    "title": "「ワカコ酒」武田梨奈、念願のSeason10と初海外ロケに感無量! 再びフェス開催への意欲も",
+    "publisher": "TVガイドWeb",
+    "publishedAt": "2026-12-21T22:00:00.000Z",
+    "fetchedAt": "2026-12-22T21:53:13.319Z",
+    "contentHash": "704c9096225bb6d0a20103196c7c9a4d5df6a09a838033680827b216576d53ff",
+    "relatedEventIds": [
+      "evt-b7f83b113fc4"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]
