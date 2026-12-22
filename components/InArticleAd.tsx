@@ -12,7 +12,9 @@ export const InArticleAd = () => {
   useEffect(() => {
     try {
       ;(window.adsbygoogle = window.adsbygoogle || []).push({})
-    } catch {}
+    } catch {
+      // An ad failure must not break the page.
+    }
   }, [])
   return (
     <ins
