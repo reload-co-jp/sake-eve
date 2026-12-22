@@ -31021,7 +31021,7 @@
     "venue": {
       "name": "レイクセンター",
       "address": "美浜町早瀬",
-      "prefecture": null,
+      "prefecture": "福井県",
       "city": "美浜町",
       "latitude": 35.618954,
       "longitude": 135.901077
@@ -31040,13 +31040,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-22T03:23:37.548Z",
+    "updatedAt": "2026-12-22T03:41:51.065Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-60a7b8798c79",
@@ -35607,7 +35607,7 @@
     "id": "evt-0937c3254209",
     "slug": "e-0937c3254209",
     "title": "HELLO！！MOON NIGHT",
-    "description": "栃木県内外の酒蔵が仕込んだしぼりたての新酒を、少量ずつ飲み比べできる夜の屋外飲食マーケットだ。ラーメンやブラジル料理、沖縄料理などの出店も日替わりで並び、仕事帰りに気軽に立ち寄れる。",
+    "description": "栃木県内外の酒蔵が仕込んだしぼりたての新酒を、少量ずつ飲み比べできる（24日を除く）夜の屋外飲食マーケットだ。ラーメンやブラジル料理、沖縄料理などの出店も日替わりで並び、仕事帰りに気軽に立ち寄れる。",
     "genres": [
       "sake"
     ],
@@ -35619,7 +35619,7 @@
     "venue": {
       "name": "宇都宮オリオンスクエア",
       "address": "宇都宮市江野町",
-      "prefecture": null,
+      "prefecture": "栃木県",
       "city": "宇都宮市",
       "latitude": 36.560249,
       "longitude": 139.882233
@@ -35638,13 +35638,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-18T21:00:35.191Z",
-    "updatedAt": "2026-12-22T03:23:37.548Z",
+    "updatedAt": "2026-12-22T03:41:51.065Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-ca2c37ce36e2",

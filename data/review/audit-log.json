@@ -13885,5 +13885,30 @@
       "venue"
     ],
     "note": "出典と照合: 会場名を住所から「横浜ポルタB1 中央催事場」に修正"
+  },
+  {
+    "at": "2026-12-22T03:41:51.065Z",
+    "collection": "events",
+    "id": "evt-0937c3254209",
+    "action": "published",
+    "changedFields": [
+      "venue",
+      "publication",
+      "verificationStatus",
+      "description"
+    ],
+    "note": "出典と照合し、都道府県（栃木県）を補って公開。24日は新酒の提供がないことを概要に追記"
+  },
+  {
+    "at": "2026-12-22T03:41:51.065Z",
+    "collection": "events",
+    "id": "evt-ea58d97002c4",
+    "action": "published",
+    "changedFields": [
+      "venue",
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "出典と照合し、都道府県（福井県）を補って公開"
   }
 ]
