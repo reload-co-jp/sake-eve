@@ -13910,5 +13910,15 @@
       "verificationStatus"
     ],
     "note": "出典と照合し、都道府県（福井県）を補って公開"
+  },
+  {
+    "at": "2026-12-22T03:50:01.539Z",
+    "collection": "events",
+    "id": "evt-7f774797d32b",
+    "action": "update",
+    "changedFields": [
+      "endAt"
+    ],
+    "note": "主催者のリリース（PR TIMES 000000275.000023251）と照合: 終了日を1月31日に修正"
   }
 ]

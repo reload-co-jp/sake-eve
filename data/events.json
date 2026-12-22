@@ -19224,7 +19224,7 @@
       "festival"
     ],
     "startAt": "2027-01-16T00:00:00+09:00",
-    "endAt": "2027-01-16T23:59:00+09:00",
+    "endAt": "2027-01-31T23:59:00+09:00",
     "venue": {
       "name": "横浜赤レンガ倉庫イベント広場",
       "address": "神奈川県横浜市中区新港1-1",
@@ -19250,7 +19250,7 @@
     "verificationStatus": "verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-11-18T23:20:54.997Z",
-    "updatedAt": "2026-12-05T17:26:41.446Z",
+    "updatedAt": "2026-12-22T03:50:01.539Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "published"
