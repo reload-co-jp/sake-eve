@@ -12827,5 +12827,1063 @@
       "publication"
     ],
     "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-9015e3302bc0",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-9015e3302bc0",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ステーキハウスの通常ディナー営業中に行われるピアノ生演奏の企画であり、お酒を主題としたイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-69368a58dd8b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 酒販店「酒の中村」3店舗に常設の販売コーナーを設置し店頭販売を開始したという告知であり、一般の人が参加するお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-240b5cacce8e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 国産農産物を使う飲食店が参加するキャンペーンの店舗一覧公開を知らせる内容で、一般の人が参加するお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-c28f71bbaad2",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 温浴施設おふろcafeでの限定クラフトビール「After SAUNA PILS」の発売告知であり、一般の人が参加するお酒のイベントの開催情報ではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-4f28eaad420a",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 本文は車の安全装置に関する特集記事の見出しのみで、タイトルもピン芸人のイベントの舞台裏と後日談であり、一般の人が参加できるこれから開催のお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-8a527fad2f33",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.city, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-8a527fad2f33",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-e4af322004f7",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-e4af322004f7",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ホテル内の日本料理店が能登の食材を使った期間限定の御膳と会席を提供するレストランフェアの告知であり、お酒を主題としたイベントではなくメニュー紹介に当たるため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-12ca694c369c",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: コミック賞の受賞作発表とマンガの記念特別展の告知であり、お酒に関するイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-f2ae034cc01b",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-f2ae034cc01b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 和食レストラン「藍屋」で対象メニューを注文した客に縁起物を配るプレゼントキャンペーンの告知であり、お酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-21c057161166",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-21c057161166",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 市内の名所を巡る観光スタンプラリーで、お酒は抽選賞品の一つにクラフトビールがあるだけのため、お酒のイベントには当たらない。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-4606746fca3f",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 南仏ワインの新ブランド『Fleurisse（フルリッセ）』の発売を知らせる商品リリースであり、一般の人が参加できるイベントの開催情報ではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-7fb0622ac446",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.address, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-7fb0622ac446",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: オンラインサロンを表彰する式典であり、お酒を主題とするイベントではなく、会場参加もサロンオーナーに限られるため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-c6e6c37960dd",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-c6e6c37960dd",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ホテル内レストランで提供される期間限定の火鍋とディナーコースのメニュー紹介であり、お酒のイベントの開催告知ではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-ccd008ee4363",
+    "action": "update",
+    "changedFields": [
+      "startAt",
+      "endAt",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（startAt, endAt, venue.name, venue.address, venue.city）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-ccd008ee4363",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ホテルのバーで期間限定カクテルを提供するメニュー紹介であり、一般参加型のお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-5f30fe68b4cc",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 日本酒と和食の店「夢酒みずき」による配送限定のおせち商品の予約販売の告知であり、一般の人が参加できるお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-accb62ea6a2e",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.prefecture, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-accb62ea6a2e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 温泉宿の冬季無料特典や宿泊プランの案内が中心で、ワインやクラフトビールの会も宿泊者限定のため、一般の人が参加できるお酒のイベントには当たらない。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-2ed096a1cd32",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-2ed096a1cd32",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-5394469351c5",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 新ブランドワインの年間販売目標達成を伝える商品のプレスリリースであり、触れられている「藤沢ワイン祭り」も11月に終了済みで、これから参加できるイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-d3ba547698f6",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, price, isFree, reservationRequired, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-d3ba547698f6",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 一般参加できる今後のイベントだが、主役は10kmのランニングとチャリティーで、お酒はVIP特典のハッピーアワーや抽選賞品にとどまり、お酒のイベントとはいえないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-ea58d97002c4",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-74825f55c4d5",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-74825f55c4d5",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 謎解きカフェの年末年始営業とボードゲーム相席イベントの告知であり、お酒を主題としたイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-fc11b760612c",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.address, venue.prefecture, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-fc11b760612c",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: アニメ映画の世界を音楽で体験するポップアップ企画であり、お酒はコラボカフェのカクテル1種の提供にとどまるため、お酒のイベントには当たらない。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-bad2a56d9f27",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.address, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-bad2a56d9f27",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 韓国俳優アン・ジェウクのトークと歌を中心としたファンミーティングの告知であり、お酒を楽しむイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-ae982ec7f533",
+    "action": "update",
+    "changedFields": [
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.city）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-ae982ec7f533",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 年間PVランキングを紹介する記事であり、取り上げられている日本酒飲み歩きイベントは2026年4月にすでに開催を終えているため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-0ca2e49c823f",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, venue.city, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-0ca2e49c823f",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 開催終了"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-816ffd2d8cda",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-89eaa497d362",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-89eaa497d362",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: クラフトビールの飲み放題は付くが、経営者に参加を限定した営業・代理店マッチングが目的のビジネス交流会であり、一般の人がお酒を楽しむイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-948e6987317d",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.prefecture, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-948e6987317d",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-04457f038a0d",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.city, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-04457f038a0d",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-5e2207042e5c",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.address, venue.city, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-5e2207042e5c",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-560d33088bd7",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.address, venue.prefecture, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-560d33088bd7",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ノンアルコール飲料専門の期間限定スナックの出店告知で、アルコールの提供もなく、お酒のイベントではなく店舗の開業にあたるため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-9a541258ea59",
+    "action": "update",
+    "changedFields": [
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-9a541258ea59",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: Instagramのフォローといいねで宿泊券などが当たるプレゼントキャンペーンの告知であり、一般の人が参加できるお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-d79e16f34246",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-d79e16f34246",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-aa8f75b43c7d",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-aa8f75b43c7d",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 学生を対象とした情報セキュリティの講座であり、お酒に関するイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-f36d8bd75adf",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-f36d8bd75adf",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-c382349012a7",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-c382349012a7",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 参加者を法人の執行役員以上などに限定した経営者同士のビジネス交流会食であり、一般の人が参加できるお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-cbd6dd6ff429",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.prefecture, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-cbd6dd6ff429",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 一般の人が参加できる今後の催事だが、チョコレートの祭典であり、お酒を主題とするイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-10a22a6dfd14",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 日本酒の新商品の数量限定発売を知らせるプレスリリースであり、一般の人が参加できるイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-dcc112257704",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 缶入りサワーの期間限定新商品の発売を知らせるプレスリリースであり、一般の人が参加できるお酒のイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-4a081e95c8cd",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 缶入りチューハイの数量限定フレーバーの新発売を知らせるリリースであり、一般の人が参加できるイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-85b3ee3ff3ae",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.city, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-85b3ee3ff3ae",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: レストランのランキングを発表する業界関係者向けの授賞式の開催告知であり、一般の人が参加できるお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-33b6e452f711",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.city）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-4543f64fe046",
+    "action": "update",
+    "changedFields": [
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-4543f64fe046",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 一般の人が参加できる開催前のグルメイベントだが、主役はラーメンで、クラフトビールは一部の店舗が提供するだけなので、お酒のイベントとはいえない。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-7eedc67cd8a6",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.prefecture, price, isFree, reservationRequired）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-7eedc67cd8a6",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-5052efd061f2",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "officialUrl",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, officialUrl, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-5052efd061f2",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-70ac85344f1d",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.city, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-70ac85344f1d",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 2026年11月6～7日にクロアチアで開催済みの酒類見本市と日本酒マスタークラスの開催報告であり、これから参加できるイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-1c377e7ca210",
+    "action": "update",
+    "changedFields": [
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-1c377e7ca210",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 企業のダイバーシティ推進を表彰するアワードの受賞企業決定と審査員就任の報告であり、一般の人が参加できるお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-e6946d4e7e9a",
+    "action": "update",
+    "changedFields": [
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.prefecture, venue.city）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-e6946d4e7e9a",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 2026年12月17、18日にすでに開催されたイベントの様子を伝える報道記事であり、これから開催されるイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-dab6148747b9",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 獺祭の桜井一宏社長が被災地への寄付の理由を語るインタビュー記事であり、一般の人が参加できる今後のお酒のイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-0937c3254209",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, startAt, endAt, venue.name, venue.address, venue.city, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-de6d243ecfe8",
+    "action": "update",
+    "changedFields": [
+      "venue"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.prefecture）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-de6d243ecfe8",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 2026年11月25日にすでに終了した「にごり酢まつり2026」の開催報告記事であり、お酒ではなくお酢のイベントであるため。"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-451eb8a3bafe",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.prefecture, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-12-22T03:23:37.548Z",
+    "collection": "events",
+    "id": "evt-451eb8a3bafe",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 企業の代表取締役を対象にM&Aや経営判断を語り合う経営者交流会であり、お酒を楽しむイベントではなく一般の人も参加できないため。"
+  },
+  {
+    "at": "2026-12-22T03:31:57.000Z",
+    "collection": "events",
+    "id": "evt-f36d8bd75adf",
+    "action": "update",
+    "changedFields": [
+      "endAt",
+      "venue"
+    ],
+    "note": "出典と照合: 終了日を12月25日に、住所末尾の余分な括弧を修正"
+  },
+  {
+    "at": "2026-12-22T03:31:57.000Z",
+    "collection": "events",
+    "id": "evt-04457f038a0d",
+    "action": "update",
+    "changedFields": [
+      "endAt"
+    ],
+    "note": "出典と照合: 終了日を2月14日に修正"
+  },
+  {
+    "at": "2026-12-22T03:31:57.000Z",
+    "collection": "events",
+    "id": "evt-5052efd061f2",
+    "action": "update",
+    "changedFields": [
+      "endAt"
+    ],
+    "note": "出典と照合: 終了日を4月24日（全3回の最終回）に修正"
+  },
+  {
+    "at": "2026-12-22T03:31:57.000Z",
+    "collection": "events",
+    "id": "evt-5e2207042e5c",
+    "action": "update",
+    "changedFields": [
+      "venue"
+    ],
+    "note": "出典と照合: 会場名を住所から「横浜ポルタB1 中央催事場」に修正"
   }
 ]

@@ -28491,19 +28491,19 @@
     "startAt": "2027-01-09T00:00:00+09:00",
     "endAt": "2027-01-09T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "ベンジャミン ステーキハウス 六本木店",
       "address": "東京都港区)は",
       "prefecture": "東京都",
       "city": "港区",
       "latitude": 35.658054,
       "longitude": 139.751663
     },
-    "organizer": null,
+    "organizer": "株式会社オーイズミフーズ",
     "officialUrl": "https://benjaminsteakhouse.jp/location/roppongi/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/19589/141/19589-141-9252f635805db31d911bafe1cc9a3af9-3900x2194.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "ミュージックチャージ無料（飲食代別）",
+    "isFree": true,
     "reservationRequired": null,
     "sourceIds": [
       "src-9015e3302bc0"
@@ -28515,10 +28515,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-08T05:37:09.263Z",
-    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-69368a58dd8b",
@@ -28558,10 +28558,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-08T05:37:09.263Z",
-    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-728733d002c2",
@@ -28687,10 +28687,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-08T05:37:09.263Z",
-    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-c84923155432",
@@ -29163,10 +29163,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-09T02:21:45.879Z",
-    "updatedAt": "2026-12-09T02:21:45.879Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-128429e6014f",
@@ -29250,10 +29250,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-09T02:21:45.879Z",
-    "updatedAt": "2026-12-09T02:21:45.879Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-bcf94fef78dc",
@@ -29346,8 +29346,8 @@
   {
     "id": "evt-8a527fad2f33",
     "slug": "e-8a527fad2f33",
-    "title": "新潟県十日町市のリゾートホテル ベルナティオ | 大人気美食イベント「BEL NIGHT-ベルナイト- 二人の副総料理長による饗宴」1/15(金)開催",
-    "description": null,
+    "title": "BEL NIGHT-ベルナイト- 二人の副総料理長による饗宴",
+    "description": "二人の副総料理長が腕を振るう一夜限りのフレンチフルコースを、厳選されたワインや日本酒とともに味わう美食イベントだ。旬の鮮魚のポワレやエゾ鹿のロティに加え、仕掛けのあるデザートも楽しめる。",
     "genres": [
       "wine",
       "sake"
@@ -29359,20 +29359,20 @@
     "startAt": "2027-01-15T00:00:00+09:00",
     "endAt": "2027-01-15T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
+      "name": "あてま高原リゾート ベルナティオ",
+      "address": "新潟県十日町市珠川",
       "prefecture": "新潟県",
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "十日町市",
+      "latitude": 37.127499,
+      "longitude": 138.755569
     },
-    "organizer": null,
+    "organizer": "あてま高原リゾート ベルナティオ",
     "officialUrl": "https://www.belnatio.com",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/140757/47/140757-47-0588a7c4325dd8c7a93d38ed1399c5f1-1671x426.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
     "price": null,
     "isFree": null,
-    "reservationRequired": null,
+    "reservationRequired": true,
     "sourceIds": [
       "src-8a527fad2f33"
     ],
@@ -29380,13 +29380,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-e4af322004f7",
@@ -29402,19 +29402,19 @@
     "startAt": "2027-01-12T00:00:00+09:00",
     "endAt": "2027-02-28T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "ホテルメトロポリタン長野 日本料理「しなの」",
       "address": "長野県長野市南石堂町1346番地 / 代表取締役社長兼総支配人:佐藤 匡)の日本料理「しなの」では",
       "prefecture": "長野県",
       "city": "長野市",
       "latitude": 36.645218,
       "longitude": 138.189636
     },
-    "organizer": null,
+    "organizer": "株式会社ホテルメトロポリタン長野",
     "officialUrl": "https://notomotto.com/fair/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/30117/2693/30117-2693-1bf08ce169d91f2287b1ff61d88d77bb-1380x920.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "ランチ2,800円、ディナー8,700円",
+    "isFree": false,
     "reservationRequired": null,
     "sourceIds": [
       "src-e4af322004f7"
@@ -29426,10 +29426,10 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-12ca694c369c",
@@ -29469,10 +29469,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-f2ae034cc01b",
@@ -29486,17 +29486,17 @@
     "eventTypes": [
       "other"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-12-10T00:00:00+09:00",
+    "endAt": "2026-12-10T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "藍屋全店",
       "address": null,
       "prefecture": null,
       "city": null,
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "株式会社すかいらーくレストランツ",
     "officialUrl": "https://www.skylark.co.jp/aiya/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/17486/789/17486-789-3f706f7ada8988ece1ded02f9ed967fb-1920x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -29509,14 +29509,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-21c057161166",
@@ -29532,19 +29532,19 @@
     "startAt": "2026-11-21T00:00:00+09:00",
     "endAt": "2027-02-21T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "加古川市内全25スポット",
       "address": null,
       "prefecture": null,
-      "city": null,
+      "city": "加古川市",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "一般社団法人加古川観光協会",
     "officialUrl": "https://kakogawa-digi-stamprally.jp/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/84250/248/84250-248-325dfa0aa29730fe7b5835459dbbcb0a-453x640.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "無料",
+    "isFree": true,
     "reservationRequired": null,
     "sourceIds": [
       "src-21c057161166"
@@ -29556,10 +29556,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-4606746fca3f",
@@ -29599,10 +29599,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-7fb0622ac446",
@@ -29619,19 +29619,19 @@
     "endAt": "2027-01-16T23:59:00+09:00",
     "venue": {
       "name": "DMM本社 24階イベントスペース(東京都港区六本木3-2-1 住友不動産六本木グランドタワー24F)",
-      "address": null,
+      "address": "東京都港区六本木3-2-1 住友不動産六本木グランドタワー24F",
       "prefecture": "東京都",
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "港区",
+      "latitude": 35.66449,
+      "longitude": 139.737473
     },
-    "organizer": null,
+    "organizer": "合同会社DMM.com",
     "officialUrl": "https://lp.lounge.dmm.com/salon-award",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/2581/5184/2581-5184-0c2a1b03a5518f18fc12dedcaccba9db-1920x1080.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "無料",
+    "isFree": true,
+    "reservationRequired": true,
     "sourceIds": [
       "src-7fb0622ac446"
     ],
@@ -29642,10 +29642,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-c6e6c37960dd",
@@ -29661,19 +29661,19 @@
     "startAt": "2027-01-18T00:00:00+09:00",
     "endAt": "2027-03-31T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "name": "グランド ハイアット 東京",
+      "address": "東京都港区六本木6-10-3",
+      "prefecture": "東京都",
+      "city": "港区",
+      "latitude": 35.660206,
+      "longitude": 139.729202
     },
-    "organizer": null,
+    "organizer": "グランド ハイアット 東京",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/30821/405/30821-405-ddb1a0fdf0f1a2ded616a1c9a79cce38-2100x1400.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "13,200円〜（サービス料15%別）",
+    "isFree": false,
     "reservationRequired": null,
     "sourceIds": [
       "src-c6e6c37960dd"
@@ -29685,10 +29685,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-ccd008ee4363",
@@ -29701,15 +29701,15 @@
     "eventTypes": [
       "festival"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-12-15T00:00:00+09:00",
+    "endAt": "2027-01-14T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
+      "name": "マンダリン オリエンタル 東京「マンダリンバー」",
+      "address": "東京都中央区日本橋室町2丁目1-1 37F",
       "prefecture": "東京都",
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "中央区",
+      "latitude": 35.686001,
+      "longitude": 139.772644
     },
     "organizer": null,
     "officialUrl": null,
@@ -29724,14 +29724,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-7dd203e204a6",
@@ -29816,10 +29816,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-fd9c901a6d3c",
@@ -29879,19 +29879,19 @@
     "startAt": "2026-12-01T00:00:00+09:00",
     "endAt": "2027-12-03T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "創業大正十五年 蓼科 親湯温泉",
       "address": null,
-      "prefecture": null,
-      "city": null,
+      "prefecture": "長野県",
+      "city": "茅野市",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "木の花屋、8Peaks BREWING",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/49106/68/49106-68-67142b7facebdbef71419434526290f8-1200x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "1,100円",
+    "isFree": false,
     "reservationRequired": null,
     "sourceIds": [
       "src-accb62ea6a2e"
@@ -29903,10 +29903,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-98de7286d448",
@@ -30352,8 +30352,8 @@
   {
     "id": "evt-2ed096a1cd32",
     "slug": "e-2ed096a1cd32",
-    "title": "モクシー大阪梅田、「カウントダウンパーティー2026」を開催",
-    "description": null,
+    "title": "カウントダウンパーティー2026",
+    "description": "ビールやカクテル、モエ・エ・シャンドンの飲み放題を楽しみながら新年を迎える年越しパーティーだ。DJ Dawangの音楽に加え、チーズやブラウニーの食べ放題も味わえる。",
     "genres": [
       "beer",
       "wine",
@@ -30365,19 +30365,19 @@
     "startAt": "2026-12-31T00:00:00+09:00",
     "endAt": "2026-12-31T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
+      "name": "モクシー大阪梅田",
+      "address": "大阪市福島区福島7丁目14－20",
       "prefecture": "大阪府",
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "大阪市",
+      "latitude": 34.69915,
+      "longitude": 135.486938
     },
-    "organizer": null,
+    "organizer": "モクシー大阪梅田",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/11305/2987/11305-2987-cd78da56b20940253453f9a3e43ff9bc-3900x2600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "2時間飲み放題3,500円〜",
+    "isFree": false,
     "reservationRequired": null,
     "sourceIds": [
       "src-2ed096a1cd32"
@@ -30386,13 +30386,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-d07555e0c573",
@@ -30606,10 +30606,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-2652792c7064",
@@ -30711,20 +30711,20 @@
     "startAt": "2027-01-16T00:00:00+09:00",
     "endAt": "2027-01-16T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "渋谷区立北谷公園",
       "address": "千葉県館山市出野尾577-1 共同創業者:大嶋バニッサ)は",
       "prefecture": "千葉県",
       "city": "館山市",
       "latitude": 34.962154,
       "longitude": 139.868591
     },
-    "organizer": null,
-    "officialUrl": null,
+    "organizer": "Free10Running実行委員会",
+    "officialUrl": "https://free10running.com/events",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/106893/3/106893-3-5c5a32d5d7ecf1ec538c1c49a1e9f19e-822x545.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "無料〜6,625円",
+    "isFree": false,
+    "reservationRequired": true,
     "sourceIds": [
       "src-d3ba547698f6"
     ],
@@ -30735,10 +30735,10 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-29402000ff82",
@@ -31008,8 +31008,8 @@
   {
     "id": "evt-ea58d97002c4",
     "slug": "e-ea58d97002c4",
-    "title": "三方五湖で「DJクルーズ」開催へ 船上でレコード、地酒飲み比べも",
-    "description": null,
+    "title": "DJクルーズ 冬の三方五湖で楽しむ音楽と早瀬浦の飲みくらべ",
+    "description": "出港前に地酒「早瀬浦」3種を飲み比べ、電池推進遊覧船でアナログレコードのDJプレーに浸る湖上クルーズだ。船内ではドリンクとつまみを味わえ、土産に早瀬浦の小瓶ももらえる。",
     "genres": [
       "sake"
     ],
@@ -31019,20 +31019,20 @@
     "startAt": "2026-12-26T00:00:00+09:00",
     "endAt": "2026-12-26T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
+      "name": "レイクセンター",
+      "address": "美浜町早瀬",
       "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "美浜町",
+      "latitude": 35.618954,
+      "longitude": 135.901077
     },
-    "organizer": null,
+    "organizer": "美浜町",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://images.keizai.biz/fukui_keizai/headline/1796819069_photo.jpg",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "7,000円",
+    "isFree": false,
+    "reservationRequired": true,
     "sourceIds": [
       "src-ea58d97002c4"
     ],
@@ -31043,7 +31043,7 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
@@ -31193,19 +31193,19 @@
     "startAt": "2026-12-31T00:00:00+09:00",
     "endAt": "2026-12-31T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
+      "name": "なぞねこ",
+      "address": "愛知県名古屋市北区黒川本通4-47",
       "prefecture": "愛知県",
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "名古屋市",
+      "latitude": 35.200134,
+      "longitude": 136.91214
     },
-    "organizer": null,
+    "organizer": "なぞねこ",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/186051/5/186051-5-a0f93f425dd719ab8c7f047559064dbc-1080x1350.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "1,100円（500円分のドリンク付き）",
+    "isFree": false,
     "reservationRequired": null,
     "sourceIds": [
       "src-74825f55c4d5"
@@ -31217,10 +31217,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-11T08:25:04.669Z",
-    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-fee5af52e923",
@@ -31324,18 +31324,18 @@
     "endAt": "2027-01-31T23:59:00+09:00",
     "venue": {
       "name": "Yamaha Sound Crossing Shibuya(ヤマハサウンドクロッシング渋谷)",
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "address": "東京都渋谷区桜丘町3-4 渋谷サクラステージ SAKURAサイド 3階",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "latitude": 35.656612,
+      "longitude": 139.702469
     },
-    "organizer": null,
+    "organizer": "ヤマハ株式会社",
     "officialUrl": "https://www.cho-kaguyahime.com",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/10701/1231/10701-1231-6108b0ce8ba98883cd7cccdb0facb248-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "無料",
+    "isFree": true,
     "reservationRequired": null,
     "sourceIds": [
       "src-fc11b760612c"
@@ -31347,10 +31347,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-11T08:25:04.669Z",
-    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-bad2a56d9f27",
@@ -31367,18 +31367,18 @@
     "endAt": "2027-02-21T23:59:00+09:00",
     "venue": {
       "name": "ニッショーホール(東京都港区虎ノ門2-9-16 日本消防会館)",
-      "address": null,
+      "address": "東京都港区虎ノ門2-9-16 日本消防会館",
       "prefecture": "東京都",
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "港区",
+      "latitude": 35.667744,
+      "longitude": 139.745819
     },
-    "organizer": null,
+    "organizer": "ぴあライブ・クリエイティブ（株）、ぴあ（株）",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/11710/4558/11710-4558-becdd27652236722a529094655382d91-993x1404.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "14,000円",
+    "isFree": false,
     "reservationRequired": null,
     "sourceIds": [
       "src-bad2a56d9f27"
@@ -31390,10 +31390,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-11T08:25:04.669Z",
-    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-8c64d68cb216",
@@ -31455,10 +31455,10 @@
     "startAt": null,
     "endAt": null,
     "venue": {
-      "name": null,
+      "name": "那古野・名駅・伏見エリアの飲食店",
       "address": null,
       "prefecture": null,
-      "city": null,
+      "city": "名古屋市",
       "latitude": null,
       "longitude": null
     },
@@ -31479,10 +31479,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-11T08:25:04.669Z",
-    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-b80d5e5c9176",
@@ -31530,8 +31530,8 @@
   {
     "id": "evt-0ca2e49c823f",
     "slug": "e-0ca2e49c823f",
-    "title": "無料試飲をグレードアップ、19、20日に外池酒造店で「酒蔵まつり」",
-    "description": null,
+    "title": "酒蔵まつり",
+    "description": "初搾りの純米吟醸生原酒やにごり酒に加え、大吟醸や桃のリキュールまで飲み比べできる蔵元の催しだ。30秒の制限時間で挑む酒粕の詰め放題も目玉となる。",
     "genres": [
       "sake"
     ],
@@ -31539,17 +31539,17 @@
       "festival",
       "tasting"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-12-19T00:00:00+09:00",
+    "endAt": "2026-12-20T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "外池酒造店",
       "address": null,
       "prefecture": null,
-      "city": null,
+      "city": "益子町",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "外池酒造店",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://soon.ismcdn.jp/mwimgs/e/0/1200wm/img_e0f4a9f25a685942528f3e6c91eebe37194721.jpg",
@@ -31562,14 +31562,14 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-11T08:25:04.669Z",
-    "updatedAt": "2026-12-11T08:25:04.669Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-5241015520e5",
@@ -31706,8 +31706,8 @@
   {
     "id": "evt-816ffd2d8cda",
     "slug": "e-816ffd2d8cda",
-    "title": "“推し酒グランプリ”開催！「新政」を含む甘酸日本酒8種の中で、あなたの推しはどれ？ フルーティな酸味のある日本酒No.1をお客様の投票で決定！｜日本酒原価酒蔵 池袋本店",
-    "description": null,
+    "title": "推し酒グランプリ",
+    "description": "甘みと酸味のバランスが魅力の日本酒8種を、銘柄を伏せたまま飲み比べて好みの順位をつけるイベントだ。最後に銘柄が明かされ、参加者の投票の集計で人気No.1が決まる。",
     "genres": [
       "sake"
     ],
@@ -31717,20 +31717,20 @@
     "startAt": "2026-12-13T00:00:00+09:00",
     "endAt": "2026-12-31T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "日本酒原価酒蔵 池袋本店",
       "address": "東京都豊島区南池袋1-19-4 幸伸ビル B1F",
       "prefecture": "東京都",
       "city": "豊島区",
       "latitude": 35.727509,
       "longitude": 139.712097
     },
-    "organizer": null,
+    "organizer": "株式会社ビリオンフーズ",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/55180/602/55180-602-89ea07e5919d9144f55816d7bf1e8eef-1448x1086.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "5,500円（税込）",
+    "isFree": false,
+    "reservationRequired": true,
     "sourceIds": [
       "src-816ffd2d8cda"
     ],
@@ -31741,7 +31741,7 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-13T06:51:51.523Z",
-    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
@@ -31761,19 +31761,19 @@
     "startAt": "2027-01-15T00:00:00+09:00",
     "endAt": "2027-01-15T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "name": "スポーツバーKOBUSHI BEER LOUNGE & BAR",
+      "address": "東京都渋谷区道玄坂2-17-2 トップ美奄 2F",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "latitude": 35.658695,
+      "longitude": 139.696548
     },
-    "organizer": null,
+    "organizer": "飛鳥 真一郎、木原 優樹、川野 仁",
     "officialUrl": "https://peatix.com/event/5288515",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/61977/534/61977-534-5194c37518cd3a302bb5bd485aadacea-1840x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "事前決済10,000円、当日支払11,000円",
+    "isFree": false,
     "reservationRequired": null,
     "sourceIds": [
       "src-89eaa497d362"
@@ -31785,16 +31785,16 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-13T06:51:51.523Z",
-    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-948e6987317d",
     "slug": "e-948e6987317d",
-    "title": "【1月7日(木)19:00～渋谷】過去開催で約30名が参加、案件受注やコラボも！クリエイターと企業をつなぐ「渋谷クリエイター新年会」を開催！！",
-    "description": null,
+    "title": "渋谷クリエイター新年会",
+    "description": "クラフトビールなどのお酒を飲み放題で味わいながら、クリエイターや企業の担当者と交流できる新年会だ。生成AIやSNSの最新動向、制作の悩みを気軽に語り合い、仕事につながる人脈を広げられる。",
     "genres": [
       "beer"
     ],
@@ -31804,19 +31804,19 @@
     "startAt": "2027-01-07T00:00:00+09:00",
     "endAt": "2027-01-07T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "name": "スポーツバーKOBUSHI BEER LOUNGE & BAR",
+      "address": "東京都渋谷区道玄坂2-17-2 トップ美奄 2F",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "latitude": 35.658695,
+      "longitude": 139.696548
     },
-    "organizer": null,
+    "organizer": "KOBUSHI MARKETING合同会社",
     "officialUrl": "https://peatix.com/event/5302517",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/61977/533/61977-533-8398847a4805f5947b22d81c667ad174-1840x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "事前決済3,500円、当日支払4,500円",
+    "isFree": false,
     "reservationRequired": null,
     "sourceIds": [
       "src-948e6987317d"
@@ -31825,19 +31825,19 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-13T06:51:51.523Z",
-    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-04457f038a0d",
     "slug": "e-04457f038a0d",
-    "title": "日本の祭りと文化が、冬の札幌でひとつになる 「ぴあPresents さっぽろ冬まつり inプレミストドーム」開催決定!!",
-    "description": null,
+    "title": "ぴあPresents さっぽろ冬まつり inプレミストドーム",
+    "description": "クラフトビールや日本酒、ワインを、北海道の食材を生かしたグルメとともに味わえる冬の祭典だ。東北6大祭りの演舞や鼓童の和太鼓公演に加え、子ども向けの縁日も楽しめる。",
     "genres": [
       "beer",
       "wine",
@@ -31847,21 +31847,21 @@
       "festival"
     ],
     "startAt": "2027-02-12T00:00:00+09:00",
-    "endAt": "2027-02-12T23:59:00+09:00",
+    "endAt": "2027-02-14T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "大和ハウス プレミストドーム",
       "address": null,
       "prefecture": "北海道",
-      "city": null,
+      "city": "札幌市",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "ぴあライブクリエイティブ株式会社",
     "officialUrl": "https://www.winterfes.com/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/11710/4557/11710-4557-acc65e6623ccbe7171d9734f628b2a93-1280x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
     "price": null,
-    "isFree": null,
+    "isFree": false,
     "reservationRequired": null,
     "sourceIds": [
       "src-04457f038a0d"
@@ -31870,19 +31870,19 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "unverified",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-13T06:51:51.523Z",
-    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-22T03:31:57.000Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-5e2207042e5c",
     "slug": "e-5e2207042e5c",
-    "title": "【12/23～12/31】横浜ポルタ初出店。SNSで話題の「酒ガチャ」のイベント「クランド 酒ガチャ POP UP STORE」を開催",
-    "description": null,
+    "title": "クランド 酒ガチャ POP UP STORE",
+    "description": "何が当たるかわからない「酒ガチャ」を、実物のカプセルトイマシンで体験できるポップアップイベントだ。日本酒やウイスキー、果実酒などマシンごとに種類が分かれ、一般販売のない希少な酒に出会えるチャンスもある。",
     "genres": [
       "beer",
       "wine",
@@ -31896,14 +31896,14 @@
     "startAt": "2026-12-23T00:00:00+09:00",
     "endAt": "2026-12-31T23:59:00+09:00",
     "venue": {
-      "name": "〒220-0011 神奈川県横浜市西区高島2-16",
-      "address": null,
+      "name": "横浜ポルタB1 中央催事場",
+      "address": "神奈川県横浜市西区高島2-16",
       "prefecture": "神奈川県",
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "横浜市西区",
+      "latitude": 35.465988,
+      "longitude": 139.623001
     },
-    "organizer": null,
+    "organizer": "KURAND株式会社",
     "officialUrl": "https://kurand.jp",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/6894/775/6894-775-26360e1680d01926dfd04f77d9594ebf-1500x1500.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -31917,13 +31917,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-13T06:51:51.523Z",
-    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-22T03:31:57.000Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-a327469d362e",
@@ -32114,18 +32114,18 @@
     "endAt": "2026-12-29T23:59:00+09:00",
     "venue": {
       "name": "渋谷二丁目エリア「渋谷 スナック横丁®」内",
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "address": "東京都渋谷区渋谷二丁目22番14号",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "latitude": 35.658607,
+      "longitude": 139.703354
     },
-    "organizer": null,
+    "organizer": "サントリー株式会社",
     "officialUrl": "https://shibuya.snackyokocho.com/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/119510/47/119510-47-9b8409fc5e4dabdcd623ea44c4a090ab-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "1時間3,000円",
+    "isFree": false,
     "reservationRequired": null,
     "sourceIds": [
       "src-560d33088bd7"
@@ -32137,10 +32137,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-13T06:51:51.523Z",
-    "updatedAt": "2026-12-13T06:51:51.523Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-a25160bd6c99",
@@ -33166,7 +33166,7 @@
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "株式会社ドリームファクトリー",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/13584/687/13584-687-f2caff28db0905b420e25939e3096719-1672x941.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -33183,10 +33183,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-14T07:02:07.770Z",
-    "updatedAt": "2026-12-14T07:02:07.770Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-735aad877b85",
@@ -33236,8 +33236,8 @@
   {
     "id": "evt-d79e16f34246",
     "slug": "e-d79e16f34246",
-    "title": "【千葉の酒蔵、駅に大集結】県内28蔵・約140種の日本酒と酒肴、県内作家の器を集めた『CHIBA SAKE & CRAFT FESTIVAL 2027』を2027年3月22日(祝)ペリエ千葉で初開催！",
-    "description": null,
+    "title": "CHIBA SAKE & CRAFT FESTIVAL 2027",
+    "description": "千葉県内28蔵の新酒など約140種の日本酒を、造り手と話しながら飲み比べできる催しだ。県産の酒肴や発酵おつまみ、地元ゆかりの作家による酒器の販売に加え、漫才師にほんしゅの司会やくじ引きも楽しめる。",
     "genres": [
       "sake"
     ],
@@ -33253,16 +33253,16 @@
       "name": "ペリエ千葉7Fペリエホール(JR千葉駅直結)",
       "address": null,
       "prefecture": "千葉県",
-      "city": null,
+      "city": "千葉市",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "日本酒プレミアムラウンジ一献風月 by PERIE CHIBA",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/61520/13/61520-13-ef578a54bcd8e1ca4f8962fa1e29fe99-1772x2512.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "早割3,500円／通常4,000円",
+    "isFree": false,
     "reservationRequired": null,
     "sourceIds": [
       "src-d79e16f34246"
@@ -33271,13 +33271,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-14T07:02:07.770Z",
-    "updatedAt": "2026-12-14T07:02:07.770Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-aa8f75b43c7d",
@@ -33293,20 +33293,20 @@
     "startAt": "2027-02-27T00:00:00+09:00",
     "endAt": "2027-02-27T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "一般財団法人関西情報センター 会議室",
       "address": "東京都千代田区平河町二丁目16-1 平河町森タワー(株式会社ラック内)",
       "prefecture": "東京都",
       "city": "千代田区",
       "latitude": 35.679893,
       "longitude": 139.742081
     },
-    "organizer": null,
+    "organizer": "一般財団法人関西情報センター（KIIS）、一般社団法人セキュリティ・キャンプ協議会",
     "officialUrl": "https://www.security-camp.or.jp/minicamp/osaka2027.html",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/96005/86/96005-86-2a11c26f0484d0f59f4f320f58746206-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "無料",
+    "isFree": true,
+    "reservationRequired": true,
     "sourceIds": [
       "src-aa8f75b43c7d"
     ],
@@ -33317,10 +33317,10 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-14T07:02:07.770Z",
-    "updatedAt": "2026-12-14T07:02:07.770Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-1bda1930a3b8",
@@ -33368,8 +33368,8 @@
   {
     "id": "evt-f36d8bd75adf",
     "slug": "e-f36d8bd75adf",
-    "title": "片瀬江ノ島駅がマルシェに！特急ロマンスカーを飲食スペースとして開放　１２月２３日から３日間限定で「ロマンスカーマルシェ in 片瀬江ノ島駅」を開催",
-    "description": null,
+    "title": "ロマンスカーマルシェ in 片瀬江ノ島駅",
+    "description": "地元のクラフトビールやホットワイン、焼き芋、シュトーレンなどを、停車中の特急ロマンスカーの座席で味わえるマルシェだ。クラゲのトークイベントやキャラクターとの撮影会など、クリスマスらしい企画も楽しめる。",
     "genres": [
       "beer",
       "wine"
@@ -33378,21 +33378,21 @@
       "market"
     ],
     "startAt": "2026-12-23T00:00:00+09:00",
-    "endAt": "2026-12-23T23:59:00+09:00",
+    "endAt": "2026-12-25T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": "神奈川県藤沢市片瀬海岸2-15-3)",
+      "name": "片瀬江ノ島駅 ３・４番ホーム",
+      "address": "神奈川県藤沢市片瀬海岸2-15-3",
       "prefecture": "神奈川県",
       "city": "藤沢市",
       "latitude": 35.30851,
       "longitude": 139.483826
     },
-    "organizer": null,
+    "organizer": "小田急電鉄株式会社",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/12974/1455/12974-1455-bc4dddc3f2d2737780de624005a6c0c0-1137x768.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "無料（駅入場券は出場時に払い戻し）",
+    "isFree": true,
     "reservationRequired": null,
     "sourceIds": [
       "src-f36d8bd75adf"
@@ -33401,13 +33401,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-14T07:02:07.770Z",
-    "updatedAt": "2026-12-14T07:02:07.770Z",
+    "updatedAt": "2026-12-22T03:31:57.000Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-c382349012a7",
@@ -33424,20 +33424,20 @@
     "startAt": "2027-01-18T00:00:00+09:00",
     "endAt": "2027-01-18T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "name": "スポーツバーKOBUSHI BEER LOUNGE & BAR",
+      "address": "東京都渋谷区道玄坂2-17-2 トップ美奄 2F",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "latitude": 35.658695,
+      "longitude": 139.696548
     },
-    "organizer": null,
+    "organizer": "宮澤真志、増田裕介、四辻俊昭",
     "officialUrl": "https://peatix.com/event/5293378",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/61977/535/61977-535-5294e1e1369a2f49897fb2f304325dc5-1840x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "事前決済10,000円、当日支払11,000円",
+    "isFree": false,
+    "reservationRequired": true,
     "sourceIds": [
       "src-c382349012a7"
     ],
@@ -33448,10 +33448,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-14T07:02:07.770Z",
-    "updatedAt": "2026-12-14T07:02:07.770Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-262f8d3c2c46",
@@ -33602,15 +33602,15 @@
     "startAt": "2027-01-14T00:00:00+09:00",
     "endAt": "2027-01-18T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "伊勢丹新宿店 本館6階 催物場",
       "address": null,
-      "prefecture": null,
+      "prefecture": "東京都",
       "city": null,
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
-    "officialUrl": null,
+    "organizer": "伊勢丹新宿店",
+    "officialUrl": "https://www.mistore.jp/shopping/feature/foods_f3/salon_du_chocolat_f",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/8372/3140/8372-3140-1778ab83d50e11f0e6f88d8f3982544a-920x610.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
     "price": null,
@@ -33626,10 +33626,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-14T07:02:07.770Z",
-    "updatedAt": "2026-12-14T07:02:07.770Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-f27df0e49bcc",
@@ -34767,10 +34767,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-15T13:14:17.365Z",
-    "updatedAt": "2026-12-15T13:14:17.365Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-dcc112257704",
@@ -34810,10 +34810,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-15T13:14:17.365Z",
-    "updatedAt": "2026-12-15T13:14:17.365Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-4a081e95c8cd",
@@ -34856,10 +34856,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-15T13:14:17.365Z",
-    "updatedAt": "2026-12-15T13:14:17.365Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-85b3ee3ff3ae",
@@ -34879,12 +34879,12 @@
       "name": null,
       "address": null,
       "prefecture": null,
-      "city": null,
+      "city": "香港",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
-    "officialUrl": null,
+    "organizer": "William Reed",
+    "officialUrl": "https://www.the50.com/restaurants/best-in-asia/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/114764/30/114764-30-5fa1977e48d8e7607e27c6ef55d42480-940x415.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
     "price": null,
@@ -34900,10 +34900,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-16T07:56:20.459Z",
-    "updatedAt": "2026-12-16T07:56:20.459Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-f0cc6b16c0f1",
@@ -34952,8 +34952,8 @@
   {
     "id": "evt-33b6e452f711",
     "slug": "e-33b6e452f711",
-    "title": "『酒処 鍋小屋 2027 supported by ダイショー』詳細決定 横浜赤レンガ倉庫にて1月16日（土）より開催 18種類の絶品ご当地鍋＆100種類超の日本酒を堪能",
-    "description": null,
+    "title": "酒処 鍋小屋 2027 supported by ダイショー",
+    "description": "全国18種類のご当地鍋と100種類を超える日本酒を、少量ずつ食べ比べ・飲み比べできる冬の催しだ。こたつで鍋を作れる席や昭和レトロな商店街、カラオケ対決やお笑いのステージも楽しめる。",
     "genres": [
       "sake"
     ],
@@ -34966,7 +34966,7 @@
       "name": "イベント会場内 ダイショー特設ブース",
       "address": null,
       "prefecture": "神奈川県",
-      "city": null,
+      "city": "横浜市",
       "latitude": null,
       "longitude": null
     },
@@ -34987,7 +34987,7 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-16T07:56:20.459Z",
-    "updatedAt": "2026-12-16T07:56:20.459Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
@@ -35013,7 +35013,7 @@
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "東京シティ競馬（TCK）",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/39442/423/39442-423-a94b5fe4c62f257d97d20934c21aa01c-600x288.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -35030,10 +35030,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-16T07:56:20.459Z",
-    "updatedAt": "2026-12-16T07:56:20.459Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-66be1dc6b0be",
@@ -35211,8 +35211,8 @@
   {
     "id": "evt-7eedc67cd8a6",
     "slug": "e-7eedc67cd8a6",
-    "title": "“幻\"の両国駅3番線で「おでんで熱燗ステーション」開催 燗酒コンテスト入賞酒や熱々おでんを堪能",
-    "description": null,
+    "title": "おでんで熱燗ステーション2027",
+    "description": "ふだんは入れない駅のホームに置かれたコタツで、熱燗と熱々のおでんを味わえる。燗酒コンテストの入賞蔵元が日替わりで集まり、蔵元スタッフが湯煎した燗酒の飲み比べも楽しめる。",
     "genres": [
       "sake"
     ],
@@ -35224,7 +35224,7 @@
     "venue": {
       "name": "JR両国駅3番線ホーム",
       "address": null,
-      "prefecture": null,
+      "prefecture": "東京都",
       "city": null,
       "latitude": null,
       "longitude": null
@@ -35233,9 +35233,9 @@
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://img-mdpr.freetls.fastly.net/article/PwBv/nm/PwBvmd8V1J3MiWDG5Ht2vzVLoLgbsAhIHdRN_uJ811Y.jpg?width=1400&disable=upscale&auto=webp",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "前売3,800円",
+    "isFree": false,
+    "reservationRequired": true,
     "sourceIds": [
       "src-7eedc67cd8a6"
     ],
@@ -35243,19 +35243,19 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-16T23:24:04.363Z",
-    "updatedAt": "2026-12-16T23:24:04.363Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-5052efd061f2",
     "slug": "e-5052efd061f2",
-    "title": "【サケノミライズ×和醸和楽】U30限定・はじめての日本酒講座「Hello, SAKE」を開講｜全国4蔵の造り手から学ぶ",
-    "description": null,
+    "title": "Hello, SAKE｜0杯を1杯へ。蔵元・杜氏と学ぶ、はじめての日本酒",
+    "description": "30歳以下の初心者が、蔵元や杜氏から米・醸造・選び方を順に学べる全3回の日本酒講座だ。講師の蔵の酒の試飲や同世代との交流に加え、田んぼや蔵をめぐる見学も楽しめる。",
     "genres": [
       "sake"
     ],
@@ -35265,22 +35265,22 @@
       "tour"
     ],
     "startAt": "2027-02-06T00:00:00+09:00",
-    "endAt": "2027-02-06T23:59:00+09:00",
+    "endAt": "2027-04-24T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "name": "Aivicスペース渋谷",
+      "address": "東京都渋谷区渋谷2-22-6 幸和ビル10階",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "latitude": 35.65839,
+      "longitude": 139.703918
     },
-    "organizer": null,
-    "officialUrl": null,
+    "organizer": "サケノミライズ（運営：学醸界）、和醸和楽",
+    "officialUrl": "https://sakenomiraizu.com/event/hello-sake/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/162427/4/162427-4-6c890e46bf29d7838e5d0df6bab4dfc1-1600x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "会場 社会人1,000円／学生500円、オンライン無料",
+    "isFree": false,
+    "reservationRequired": true,
     "sourceIds": [
       "src-5052efd061f2"
     ],
@@ -35288,13 +35288,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-17T21:01:21.665Z",
-    "updatedAt": "2026-12-17T21:01:21.665Z",
+    "updatedAt": "2026-12-22T03:31:57.000Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-42d16c22128a",
@@ -35360,11 +35360,11 @@
       "name": null,
       "address": null,
       "prefecture": null,
-      "city": null,
+      "city": "ザグレブ",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "ジェトロ",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": null,
@@ -35381,10 +35381,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-17T21:01:21.665Z",
-    "updatedAt": "2026-12-17T21:01:21.665Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-7b865a23d332",
@@ -35450,7 +35450,7 @@
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "株式会社JobRainbow",
     "officialUrl": "https://diaward.jobrainbow.jp/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/38460/268/38460-268-eed281bf3202155f7fde0fb4ce7e6582-1200x643.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -35467,10 +35467,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-18T21:00:35.191Z",
-    "updatedAt": "2026-12-18T21:00:35.191Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-c0d99133636d",
@@ -35531,10 +35531,10 @@
     "startAt": "2027-01-03T00:00:00+09:00",
     "endAt": "2027-01-03T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "ニセコ東急グラン・ヒラフスキー場 中腹レストラン「NEST813」",
       "address": null,
-      "prefecture": null,
-      "city": null,
+      "prefecture": "北海道",
+      "city": "倶知安町",
       "latitude": null,
       "longitude": null
     },
@@ -35555,10 +35555,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-18T21:00:35.191Z",
-    "updatedAt": "2026-12-18T21:00:35.191Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-dab6148747b9",
@@ -35598,33 +35598,33 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-18T21:00:35.191Z",
-    "updatedAt": "2026-12-18T21:00:35.191Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-0937c3254209",
     "slug": "e-0937c3254209",
-    "title": "新酒飲み比べ楽しもう 21~25日、宇都宮オリオンスクエアで飲食イベント",
-    "description": null,
+    "title": "HELLO！！MOON NIGHT",
+    "description": "栃木県内外の酒蔵が仕込んだしぼりたての新酒を、少量ずつ飲み比べできる夜の屋外飲食マーケットだ。ラーメンやブラジル料理、沖縄料理などの出店も日替わりで並び、仕事帰りに気軽に立ち寄れる。",
     "genres": [
       "sake"
     ],
     "eventTypes": [
       "market"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2026-12-21T00:00:00+09:00",
+    "endAt": "2026-12-25T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
+      "name": "宇都宮オリオンスクエア",
+      "address": "宇都宮市江野町",
       "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "city": "宇都宮市",
+      "latitude": 36.560249,
+      "longitude": 139.882233
     },
-    "organizer": null,
+    "organizer": "SAKE＿TO＿SAKEの星絵理子さんら実行委員会",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://soon.ismcdn.jp/mwimgs/d/6/1200wm/img_d61ea557c95b99204e1f0a3504dc496d102517.jpg",
@@ -35637,11 +35637,11 @@
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
+    "status": "scheduled",
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-18T21:00:35.191Z",
-    "updatedAt": "2026-12-18T21:00:35.191Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
@@ -35791,9 +35791,9 @@
     "startAt": null,
     "endAt": null,
     "venue": {
-      "name": null,
+      "name": "MY Shokudo Hall & Kitchen",
       "address": null,
-      "prefecture": null,
+      "prefecture": "東京都",
       "city": null,
       "latitude": null,
       "longitude": null
@@ -35815,10 +35815,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-19T20:05:54.066Z",
-    "updatedAt": "2026-12-19T20:05:54.066Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-9bb301964c3a",
@@ -35880,18 +35880,18 @@
     "venue": {
       "name": "都内某所",
       "address": null,
-      "prefecture": null,
+      "prefecture": "東京都",
       "city": null,
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "株式会社IR Robotics",
     "officialUrl": "https://www.irrobo-community.jp/event-details/cch-kokuwashachowokakomubenkyokai-shokujikai",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/54393/363/54393-363-a94fe4e7def049168774559ca8eae651-1920x1080.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "5,000円",
+    "isFree": false,
+    "reservationRequired": true,
     "sourceIds": [
       "src-451eb8a3bafe"
     ],
@@ -35902,10 +35902,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-20T20:31:40.758Z",
-    "updatedAt": "2026-12-20T20:31:40.758Z",
+    "updatedAt": "2026-12-22T03:23:37.548Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-2a1e2814640d",
