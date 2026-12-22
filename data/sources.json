@@ -27374,5 +27374,35 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-d7b1af66a765-official",
+    "sourceType": "official",
+    "url": "https://niigata-kankou.or.jp/event/detail_1867.html",
+    "title": "にいがた酒の陣2027",
+    "publisher": "にいがた観光ナビ",
+    "publishedAt": null,
+    "fetchedAt": "2026-12-22T05:28:03.904Z",
+    "contentHash": null,
+    "relatedEventIds": [
+      "evt-d7b1af66a765"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": null
+  },
+  {
+    "id": "src-9bb301964c3a-official",
+    "sourceType": "official",
+    "url": "https://hiroshima-fes.com/2027/",
+    "title": "広島ふるさと祭り2027",
+    "publisher": "広島ふるさと祭り実行委員会",
+    "publishedAt": null,
+    "fetchedAt": "2026-12-22T05:28:03.904Z",
+    "contentHash": null,
+    "relatedEventIds": [
+      "evt-9bb301964c3a"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": null
   }
 ]

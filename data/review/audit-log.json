@@ -13934,5 +13934,132 @@
       "updatedAt"
     ],
     "note": "統合して削除: evt-33b6e452f711（酒処 鍋小屋 2027 supported by ダイショー）"
+  },
+  {
+    "at": "2026-12-22T05:28:03.904Z",
+    "collection": "events",
+    "id": "evt-d7b1af66a765",
+    "action": "published",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer",
+      "officialUrl",
+      "ticketUrl",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "sourceIds",
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "新潟県の公式観光サイトで日程・会場・料金を確認。収集時の日程はチケット抽選の期間だったため修正"
+  },
+  {
+    "at": "2026-12-22T05:28:03.904Z",
+    "collection": "events",
+    "id": "evt-9bb301964c3a",
+    "action": "published",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "status",
+      "venue",
+      "organizer",
+      "officialUrl",
+      "ticketUrl",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "sourceIds",
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "公式サイトで日程・会場・料金を確認。都道府県を広島県から開催地の東京都に修正"
+  },
+  {
+    "at": "2026-12-22T05:28:03.904Z",
+    "collection": "events",
+    "id": "evt-2eeaf1857367",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "ウェブ検索で確認: 開催終了（11月22日・12月5日のMフェス）"
+  },
+  {
+    "at": "2026-12-22T05:28:03.904Z",
+    "collection": "events",
+    "id": "evt-4987ede7c0a0",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "ウェブ検索で確認: 開催終了（西武秋田店、12月1日〜13日）"
+  },
+  {
+    "at": "2026-12-22T05:28:03.904Z",
+    "collection": "events",
+    "id": "evt-d5e6c14a0471",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "ウェブ検索で確認: 交通安全の啓発イベントで、お酒のイベントではないため"
+  },
+  {
+    "at": "2026-12-22T05:28:03.904Z",
+    "collection": "events",
+    "id": "evt-3e84605273e8",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "ウェブ検索で確認: 開催終了。公開済みの evt-58ec6b246a0d と同じ催しの報道"
+  },
+  {
+    "at": "2026-12-22T05:28:03.904Z",
+    "collection": "events",
+    "id": "evt-b5466ac3e7b0",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "ウェブ検索で確認: 開催終了（12月12日・13日）。公開済みの evt-e61e79596d71 と同じ催しの記事"
+  },
+  {
+    "at": "2026-12-22T05:28:03.904Z",
+    "collection": "events",
+    "id": "evt-60a7b8798c79",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "ウェブ検索で確認: 将棋の竜王戦の祝賀会の記事で、一般の人が参加するお酒のイベントではないため"
+  },
+  {
+    "at": "2026-12-22T05:28:03.904Z",
+    "collection": "events",
+    "id": "evt-45123a59125d",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "ウェブ検索で確認: 開催終了（12月8日のイベントの報道）"
+  },
+  {
+    "at": "2026-12-22T05:28:03.904Z",
+    "collection": "events",
+    "id": "evt-00c0adda910b",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "ウェブ検索で確認: 開催終了（12月8日のイベントの報道）"
   }
 ]

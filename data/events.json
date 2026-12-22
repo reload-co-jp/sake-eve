@@ -28783,8 +28783,8 @@
   {
     "id": "evt-d7b1af66a765",
     "slug": "e-d7b1af66a765",
-    "title": "2027年も日本最大級、地酒の祭典『にいがた酒の陣2027』3月に朱鷺メッセにて開催",
-    "description": null,
+    "title": "にいがた酒の陣2027",
+    "description": "新潟県内の酒蔵が集まり、多彩な新潟清酒を試飲できる日本酒の祭典だ。会場限定の酒や新しい銘柄のお披露目もあり、新潟の食とともに味わえる。",
     "genres": [
       "sake"
     ],
@@ -28792,37 +28792,38 @@
       "festival",
       "tasting"
     ],
-    "startAt": "2027-01-05T00:00:00+09:00",
-    "endAt": "2027-01-12T23:59:00+09:00",
+    "startAt": "2027-03-13T00:00:00+09:00",
+    "endAt": "2027-03-14T23:59:00+09:00",
     "venue": {
-      "name": "「朱鷺メッセ」 展示ホール",
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "name": "朱鷺メッセ 展示ホール",
+      "address": "新潟県新潟市中央区万代島6-1",
+      "prefecture": "新潟県",
+      "city": "新潟市",
+      "latitude": 37.927155,
+      "longitude": 139.060684
     },
-    "organizer": null,
-    "officialUrl": "https://eplus.jp/sakenojin/",
-    "ticketUrl": null,
+    "organizer": "にいがた酒の陣実行委員会",
+    "officialUrl": "https://www.niigata-sake.or.jp/sakenojin/",
+    "ticketUrl": "https://eplus.jp/sakenojin/",
     "imageUrl": "https://spice.eplus.jp/images/Ci2u31huyZFx1UntBH1zurZawEhTRszu7hjBAJ1lBBiHRzCP5PYFZGisrFtp7Odh",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "Aチケット（指定座席あり）5,500円／Bチケット（座席なし）3,800円",
+    "isFree": false,
+    "reservationRequired": true,
     "sourceIds": [
-      "src-d7b1af66a765"
+      "src-d7b1af66a765",
+      "src-d7b1af66a765-official"
     ],
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-08T05:37:09.263Z",
-    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-22T05:28:03.904Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-2eeaf1857367",
@@ -28862,10 +28863,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-08T05:37:09.263Z",
-    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-22T05:28:03.904Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-771b2ffb32fa",
@@ -28949,10 +28950,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-08T05:37:09.263Z",
-    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-22T05:28:03.904Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-9bdab736b9c4",
@@ -29078,10 +29079,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-08T05:37:09.263Z",
-    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-22T05:28:03.904Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-3e84605273e8",
@@ -29121,10 +29122,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-08T05:37:09.263Z",
-    "updatedAt": "2026-12-08T05:37:09.263Z",
+    "updatedAt": "2026-12-22T05:28:03.904Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-c28f71bbaad2",
@@ -31001,10 +31002,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T05:28:03.904Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-ea58d97002c4",
@@ -31089,10 +31090,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T05:28:03.904Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-45123a59125d",
@@ -31132,10 +31133,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T05:28:03.904Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-00c0adda910b",
@@ -31175,10 +31176,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-10T06:39:59.913Z",
-    "updatedAt": "2026-12-10T06:39:59.913Z",
+    "updatedAt": "2026-12-22T05:28:03.904Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-74825f55c4d5",
@@ -35781,8 +35782,8 @@
   {
     "id": "evt-9bb301964c3a",
     "slug": "e-9bb301964c3a",
-    "title": "新年の上野公園で広島グルメ三昧!「広島ふるさと祭り2027」入場無料で開催、日本酒100銘柄利き酒チケは12/27まで販売の早割チケがおトク?",
-    "description": null,
+    "title": "広島ふるさと祭り2027",
+    "description": "広島のご当地グルメと日本酒100銘柄の利き酒を楽しめる催しだ。お好み焼きや尾道ラーメンが並び、直径2メートルの大鍋で作る牡蠣汁やステージも用意される。",
     "genres": [
       "sake"
     ],
@@ -35790,37 +35791,38 @@
       "festival",
       "tasting"
     ],
-    "startAt": null,
-    "endAt": null,
+    "startAt": "2027-01-08T00:00:00+09:00",
+    "endAt": "2027-01-11T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
-      "prefecture": "広島県",
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "name": "上野恩賜公園 噴水広場",
+      "address": "東京都台東区上野公園5-20",
+      "prefecture": "東京都",
+      "city": "台東区",
+      "latitude": 35.714279,
+      "longitude": 139.773529
     },
-    "organizer": null,
-    "officialUrl": null,
-    "ticketUrl": null,
+    "organizer": "広島ふるさと祭り実行委員会",
+    "officialUrl": "https://hiroshima-fes.com/2027/",
+    "ticketUrl": "https://peatix.com/event/5299729",
     "imageUrl": null,
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "入場無料（利き酒は前売2,500円〜、当日3,000円）",
+    "isFree": true,
+    "reservationRequired": false,
     "sourceIds": [
-      "src-9bb301964c3a"
+      "src-9bb301964c3a",
+      "src-9bb301964c3a-official"
     ],
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
-    "status": "unknown",
-    "verificationStatus": "needs_review",
+    "status": "scheduled",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-19T20:05:54.066Z",
-    "updatedAt": "2026-12-19T20:05:54.066Z",
+    "updatedAt": "2026-12-22T05:28:03.904Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-451eb8a3bafe",
