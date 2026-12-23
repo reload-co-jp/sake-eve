@@ -3563,5 +3563,51 @@
     },
     "validationErrors": [],
     "written": true
+  },
+  {
+    "startedAt": "2026-12-23T21:49:46.017Z",
+    "finishedAt": "2026-12-23T21:54:37.347Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得30件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://natalie.mu/music/news/704437: HTTP 405: https://natalie.mu/music/news/704437 / 詳細取得失敗 https://www.sbbit.jp/article/cont1/189446: アクセス制限 (HTTP 403) のため中止: https://www.sbbit.jp/article/cont1/189446 / 詳細取得失敗 https://www.gamer.ne.jp/news/202612220068/: アクセス制限 (HTTP 403) のため中止: https://www.gamer.ne.jp/news/202612220068/ / 詳細取得27件 / 失敗3件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 292,
+      "duplicateUrl": 4,
+      "added": 4,
+      "needsReview": 3,
+      "autoPublished": 1,
+      "duplicateCandidates": 0,
+      "autoHidden": 0,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 2
+    },
+    "validationErrors": [],
+    "written": true
   }
 ]

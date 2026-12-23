@@ -27532,5 +27532,135 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-b62e33e02dc3",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000054.000095143.html",
+    "title": "プロシェアリング4周年感謝祭＆成長企業交流会を1月20日に渋谷で開催｜参加費無料・1社2名まで",
+    "publisher": "株式会社Full Bet Group",
+    "publishedAt": "2026-12-23T11:30:01+09:00",
+    "fetchedAt": "2026-12-23T21:54:19.645Z",
+    "contentHash": "8e017933e5fe0882dfa3b4235bec4c94609a0c6d9e6d55cc65cd9746eef81017",
+    "relatedEventIds": [
+      "evt-b62e33e02dc3"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "festival",
+        "seminar"
+      ],
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-20",
+      "dateSource": "label",
+      "venueName": "東京カルチャーカルチャー 4F(渋谷)",
+      "address": "〒150-0002 東京都渋谷区渋谷1丁目23−16 cocoti SHIBUYA 4F",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "officialUrl": "https://helpful-elf-f3a03d.netlify.app/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-c04c51e94761",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000027.000155075.html",
+    "title": "2月8日開催、宇宙産業カンファレンス「SpaceLINK Conference 2027」登壇者・プログラムを発表",
+    "publisher": "株式会社SpaceBlast",
+    "publishedAt": "2026-12-23T10:10:01+09:00",
+    "fetchedAt": "2026-12-23T21:54:19.645Z",
+    "contentHash": "93156b287821bb7e4877b15c5f773c88a729675c3bc95658ebded59071aec63e",
+    "relatedEventIds": [
+      "evt-c04c51e94761"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "festival",
+        "seminar"
+      ],
+      "startDate": "2027-02-08",
+      "endDate": "2027-02-08",
+      "dateSource": "text",
+      "venueName": null,
+      "address": "〒101-0051 東京都千代田区神田神保町1-105 神保町三井ビルディング19階",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "officialUrl": "https://prtimes.jp/main/html/rd/p/000000019.000155075.html",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-7fc169db85de",
+    "sourceType": "news",
+    "url": "http://www.shonai-nippo.co.jp/cgi/ad/day.cgi?p=2026:12:24:16943",
+    "title": "サンタさんに年賀状託す 酒田郵便局恒例イベント 園児が家族へメッセージ 投函後プレゼントもらい笑顔いっぱい",
+    "publisher": "荘内日報",
+    "publishedAt": "2026-12-23T05:03:52.000Z",
+    "fetchedAt": "2026-12-23T21:54:19.645Z",
+    "contentHash": "60481a6a1b0f29672b0219cd14a39c6c7c189ca6cd3aa5531fab664878a92c21",
+    "relatedEventIds": [
+      "evt-7fc169db85de"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-83076aeab4e9",
+    "sourceType": "news",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3176620?display=1",
+    "title": "「西条を知らない…」担当者の危機感から実現!三大酒どころの 灘・伏見・西条が東京で異例の合同PRイベントを開催",
+    "publisher": "TBS NEWS DIG",
+    "publishedAt": "2026-12-22T22:00:00.000Z",
+    "fetchedAt": "2026-12-23T21:54:19.645Z",
+    "contentHash": "4f583df99b7cb54a17ef6eff31d14ffc47b041336d5118c3e4df65336b15eea9",
+    "relatedEventIds": [
+      "evt-83076aeab4e9"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tasting"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": "東京都",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]
