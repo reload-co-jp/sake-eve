@@ -27662,5 +27662,167 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-4ed26ffa1e9e",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000063.000082001.html",
+    "title": "全国の人事責任者が一堂に会し、人事の未来や人・組織・事業の成長を考えるイベント　第7回「ＨＲラウンドテーブル」1月19日開催！",
+    "publisher": "株式会社ＨＲビジョン",
+    "publishedAt": "2026-12-24T12:00:02+09:00",
+    "fetchedAt": "2026-12-24T21:54:16.968Z",
+    "contentHash": "ac88eb7c6fe3ada8c26fac92dcf781853e1cda2aabe09be112d0651feaae9238",
+    "relatedEventIds": [
+      "evt-4ed26ffa1e9e"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-01-19",
+      "endDate": "2027-01-19",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://jinjibu.jp/hr-roundtable/202702/meeting-entry/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-a0e51f7e32f1",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000001071.000071317.html",
+    "title": "競馬専門サイト「馬トク」が年末年始大感謝祭を開催！年額プランが9,680円（税込）　通常より1,760円お得に",
+    "publisher": "株式会社報知新聞社",
+    "publishedAt": "2026-12-24T11:00:02+09:00",
+    "fetchedAt": "2026-12-24T21:54:16.968Z",
+    "contentHash": "89d96b359cba82236697c409927c526edbdeca3a1a7e8aad87fcb029494634b4",
+    "relatedEventIds": [
+      "evt-a0e51f7e32f1"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-18",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-76c9e11d7c34",
+    "sourceType": "news",
+    "url": "https://www.4gamer.net/games/002/G100266/20261224033/",
+    "title": "「PUKEY GODDESS SHOT TRICK」,酒の悪魔「ファム・スール」1/7スケールフィギュアのデコマスを12月26日から開催のPOP UP STOREで展示",
+    "publisher": "4Gamer.net",
+    "publishedAt": "2026-12-24T10:48:09.000Z",
+    "fetchedAt": "2026-12-24T21:54:16.968Z",
+    "contentHash": "448a1fa9ffb1426a2d6ffee562ebbe3f6beba42acffae3b592d47f5bfa2f0370",
+    "relatedEventIds": [
+      "evt-76c9e11d7c34"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "cocktail"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-8d664bddfa34",
+    "sourceType": "news",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3180845?display=1",
+    "title": "「新潟フードテックタウン」誕生へ機運醸成 長岡でも初のコミュニティイベント 日本酒の海外展開や食品関連スタートアップの成長に期待",
+    "publisher": "TBS NEWS DIG",
+    "publishedAt": "2026-12-24T09:27:00.000Z",
+    "fetchedAt": "2026-12-24T21:54:16.968Z",
+    "contentHash": "6616d7d603c83b6d01406a436ad02a9f1a8b4636b89e5c40d5490ff4f28ab195",
+    "relatedEventIds": [
+      "evt-8d664bddfa34"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": "新潟県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-e655954f26b7",
+    "sourceType": "news",
+    "url": "http://spice.eplus.jp/articles/351476",
+    "title": "toeが出演決定、福岡の音楽酒場TRESOLが15周年記念ライブをDRUM LOGOSで開催",
+    "publisher": "SPICE",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "fetchedAt": "2026-12-24T21:54:16.968Z",
+    "contentHash": "c791a7d0b907bcb3533b5c1ce02999f5c69c4921c5fd5ae24287ef972f822427",
+    "relatedEventIds": [
+      "evt-e655954f26b7"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "tour"
+      ],
+      "startDate": "2027-03-17",
+      "endDate": "2027-03-17",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": "福岡県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-b190b6b9fa27"
+      ]
+    }
   }
 ]

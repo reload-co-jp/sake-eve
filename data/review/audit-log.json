@@ -14122,5 +14122,15 @@
       "publication"
     ],
     "note": "auto: 収集時の自動公開"
+  },
+  {
+    "at": "2026-12-24T21:54:16.968Z",
+    "collection": "events",
+    "id": "evt-7fc169db85de",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
   }
 ]

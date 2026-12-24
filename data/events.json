@@ -36252,10 +36252,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-23T21:54:19.645Z",
-    "updatedAt": "2026-12-23T21:54:19.645Z",
+    "updatedAt": "2026-12-24T21:54:16.968Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-83076aeab4e9",
@@ -36296,6 +36296,221 @@
     "lastVerifiedAt": null,
     "createdAt": "2026-12-23T21:54:19.645Z",
     "updatedAt": "2026-12-23T21:54:19.645Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-4ed26ffa1e9e",
+    "slug": "e-4ed26ffa1e9e",
+    "title": "全国の人事責任者が一堂に会し、人事の未来や人・組織・事業の成長を考えるイベント　第7回「ＨＲラウンドテーブル」1月19日開催！",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2027-01-19T00:00:00+09:00",
+    "endAt": "2027-01-19T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://jinjibu.jp/hr-roundtable/202702/meeting-entry/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/82001/63/82001-63-27f88771b72dace8a5c334bf071d2be9-1200x685.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-4ed26ffa1e9e"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-24T21:54:16.968Z",
+    "updatedAt": "2026-12-24T21:54:16.968Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-a0e51f7e32f1",
+    "slug": "e-a0e51f7e32f1",
+    "title": "競馬専門サイト「馬トク」が年末年始大感謝祭を開催！年額プランが9,680円（税込）　通常より1,760円お得に",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2027-01-18T00:00:00+09:00",
+    "endAt": "2027-01-18T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/71317/1071/71317-1071-b2f4a2adcf1fc70ab3d5f7f2e520949a-1000x600.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-a0e51f7e32f1"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-24T21:54:16.968Z",
+    "updatedAt": "2026-12-24T21:54:16.968Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-76c9e11d7c34",
+    "slug": "e-76c9e11d7c34",
+    "title": "「PUKEY GODDESS SHOT TRICK」,酒の悪魔「ファム・スール」1/7スケールフィギュアのデコマスを12月26日から開催のPOP UP STOREで展示",
+    "description": null,
+    "genres": [
+      "cocktail"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-26T00:00:00+09:00",
+    "endAt": "2026-12-26T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://www.4gamer.net/games/002/G100266/20261224033/SS/002.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-76c9e11d7c34"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-24T21:54:16.968Z",
+    "updatedAt": "2026-12-24T21:54:16.968Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-8d664bddfa34",
+    "slug": "e-8d664bddfa34",
+    "title": "「新潟フードテックタウン」誕生へ機運醸成 長岡でも初のコミュニティイベント 日本酒の海外展開や食品関連スタートアップの成長に期待",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "新潟県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/b/4/1200w/img_b44eb84f541934ca0e01899008e5aa491026669.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-8d664bddfa34"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-24T21:54:16.968Z",
+    "updatedAt": "2026-12-24T21:54:16.968Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-e655954f26b7",
+    "slug": "e-e655954f26b7",
+    "title": "toeが出演決定、福岡の音楽酒場TRESOLが15周年記念ライブをDRUM LOGOSで開催",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "tour"
+    ],
+    "startAt": "2027-03-17T00:00:00+09:00",
+    "endAt": "2027-03-17T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "福岡県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": null,
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-e655954f26b7"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-24T21:54:16.968Z",
+    "updatedAt": "2026-12-24T21:54:16.968Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
