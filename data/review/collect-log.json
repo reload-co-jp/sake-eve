@@ -3655,5 +3655,51 @@
     },
     "validationErrors": [],
     "written": true
+  },
+  {
+    "startedAt": "2026-12-25T21:49:49.124Z",
+    "finishedAt": "2026-12-25T21:54:10.465Z",
+    "dryRun": false,
+    "sources": [
+      {
+        "id": "prtimes",
+        "status": "ok",
+        "items": 200,
+        "message": "詳細取得25件"
+      },
+      {
+        "id": "prtimes_search",
+        "status": "skipped",
+        "items": 0,
+        "message": "6時間ごとに実行（今回は対象外）"
+      },
+      {
+        "id": "ceek_news",
+        "status": "ok",
+        "items": 100,
+        "message": "詳細取得失敗 https://www.gamer.ne.jp/news/202612250073/: アクセス制限 (HTTP 403) のため中止: https://www.gamer.ne.jp/news/202612250073/ / 詳細取得失敗 http://spice.eplus.jp/articles/351536: アクセス制限 (HTTP 403) のため中止: http://spice.eplus.jp/articles/351536 / 詳細取得失敗 https://markezine.jp/article/detail/78429: アクセス制限 (HTTP 403) のため中止: https://markezine.jp/article/detail/78429 / 詳細取得26件 / 失敗3件"
+      },
+      {
+        "id": "google_news",
+        "status": "skipped",
+        "items": 0,
+        "message": "Google News RSSはフィード内で「personal feed reader での個人的・非商用利用専用、それ以外の利用は禁止」と明記され、robots.txtも /rss を許可していないため。利用許諾を得た場合のみ有効化する。"
+      }
+    ],
+    "stats": {
+      "fetched": 300,
+      "irrelevant": 290,
+      "duplicateUrl": 4,
+      "added": 6,
+      "needsReview": 4,
+      "autoPublished": 0,
+      "duplicateCandidates": 1,
+      "autoHidden": 3,
+      "autoReviewed": 0,
+      "summarized": 0,
+      "geocoded": 2
+    },
+    "validationErrors": [],
+    "written": true
   }
 ]

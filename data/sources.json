@@ -27824,5 +27824,203 @@
         "evt-b190b6b9fa27"
       ]
     }
+  },
+  {
+    "id": "src-3ae0db29e5a6",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000489.000019847.html",
+    "title": "StockForce、17LIVEオフィスでライバー交流会を開催",
+    "publisher": "株式会社KIRINZ",
+    "publishedAt": "2026-12-25T12:00:02+09:00",
+    "fetchedAt": "2026-12-25T21:53:55.035Z",
+    "contentHash": "ff1e8371fa4f19afdfe64ed50ee32ef3a982a923993cbc2b8424dec1f61e18f4",
+    "relatedEventIds": [
+      "evt-3ae0db29e5a6"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "whisky",
+        "gin"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-11-28",
+      "endDate": "2026-11-28",
+      "dateSource": "label",
+      "venueName": "17LIVEオフィス",
+      "address": "高知県吾川郡仁淀川町竹ノ谷18-2",
+      "prefecture": "高知県",
+      "city": "吾川郡",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-e29a7cfe5ab0",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000416.000015060.html",
+    "title": "【２月15日～19日】TWOSTONE AIvita、AIで前提が変わる中、次の成長の描き方を問う過去最大規模・５日間のハイブリッドカンファレンス「MARKETING LEADERS WEEK」開催",
+    "publisher": "株式会社TWOSTONE&Sons",
+    "publishedAt": "2026-12-25T11:00:02+09:00",
+    "fetchedAt": "2026-12-25T21:53:55.035Z",
+    "contentHash": "8b85af579ccc29993ddd01d441f0d1be3c426aa4bef3c423cf1d4e18a7dd6cca",
+    "relatedEventIds": [
+      "evt-e29a7cfe5ab0"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "festival",
+        "seminar"
+      ],
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-19",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://info.excite.co.jp/",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-8170098d6d25",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000243.000021425.html",
+    "title": "【SNSで売上・集客は伸びない】SNS総フォロワー50万人超の令和の虎・榊󠄀原清一が断言！LGF・光聖特別合同SNS勉強会開催レポートにて、AI時代に視聴数61倍を生む一次情報と経営戦略の極意を解説",
+    "publisher": "株式会社EMOLVA",
+    "publishedAt": "2026-12-24T19:00:02+09:00",
+    "fetchedAt": "2026-12-25T21:53:55.035Z",
+    "contentHash": "3222fe51c30a59edb824368077b31f8c3be94b3e1e5f467f6bed432184437ad4",
+    "relatedEventIds": [
+      "evt-8170098d6d25"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-07",
+      "dateSource": "label",
+      "venueName": null,
+      "address": "東京都中央区日本橋富沢町10-14 日本橋BSビル4階",
+      "prefecture": "東京都",
+      "city": "中央区",
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-9908a2563f07",
+    "sourceType": "news",
+    "url": "https://www.inside-games.jp/article/2026/12/25/193353.html",
+    "title": "酒の悪魔「ファム・スール」とのワンナイトを現実でも!『PUKEY GODDESS SHOT TRICK』初の単独ポップアップストアが横浜で開催",
+    "publisher": "インサイド",
+    "publishedAt": "2026-12-25T09:25:02.000Z",
+    "fetchedAt": "2026-12-25T21:53:55.035Z",
+    "contentHash": "9546a483599b9e31a0b7e02712b3d7390daac031e9a26b0700c23682bb9fc176",
+    "relatedEventIds": [
+      "evt-9908a2563f07"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": "神奈川県",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-76c9e11d7c34"
+      ]
+    }
+  },
+  {
+    "id": "src-1b74903020a6",
+    "sourceType": "news",
+    "url": "https://www.newsweekjapan.jp/articles/-/344164",
+    "title": "神田明神の日本文化発信拠点で、「伝統的酒造り」ユネスコ無形文化遺産登録記念イベントを開催",
+    "publisher": "ニューズウィーク日本版 オフィシャルサイト",
+    "publishedAt": "2026-12-25T03:30:00.000Z",
+    "fetchedAt": "2026-12-25T21:53:55.035Z",
+    "contentHash": "6ff6ac4601df7fd549365b60bf0d4a567a7bdc1109f48578f6a3ab26a40d68b6",
+    "relatedEventIds": [
+      "evt-1b74903020a6"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "tasting",
+        "seminar",
+        "tour"
+      ],
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-8f8721577b9d",
+    "sourceType": "news",
+    "url": "https://www.nikkan-gendai.com/articles/view/geino/397062",
+    "title": "ファン殺到でイベント会場が大混乱…純烈・酒井一圭が明かした弟分モナキの全国24場出禁!?の舞台裏",
+    "publisher": "日刊ゲンダイDIGITAL",
+    "publishedAt": "2026-12-25T01:30:00.000Z",
+    "fetchedAt": "2026-12-25T21:53:55.035Z",
+    "contentHash": "70c8111e7f6d4c89247d037a035de3abf9d09f035300e8ccf3d67e482ab080b5",
+    "relatedEventIds": [
+      "evt-8f8721577b9d"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-07-20",
+      "endDate": "2027-07-20",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]

@@ -36514,5 +36514,267 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
+  },
+  {
+    "id": "evt-3ae0db29e5a6",
+    "slug": "e-3ae0db29e5a6",
+    "title": "StockForce、17LIVEオフィスでライバー交流会を開催",
+    "description": null,
+    "genres": [
+      "whisky",
+      "gin"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-11-28T00:00:00+09:00",
+    "endAt": "2026-11-28T23:59:00+09:00",
+    "venue": {
+      "name": "17LIVEオフィス",
+      "address": "高知県吾川郡仁淀川町竹ノ谷18-2",
+      "prefecture": "高知県",
+      "city": "吾川郡",
+      "latitude": 33.616249,
+      "longitude": 133.150406
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/19847/489/19847-489-74982c91b21cdfea096173b6b97df755-1200x675.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-3ae0db29e5a6"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-25T21:53:55.035Z",
+    "updatedAt": "2026-12-25T21:53:55.035Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-e29a7cfe5ab0",
+    "slug": "e-e29a7cfe5ab0",
+    "title": "【２月15日～19日】TWOSTONE AIvita、AIで前提が変わる中、次の成長の描き方を問う過去最大規模・５日間のハイブリッドカンファレンス「MARKETING LEADERS WEEK」開催",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "festival",
+      "seminar"
+    ],
+    "startAt": "2027-02-15T00:00:00+09:00",
+    "endAt": "2027-02-19T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://info.excite.co.jp/",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/15060/416/15060-416-f32847b8b9bbe79f32cb740897cb7833-1999x1126.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-e29a7cfe5ab0"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-25T21:53:55.035Z",
+    "updatedAt": "2026-12-25T21:53:55.035Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-8170098d6d25",
+    "slug": "e-8170098d6d25",
+    "title": "【SNSで売上・集客は伸びない】SNS総フォロワー50万人超の令和の虎・榊󠄀原清一が断言！LGF・光聖特別合同SNS勉強会開催レポートにて、AI時代に視聴数61倍を生む一次情報と経営戦略の極意を解説",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-07T00:00:00+09:00",
+    "endAt": "2026-12-07T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": "東京都中央区日本橋富沢町10-14 日本橋BSビル4階",
+      "prefecture": "東京都",
+      "city": "中央区",
+      "latitude": 35.689651,
+      "longitude": 139.782532
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/21425/243/21425-243-e3da12c7be049c32e141b519fef3b398-1835x857.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-8170098d6d25"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "unverified",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-25T21:53:55.035Z",
+    "updatedAt": "2026-12-25T21:53:55.035Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-9908a2563f07",
+    "slug": "e-9908a2563f07",
+    "title": "酒の悪魔「ファム・スール」とのワンナイトを現実でも!『PUKEY GODDESS SHOT TRICK』初の単独ポップアップストアが横浜で開催",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2026-12-26T00:00:00+09:00",
+    "endAt": "2026-12-26T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "神奈川県",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://www.inside-games.jp/imgs/ogp_f/1826233.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-9908a2563f07"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-25T21:53:55.035Z",
+    "updatedAt": "2026-12-25T21:53:55.035Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-1b74903020a6",
+    "slug": "e-1b74903020a6",
+    "title": "神田明神の日本文化発信拠点で、「伝統的酒造り」ユネスコ無形文化遺産登録記念イベントを開催",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "tasting",
+      "seminar",
+      "tour"
+    ],
+    "startAt": "2026-12-06T00:00:00+09:00",
+    "endAt": "2026-12-06T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/6/6/1200x/img_66c181e5978b8e6e91ccf2f8439fc7b8207534.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-1b74903020a6"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-25T21:53:55.035Z",
+    "updatedAt": "2026-12-25T21:53:55.035Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-8f8721577b9d",
+    "slug": "e-8f8721577b9d",
+    "title": "ファン殺到でイベント会場が大混乱…純烈・酒井一圭が明かした弟分モナキの全国24場出禁!?の舞台裏",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2027-07-20T00:00:00+09:00",
+    "endAt": "2027-07-20T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://www.nikkan-gendai.com/img/article/000/397/062/7d120bec67d89a811c8b6ee57409346320261217122958710.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-8f8721577b9d"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-25T21:53:55.035Z",
+    "updatedAt": "2026-12-25T21:53:55.035Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
   }
 ]
