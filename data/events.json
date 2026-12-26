@@ -36424,10 +36424,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-24T21:54:16.968Z",
-    "updatedAt": "2026-12-24T21:54:16.968Z",
+    "updatedAt": "2026-12-26T20:43:15.804Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-8d664bddfa34",
@@ -36684,10 +36684,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-25T21:53:55.035Z",
-    "updatedAt": "2026-12-25T21:53:55.035Z",
+    "updatedAt": "2026-12-26T20:43:15.804Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-1b74903020a6",
@@ -36776,5 +36776,134 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
+  },
+  {
+    "id": "evt-c0fe0f331250",
+    "slug": "e-c0fe0f331250",
+    "title": "『TRANSIT 62号 ジョージア・アルメニア・アゼルバイジャン コーカサスが呼んでいる！』読書会開催のお知らせ",
+    "description": null,
+    "genres": [
+      "wine"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2013-05-10T00:00:00+09:00",
+    "endAt": "2013-05-10T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": "https://x.gd/EN1No",
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/183816/74/183816-74-a0b82086a4c03869db5d516783d20408-2400x1350.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-c0fe0f331250"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-26T20:43:15.804Z",
+    "updatedAt": "2026-12-26T20:43:15.804Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-b9359fb34c8e",
+    "slug": "e-b9359fb34c8e",
+    "title": "大阪・蛍池から石橋、豊中へ！市をまたいだ阪急沿線3駅で、70店舗がつながる79日間の飲み歩きイベント「飲みにいきたい！2027」が１月12日に開幕",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2027-01-12T00:00:00+09:00",
+    "endAt": "2027-01-12T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "大阪府",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/160197/7/160197-7-a4679121998a53fe26033359a4cda00b-1055x1491.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-b9359fb34c8e"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-26T20:43:15.804Z",
+    "updatedAt": "2026-12-26T20:43:15.804Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-eea07a9e33f4",
+    "slug": "e-eea07a9e33f4",
+    "title": "漫画『ぼっち・ざ・ろっく!外伝 廣井きくりの深酒日記』最新刊8巻。“おにころ\"の聖地・日本盛を取材した“大人の社会科見学回\"も収録(ネタバレあり)",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "tour"
+    ],
+    "startAt": "2026-12-24T00:00:00+09:00",
+    "endAt": "2026-12-24T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://cimg.kgl-systems.io/camion/files/97969/ogp_BWJC.jpg?x=1280",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-eea07a9e33f4"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-26T20:43:15.804Z",
+    "updatedAt": "2026-12-26T20:43:15.804Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
   }
 ]

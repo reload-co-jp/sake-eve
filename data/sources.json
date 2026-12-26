@@ -28022,5 +28022,101 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-c0fe0f331250",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000074.000183816.html",
+    "title": "『TRANSIT 62号 ジョージア・アルメニア・アゼルバイジャン コーカサスが呼んでいる！』読書会開催のお知らせ",
+    "publisher": "AIマネー大学株式会社",
+    "publishedAt": "2026-12-26T11:00:01+09:00",
+    "fetchedAt": "2026-12-26T20:43:15.804Z",
+    "contentHash": "f3b23b23529ead334b9298955ef603d8acfd6a9939ba316ed502adb7eedf9eae",
+    "relatedEventIds": [
+      "evt-c0fe0f331250"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "wine"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2013-05-10",
+      "endDate": "2013-05-10",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": "https://x.gd/EN1No",
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-b9359fb34c8e",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000007.000160197.html",
+    "title": "大阪・蛍池から石橋、豊中へ！市をまたいだ阪急沿線3駅で、70店舗がつながる79日間の飲み歩きイベント「飲みにいきたい！2027」が１月12日に開幕",
+    "publisher": "発酵と味噌と麺　みつか坊主",
+    "publishedAt": "2026-12-24T09:00:02+09:00",
+    "fetchedAt": "2026-12-26T20:43:15.804Z",
+    "contentHash": "d288d5c4053fa72e40810d6dab80626710a801ef2df2d62de1c3c53f2ceaa28b",
+    "relatedEventIds": [
+      "evt-b9359fb34c8e"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-12",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": "大阪府",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-eea07a9e33f4",
+    "sourceType": "news",
+    "url": "https://dengekionline.com/article/202612/97969",
+    "title": "漫画『ぼっち・ざ・ろっく!外伝 廣井きくりの深酒日記』最新刊8巻。“おにころ\"の聖地・日本盛を取材した“大人の社会科見学回\"も収録(ネタバレあり)",
+    "publisher": "電撃オンライン",
+    "publishedAt": "2026-12-26T01:20:00.000Z",
+    "fetchedAt": "2026-12-26T20:43:15.804Z",
+    "contentHash": "a33186eebac9e40e83ef47834667b9872cfb1fdd523a9ecaa1907784ec8f1b9c",
+    "relatedEventIds": [
+      "evt-eea07a9e33f4"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "tour"
+      ],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]
