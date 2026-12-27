@@ -14202,5 +14202,141 @@
       "publication"
     ],
     "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-27T12:28:51.656Z",
+    "collection": "events",
+    "id": "evt-b7f83b113fc4",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: ドラマ「ワカコ酒 Season10」の記者会見の様子と放送情報を伝える記事であり、一般の人が参加できるこれから開催のお酒のイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-12-27T12:28:51.656Z",
+    "collection": "events",
+    "id": "evt-c04c51e94761",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-12-27T12:28:51.656Z",
+    "collection": "events",
+    "id": "evt-c04c51e94761",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 宇宙産業とAIをテーマにしたビジネスカンファレンスであり、お酒を楽しむことや学ぶことを目的としたイベントではないため。"
+  },
+  {
+    "at": "2026-12-27T12:28:51.656Z",
+    "collection": "events",
+    "id": "evt-4ed26ffa1e9e",
+    "action": "update",
+    "changedFields": [
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-27T12:28:51.656Z",
+    "collection": "events",
+    "id": "evt-4ed26ffa1e9e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 人事責任者を対象に人と組織の課題を議論するビジネスイベントであり、お酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-27T12:28:51.656Z",
+    "collection": "events",
+    "id": "evt-a0e51f7e32f1",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: 競馬専門サイト「馬トク」の年額プランを割引販売するキャンペーンの告知であり、一般の人が参加するお酒のイベントではないため。"
+  },
+  {
+    "at": "2026-12-27T12:28:51.656Z",
+    "collection": "events",
+    "id": "evt-e29a7cfe5ab0",
+    "action": "update",
+    "changedFields": [
+      "venue",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（venue.name, venue.address, venue.prefecture, venue.city, price, isFree, reservationRequired, organizer）"
+  },
+  {
+    "at": "2026-12-27T12:28:51.656Z",
+    "collection": "events",
+    "id": "evt-e29a7cfe5ab0",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: マーケティング担当者向けのビジネスカンファレンスの開催告知であり、お酒を楽しむイベントではないため。"
+  },
+  {
+    "at": "2026-12-27T12:28:51.656Z",
+    "collection": "events",
+    "id": "evt-8f8721577b9d",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto-review: コーラスグループのモナキがボートレース場で行った過去のイベントの混乱を伝える芸能記事であり、これから開催されるお酒のイベントの告知ではないため。"
+  },
+  {
+    "at": "2026-12-27T12:28:51.656Z",
+    "collection": "events",
+    "id": "evt-b9359fb34c8e",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description",
+      "venue",
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "note": "auto-review: 出典から入力（title, description, venue.name, venue.city, price, isFree, organizer）"
+  },
+  {
+    "at": "2026-12-27T12:30:25.418Z",
+    "collection": "events",
+    "id": "evt-b9359fb34c8e",
+    "action": "update",
+    "changedFields": [
+      "endAt"
+    ],
+    "note": "出典と照合: 終了日を3月31日に修正"
+  },
+  {
+    "at": "2026-12-27T12:30:25.624Z",
+    "collection": "events",
+    "id": "evt-b9359fb34c8e",
+    "action": "published",
+    "changedFields": [
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "auto-review: 出典で日程・会場・都道府県を確認"
   }
 ]
