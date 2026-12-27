@@ -28134,5 +28134,103 @@
     ],
     "processingStatus": "processed",
     "extractedFields": null
+  },
+  {
+    "id": "src-306b6e1615c0",
+    "sourceType": "news",
+    "url": "https://www.uhb.jp/news/single.html?id=64517",
+    "title": "「お前らみんなクソだろ」42歳職員がイベント打ち上げで部下に暴言『パワーハラスメント』当時は酒を飲んで酔っていた…道庁が懲戒処分 〈北海道〉",
+    "publisher": "UHB：北海道文化放送",
+    "publishedAt": "2026-12-27T10:30:00.000Z",
+    "fetchedAt": "2026-12-27T21:19:22.270Z",
+    "contentHash": "0acb69f674e41e988256ebdd494243fa5d5a0a6ffb7177846f3013326fadf6c3",
+    "relatedEventIds": [
+      "evt-306b6e1615c0"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": "北海道",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-9382d3c827a7",
+    "sourceType": "news",
+    "url": "https://www.fnn.jp/articles/-/1179885",
+    "title": "「お前らみんなクソだろ」42歳職員がイベント打ち上げで部下に暴言『パワーハラスメント』当時は酒を飲んで酔っていた…道庁が懲戒処分 〈北海道〉",
+    "publisher": "FNNプライムオンライン",
+    "publishedAt": "2026-12-27T10:30:00.000Z",
+    "fetchedAt": "2026-12-27T21:19:22.270Z",
+    "contentHash": "52ff03364f530114fc2c1cb764d6f446f9c2a723d2a1b3ad06f53d95cc164e81",
+    "relatedEventIds": [
+      "evt-9382d3c827a7"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": "北海道",
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": [
+        "evt-306b6e1615c0"
+      ]
+    }
+  },
+  {
+    "id": "src-fb97e9a8177d",
+    "sourceType": "news",
+    "url": "https://www.moviecollection.jp/news/321497/",
+    "title": "永野芽郁、撮影中のお酒事情を告白「ホントは飲みたいです(笑)」台湾イベントでファンと乾杯",
+    "publisher": "ムビコレ | 映画・エンタメ情報サイト - エンタメでもっと毎日を楽しく、素晴らしく！映画好きのためのこだわり記事、映画ニュース、動画ニュース、プレゼント、インタビュー、コラム、レビュー。大人女子向け記事も沢山、占いも！",
+    "publishedAt": "2026-12-26T23:11:54.000Z",
+    "fetchedAt": "2026-12-27T21:19:22.270Z",
+    "contentHash": "e3c9bc083bd43ed6e6956faec23f6829fd51df0e549f1fadda425f35f512123d",
+    "relatedEventIds": [
+      "evt-fb97e9a8177d"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "festival"
+      ],
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]

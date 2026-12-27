@@ -36846,7 +36846,7 @@
     "organizer": "飲みにいきたい！実行委員会",
     "officialUrl": null,
     "ticketUrl": null,
-    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/160197/7/160197-7-a4679121998a53fe26033359a4cda00b-1055x1491.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "imageUrl": "/images/events/evt-b9359fb34c8e.webp",
     "price": "イベントパス500円（飲食代別途）",
     "isFree": false,
     "reservationRequired": null,
@@ -36904,6 +36904,135 @@
     "lastVerifiedAt": null,
     "createdAt": "2026-12-26T20:43:15.804Z",
     "updatedAt": "2026-12-26T20:43:15.804Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-306b6e1615c0",
+    "slug": "e-306b6e1615c0",
+    "title": "「お前らみんなクソだろ」42歳職員がイベント打ち上げで部下に暴言『パワーハラスメント』当時は酒を飲んで酔っていた…道庁が懲戒処分 〈北海道〉",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "北海道",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://www.uhb.jp/news/data/64517/image.jpg?v=1798360641",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-306b6e1615c0"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-27T21:19:22.270Z",
+    "updatedAt": "2026-12-27T21:19:22.270Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-9382d3c827a7",
+    "slug": "e-9382d3c827a7",
+    "title": "「お前らみんなクソだろ」42歳職員がイベント打ち上げで部下に暴言『パワーハラスメント』当時は酒を飲んで酔っていた…道庁が懲戒処分 〈北海道〉",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "北海道",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://fnn.ismcdn.jp/mwimgs/2/f/1200/img_2f3b61e6925d6c76f88921182447cc2f719160.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-9382d3c827a7"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-27T21:19:22.270Z",
+    "updatedAt": "2026-12-27T21:19:22.270Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-fb97e9a8177d",
+    "slug": "e-fb97e9a8177d",
+    "title": "永野芽郁、撮影中のお酒事情を告白「ホントは飲みたいです(笑)」台湾イベントでファンと乾杯",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "festival"
+    ],
+    "startAt": "2026-12-18T00:00:00+09:00",
+    "endAt": "2026-12-18T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://www.moviecollection.jp/wp/wp-content/uploads/2026/12/8024c144e0ddb67b80fe5cc53091635e-888x500.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-fb97e9a8177d"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-27T21:19:22.270Z",
+    "updatedAt": "2026-12-27T21:19:22.270Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "hidden"

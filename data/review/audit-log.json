@@ -14409,5 +14409,15 @@
       "publication"
     ],
     "note": "ウェブ検索で確認: 開催終了（12月22日の催しの報道）"
+  },
+  {
+    "at": "2026-12-27T21:19:22.270Z",
+    "collection": "events",
+    "id": "evt-fb97e9a8177d",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
   }
 ]
