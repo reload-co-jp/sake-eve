@@ -14338,5 +14338,76 @@
       "verificationStatus"
     ],
     "note": "auto-review: 出典で日程・会場・都道府県を確認"
+  },
+  {
+    "at": "2026-12-27T12:37:39.011Z",
+    "collection": "events",
+    "id": "evt-ac5a55d17710",
+    "action": "published",
+    "changedFields": [
+      "title",
+      "description",
+      "startAt",
+      "endAt",
+      "venue",
+      "organizer",
+      "officialUrl",
+      "price",
+      "isFree",
+      "sourceIds",
+      "publication",
+      "verificationStatus"
+    ],
+    "note": "公式サイトで日程・会場、いこーよニュースで料金を確認。開始日を12月26日に修正"
+  },
+  {
+    "at": "2026-12-27T12:37:39.011Z",
+    "collection": "events",
+    "id": "evt-b190b6b9fa27",
+    "action": "update",
+    "changedFields": [
+      "sourceIds"
+    ],
+    "note": "重複していた evt-e655954f26b7 の出典を追加"
+  },
+  {
+    "at": "2026-12-27T12:37:39.011Z",
+    "collection": "events",
+    "id": "evt-e655954f26b7",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "公開済みの evt-b190b6b9fa27 と同じ公演のため（重複）"
+  },
+  {
+    "at": "2026-12-27T12:37:39.011Z",
+    "collection": "events",
+    "id": "evt-3ee929bfc53e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "ウェブ検索で確認: 名駅の年末年始の装飾・縁起物の企画で、お酒のイベントではないため"
+  },
+  {
+    "at": "2026-12-27T12:37:39.011Z",
+    "collection": "events",
+    "id": "evt-83076aeab4e9",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "ウェブ検索で確認: 開催終了（17日に東京で開かれた試飲会の報道）"
+  },
+  {
+    "at": "2026-12-27T12:37:39.011Z",
+    "collection": "events",
+    "id": "evt-8d664bddfa34",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "ウェブ検索で確認: 開催終了（12月22日の催しの報道）"
   }
 ]

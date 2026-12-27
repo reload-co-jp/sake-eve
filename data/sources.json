@@ -27801,7 +27801,8 @@
     "fetchedAt": "2026-12-24T21:54:16.968Z",
     "contentHash": "c791a7d0b907bcb3533b5c1ce02999f5c69c4921c5fd5ae24287ef972f822427",
     "relatedEventIds": [
-      "evt-e655954f26b7"
+      "evt-e655954f26b7",
+      "evt-b190b6b9fa27"
     ],
     "processingStatus": "needs_review",
     "extractedFields": {
@@ -28118,5 +28119,20 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-ac5a55d17710-official",
+    "sourceType": "official",
+    "url": "https://kotatsu.pavilitas.co.jp/",
+    "title": "こたつ屋台フェス 2027",
+    "publisher": "Pavilitas株式会社",
+    "publishedAt": null,
+    "fetchedAt": "2026-12-27T12:37:39.011Z",
+    "contentHash": null,
+    "relatedEventIds": [
+      "evt-ac5a55d17710"
+    ],
+    "processingStatus": "processed",
+    "extractedFields": null
   }
 ]
