@@ -35940,7 +35940,8 @@
     "isFree": null,
     "reservationRequired": null,
     "sourceIds": [
-      "src-b190b6b9fa27"
+      "src-b190b6b9fa27",
+      "src-e655954f26b7"
     ],
     "producerIds": [],
     "productIds": [],
@@ -35949,7 +35950,7 @@
     "verificationStatus": "unverified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-21T23:32:01.054Z",
-    "updatedAt": "2026-12-21T23:32:01.054Z",
+    "updatedAt": "2026-12-27T12:37:39.011Z",
     "dateOnly": true,
     "isSample": false,
     "publication": "published"
@@ -35992,10 +35993,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-22T21:53:13.319Z",
-    "updatedAt": "2026-12-22T21:53:13.319Z",
+    "updatedAt": "2026-12-27T12:37:39.011Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-c4fe40ac6c6b",
@@ -36043,45 +36044,46 @@
   {
     "id": "evt-ac5a55d17710",
     "slug": "e-ac5a55d17710",
-    "title": "「こたつ屋台フェス」浅草花やしきで初開催、冬の遊園地を眺めながらおでん&日本酒",
-    "description": null,
+    "title": "こたつ屋台フェスin浅草花やしき",
+    "description": "遊園地の中に並ぶこたつ席で、おでんなどの屋台グルメと日本酒やクラフトビールを味わえる冬の催しだ。浅草花やしきでは初めての開催となる。",
     "genres": [
       "sake"
     ],
     "eventTypes": [
       "festival"
     ],
-    "startAt": "2027-01-07T00:00:00+09:00",
+    "startAt": "2026-12-26T00:00:00+09:00",
     "endAt": "2027-01-07T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "name": "浅草花やしき 特設エリア",
+      "address": "東京都台東区浅草2-28-1",
+      "prefecture": "東京都",
+      "city": "台東区",
+      "latitude": 35.715191,
+      "longitude": 139.794983
     },
-    "organizer": null,
-    "officialUrl": null,
+    "organizer": "Pavilitas株式会社",
+    "officialUrl": "https://kotatsu.pavilitas.co.jp/",
     "ticketUrl": null,
     "imageUrl": null,
-    "price": null,
-    "isFree": null,
+    "price": "入場無料（遊園地の園内利用は入園券が必要）",
+    "isFree": true,
     "reservationRequired": null,
     "sourceIds": [
-      "src-ac5a55d17710"
+      "src-ac5a55d17710",
+      "src-ac5a55d17710-official"
     ],
     "producerIds": [],
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-22T21:53:13.319Z",
-    "updatedAt": "2026-12-22T21:53:13.319Z",
+    "updatedAt": "2026-12-27T12:37:39.011Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-b7f83b113fc4",
@@ -36121,10 +36123,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-22T21:53:13.319Z",
-    "updatedAt": "2026-12-22T21:53:13.319Z",
+    "updatedAt": "2026-12-27T12:28:51.656Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-b62e33e02dc3",
@@ -36185,20 +36187,20 @@
     "startAt": "2027-02-08T00:00:00+09:00",
     "endAt": "2027-02-08T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "TODA HALL & CONFERENCE TOKYO ホールA・B",
       "address": "〒101-0051 東京都千代田区神田神保町1-105 神保町三井ビルディング19階",
       "prefecture": "東京都",
       "city": "千代田区",
       "latitude": 35.694241,
       "longitude": 139.760376
     },
-    "organizer": null,
+    "organizer": "株式会社SpaceBlast",
     "officialUrl": "https://prtimes.jp/main/html/rd/p/000000019.000155075.html",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/155075/27/155075-27-5a7aae607be5fb0ec5127b0afdadca61-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "無料",
+    "isFree": true,
+    "reservationRequired": true,
     "sourceIds": [
       "src-c04c51e94761"
     ],
@@ -36209,10 +36211,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-23T21:54:19.645Z",
-    "updatedAt": "2026-12-23T21:54:19.645Z",
+    "updatedAt": "2026-12-27T12:28:51.656Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-7fc169db85de",
@@ -36295,10 +36297,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-23T21:54:19.645Z",
-    "updatedAt": "2026-12-23T21:54:19.645Z",
+    "updatedAt": "2026-12-27T12:37:39.011Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-4ed26ffa1e9e",
@@ -36321,12 +36323,12 @@
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "日本の人事部「ＨＲラウンドテーブル」運営委員会",
     "officialUrl": "https://jinjibu.jp/hr-roundtable/202702/meeting-entry/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/82001/63/82001-63-27f88771b72dace8a5c334bf071d2be9-1200x685.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "無料",
+    "isFree": true,
     "reservationRequired": null,
     "sourceIds": [
       "src-4ed26ffa1e9e"
@@ -36338,10 +36340,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-24T21:54:16.968Z",
-    "updatedAt": "2026-12-24T21:54:16.968Z",
+    "updatedAt": "2026-12-27T12:28:51.656Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-a0e51f7e32f1",
@@ -36381,10 +36383,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-24T21:54:16.968Z",
-    "updatedAt": "2026-12-24T21:54:16.968Z",
+    "updatedAt": "2026-12-27T12:28:51.656Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-76c9e11d7c34",
@@ -36467,10 +36469,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-24T21:54:16.968Z",
-    "updatedAt": "2026-12-24T21:54:16.968Z",
+    "updatedAt": "2026-12-27T12:37:39.011Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-e655954f26b7",
@@ -36510,10 +36512,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-24T21:54:16.968Z",
-    "updatedAt": "2026-12-24T21:54:16.968Z",
+    "updatedAt": "2026-12-27T12:37:39.011Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-3ae0db29e5a6",
@@ -36574,20 +36576,20 @@
     "startAt": "2027-02-15T00:00:00+09:00",
     "endAt": "2027-02-19T23:59:00+09:00",
     "venue": {
-      "name": null,
-      "address": null,
-      "prefecture": null,
-      "city": null,
-      "latitude": null,
-      "longitude": null
+      "name": "渋谷ストリーム ホール",
+      "address": "東京都渋谷区渋谷３-21-３",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "latitude": 35.657471,
+      "longitude": 139.70285
     },
-    "organizer": null,
+    "organizer": "Expert Partners Marketing（株式会社TWOSTONE AIvita）／FanGrowth（エキサイト株式会社）",
     "officialUrl": "https://info.excite.co.jp/",
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/15060/416/15060-416-f32847b8b9bbe79f32cb740897cb7833-1999x1126.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
-    "reservationRequired": null,
+    "price": "無料",
+    "isFree": true,
+    "reservationRequired": true,
     "sourceIds": [
       "src-e29a7cfe5ab0"
     ],
@@ -36598,10 +36600,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-25T21:53:55.035Z",
-    "updatedAt": "2026-12-25T21:53:55.035Z",
+    "updatedAt": "2026-12-27T12:28:51.656Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-8170098d6d25",
@@ -36772,10 +36774,10 @@
     "verificationStatus": "needs_review",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-25T21:53:55.035Z",
-    "updatedAt": "2026-12-25T21:53:55.035Z",
+    "updatedAt": "2026-12-27T12:28:51.656Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "hidden"
   },
   {
     "id": "evt-c0fe0f331250",
@@ -36823,8 +36825,8 @@
   {
     "id": "evt-b9359fb34c8e",
     "slug": "e-b9359fb34c8e",
-    "title": "大阪・蛍池から石橋、豊中へ！市をまたいだ阪急沿線3駅で、70店舗がつながる79日間の飲み歩きイベント「飲みにいきたい！2027」が１月12日に開幕",
-    "description": null,
+    "title": "飲みにいきたい！2027",
+    "description": "沿線の飲食店や惣菜店など70店舗を巡り、各店が自信を持って薦める料理とお酒の「推しバルメニュー」を味わえる飲み歩きイベントだ。スタンプを集めながら、自分のペースで何度でも新しい店との出会いを楽しめる。",
     "genres": [
       "other"
     ],
@@ -36832,21 +36834,21 @@
       "other"
     ],
     "startAt": "2027-01-12T00:00:00+09:00",
-    "endAt": "2027-01-12T23:59:00+09:00",
+    "endAt": "2027-03-31T23:59:00+09:00",
     "venue": {
-      "name": null,
+      "name": "石橋阪大前駅・蛍池駅・豊中駅周辺の参加店舗",
       "address": null,
       "prefecture": "大阪府",
-      "city": null,
+      "city": "豊中市・池田市",
       "latitude": null,
       "longitude": null
     },
-    "organizer": null,
+    "organizer": "飲みにいきたい！実行委員会",
     "officialUrl": null,
     "ticketUrl": null,
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/160197/7/160197-7-a4679121998a53fe26033359a4cda00b-1055x1491.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "price": null,
-    "isFree": null,
+    "price": "イベントパス500円（飲食代別途）",
+    "isFree": false,
     "reservationRequired": null,
     "sourceIds": [
       "src-b9359fb34c8e"
@@ -36855,13 +36857,13 @@
     "productIds": [],
     "articleIds": [],
     "status": "scheduled",
-    "verificationStatus": "needs_review",
+    "verificationStatus": "partially_verified",
     "lastVerifiedAt": null,
     "createdAt": "2026-12-26T20:43:15.804Z",
-    "updatedAt": "2026-12-26T20:43:15.804Z",
+    "updatedAt": "2026-12-27T12:30:25.624Z",
     "dateOnly": true,
     "isSample": false,
-    "publication": "pending"
+    "publication": "published"
   },
   {
     "id": "evt-eea07a9e33f4",

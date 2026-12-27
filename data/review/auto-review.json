@@ -4202,5 +4202,87 @@
     ],
     "todo": [],
     "rejected": []
+  },
+  {
+    "eventId": "evt-b7f83b113fc4",
+    "reviewedAt": "2026-12-27T12:28:51.656Z",
+    "decision": "hidden",
+    "reason": "ドラマ「ワカコ酒 Season10」の記者会見の様子と放送情報を伝える記事であり、一般の人が参加できるこれから開催のお酒のイベントの告知ではないため。",
+    "filled": [],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-c04c51e94761",
+    "reviewedAt": "2026-12-27T12:28:51.656Z",
+    "decision": "hidden",
+    "reason": "宇宙産業とAIをテーマにしたビジネスカンファレンスであり、お酒を楽しむことや学ぶことを目的としたイベントではないため。",
+    "filled": [
+      "venue.name",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-4ed26ffa1e9e",
+    "reviewedAt": "2026-12-27T12:28:51.656Z",
+    "decision": "hidden",
+    "reason": "人事責任者を対象に人と組織の課題を議論するビジネスイベントであり、お酒のイベントではないため。",
+    "filled": [
+      "price",
+      "isFree",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-a0e51f7e32f1",
+    "reviewedAt": "2026-12-27T12:28:51.656Z",
+    "decision": "hidden",
+    "reason": "競馬専門サイト「馬トク」の年額プランを割引販売するキャンペーンの告知であり、一般の人が参加するお酒のイベントではないため。",
+    "filled": [],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-e29a7cfe5ab0",
+    "reviewedAt": "2026-12-27T12:28:51.656Z",
+    "decision": "hidden",
+    "reason": "マーケティング担当者向けのビジネスカンファレンスの開催告知であり、お酒を楽しむイベントではないため。",
+    "filled": [
+      "venue.name",
+      "venue.address",
+      "venue.prefecture",
+      "venue.city",
+      "price",
+      "isFree",
+      "reservationRequired",
+      "organizer"
+    ],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-8f8721577b9d",
+    "reviewedAt": "2026-12-27T12:28:51.656Z",
+    "decision": "hidden",
+    "reason": "コーラスグループのモナキがボートレース場で行った過去のイベントの混乱を伝える芸能記事であり、これから開催されるお酒のイベントの告知ではないため。",
+    "filled": [],
+    "todo": [],
+    "rejected": []
+  },
+  {
+    "eventId": "evt-b9359fb34c8e",
+    "reviewedAt": "2026-12-27T12:30:25.624Z",
+    "decision": "published",
+    "reason": "一般の人がパスを購入して参加できる、2027年1月12日から開催予定の飲み歩きイベントの告知であるため。",
+    "filled": [],
+    "todo": [],
+    "rejected": []
   }
 ]
