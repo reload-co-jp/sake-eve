@@ -29263,5 +29263,169 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-a8acc22711be",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000141.000183816.html",
+    "title": "『欲望の錬金術 伝説の広告人が明かす不合理のマーケティング』ローリー・サザーランド 著 読書会開催のお知らせ",
+    "publisher": "AIマネー大学株式会社",
+    "publishedAt": "2026-12-29T11:00:02+09:00",
+    "fetchedAt": "2026-12-29T22:39:16.023Z",
+    "contentHash": "562f305e657a03f8579eaa0b13825b1c7ffcad63b755ed02095c336102a5502d",
+    "relatedEventIds": [
+      "evt-a8acc22711be"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "festival",
+        "seminar"
+      ],
+      "startDate": "2027-02-04",
+      "endDate": "2027-02-04",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-04a83af73bf5",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000140.000183816.html",
+    "title": "『自分で選んでいるつもり 行動科学に学ぶ驚異の心理バイアス』リチャード・ショットン 著 読書会開催のお知らせ",
+    "publisher": "AIマネー大学株式会社",
+    "publishedAt": "2026-12-29T10:00:01+09:00",
+    "fetchedAt": "2026-12-29T22:39:16.023Z",
+    "contentHash": "8165b7baf3e87c716afc4324294c4c69dfdc1420655aa126739732359768de32",
+    "relatedEventIds": [
+      "evt-04a83af73bf5"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-02-25",
+      "endDate": "2027-02-25",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-92da537dfe0c",
+    "sourceType": "news",
+    "url": "https://mainichi.jp/articles/20261230/ddl/k39/100/175000c",
+    "title": "ギャルの力で村に“光\" 特産の酒「どぶろく」イベント化 新たな価値観、活気生む 三原村 /高知",
+    "publisher": "毎日新聞",
+    "publishedAt": "2026-12-29T20:02:11.000Z",
+    "fetchedAt": "2026-12-29T22:39:16.023Z",
+    "contentHash": "c7cb2e5a68d1115991c3747bd26efda447a686324915688f7ec5cf9b00714f1e",
+    "relatedEventIds": [
+      "evt-92da537dfe0c"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-198fff3fb5a6",
+    "sourceType": "news",
+    "url": "https://digital.izu-np.co.jp/news/society/117121",
+    "title": "純米酒「池のさと」出来上々 池の山神社 年越しイベントで振る舞い―伊東",
+    "publisher": "伊豆新聞デジタル",
+    "publishedAt": "2026-12-29T18:00:00.000Z",
+    "fetchedAt": "2026-12-29T22:39:16.023Z",
+    "contentHash": "9986a1207c84468e3cdc15bb8ffa0885eae36e53fb842eb78c50942ffb4f81d4",
+    "relatedEventIds": [
+      "evt-198fff3fb5a6"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-f08da167dcc9",
+    "sourceType": "news",
+    "url": "https://asakusa.keizai.biz/headline/1165/",
+    "title": "隅田公園で「お正月マルシェ」 36店出店、書き初めや振る舞い酒も",
+    "publisher": "浅草経済新聞",
+    "publishedAt": "2026-12-29T14:15:59.000Z",
+    "fetchedAt": "2026-12-29T22:39:16.023Z",
+    "contentHash": "95cc82e6252ad5f2d4ba35550277039c258c58d7f20101f1de60ad41faab69b6",
+    "relatedEventIds": [
+      "evt-f08da167dcc9"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "beer",
+        "wine",
+        "sake"
+      ],
+      "eventTypes": [
+        "festival",
+        "market"
+      ],
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateSource": "text",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]
