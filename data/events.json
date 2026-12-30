@@ -38615,5 +38615,48 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
+  },
+  {
+    "id": "evt-92828cce0fa7",
+    "slug": "e-92828cce0fa7",
+    "title": "渋谷年越しイベント、7年連続中止 駅前「ハチ公像」周辺封鎖 夜間の酒類販売自粛も",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": null,
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-92828cce0fa7"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-30T22:44:25.605Z",
+    "updatedAt": "2026-12-30T22:44:25.605Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
   }
 ]

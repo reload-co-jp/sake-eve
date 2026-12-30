@@ -29427,5 +29427,37 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-92828cce0fa7",
+    "sourceType": "news",
+    "url": "https://news.tv-asahi.co.jp/news_society/articles/000558884.html",
+    "title": "渋谷年越しイベント、7年連続中止 駅前「ハチ公像」周辺封鎖 夜間の酒類販売自粛も",
+    "publisher": "テレビ朝日",
+    "publishedAt": "2026-12-30T00:24:00.000Z",
+    "fetchedAt": "2026-12-30T22:44:25.605Z",
+    "contentHash": "e20cb89c685014fb9a42c951780da93a5a6fee3c67cf7cd1042aa985f2833dc8",
+    "relatedEventIds": [
+      "evt-92828cce0fa7"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]
