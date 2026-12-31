@@ -38658,5 +38658,221 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
+  },
+  {
+    "id": "evt-0e77d9a158bd",
+    "slug": "e-0e77d9a158bd",
+    "title": "YouTube「儲かり企業分析」の酒井まん氏が参加決定！AKEY会、年商1億円から32億円へ成長させた佐藤和男氏を囲む経営者会食を1月21日に西麻布で開催",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2027-01-21T00:00:00+09:00",
+    "endAt": "2027-01-21T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": null,
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-0e77d9a158bd"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-31T22:33:15.035Z",
+    "updatedAt": "2026-12-31T22:33:15.035Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-eab2337a494e",
+    "slug": "e-eab2337a494e",
+    "title": "【LIVE】さっぽろテレビ塔で2027年を祝うカウントダウン 1月2日には「北海道の地酒」振る舞うイベントも 札幌市",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2025-01-02T00:00:00+09:00",
+    "endAt": "2025-01-02T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "北海道",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://www.stv.jp/newsxml/thumbnail/stb6f074cd3b804746a47840e0cda220f8.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-eab2337a494e"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-31T22:33:15.035Z",
+    "updatedAt": "2026-12-31T22:33:15.035Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "hidden"
+  },
+  {
+    "id": "evt-d8d0e862d1db",
+    "slug": "e-d8d0e862d1db",
+    "title": "新年を祝う甘酒や福袋はいかが 1月2・3日、まんが美術館で正月イベント",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://www.sakigake.jp/images/news-entry/20261231ak0009_01_l.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-d8d0e862d1db"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-31T22:33:15.035Z",
+    "updatedAt": "2026-12-31T22:33:15.035Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-50e7e19b75d1",
+    "slug": "e-50e7e19b75d1",
+    "title": "冬の美食で楽しむ北海道のビアホール 札幌・アサヒビール園「はまなす館」で冬季限定イベント",
+    "description": null,
+    "genres": [
+      "beer"
+    ],
+    "eventTypes": [
+      "festival",
+      "seminar"
+    ],
+    "startAt": "2027-02-21T00:00:00+09:00",
+    "endAt": "2027-02-21T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": "北海道",
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://d17gj49471obkc.cloudfront.net/kyodopress_cms/wp-content/uploads/2026/12/kyd_4059859_173827-48-0f74e52548cc64afe4aa546ef75799d5-1929x1289-1-e1797564796128-430x287.jpg",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-50e7e19b75d1"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-31T22:33:15.035Z",
+    "updatedAt": "2026-12-31T22:33:15.035Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-e5738005b038",
+    "slug": "e-e5738005b038",
+    "title": "今年も「ハチ公像」周辺を封鎖、渋谷カウントダウンイベントは7年連続中止 夜間の酒類販売も自粛要請",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://www.sponichi.co.jp/society/news/2026/12/31/jpeg/20261231s10042000130000p_view.webp",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-e5738005b038"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2026-12-31T22:33:15.035Z",
+    "updatedAt": "2026-12-31T22:33:15.035Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
   }
 ]

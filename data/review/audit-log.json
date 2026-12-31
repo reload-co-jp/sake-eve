@@ -14539,5 +14539,15 @@
       "publication"
     ],
     "note": "auto: 開催終了"
+  },
+  {
+    "at": "2026-12-31T22:33:15.035Z",
+    "collection": "events",
+    "id": "evt-eab2337a494e",
+    "action": "hidden",
+    "changedFields": [
+      "publication"
+    ],
+    "note": "auto: 開催終了"
   }
 ]
