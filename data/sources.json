@@ -29620,5 +29620,69 @@
       "eventKeywordMatched": true,
       "duplicateCandidateIds": []
     }
+  },
+  {
+    "id": "src-352d1f9f584b",
+    "sourceType": "prtimes",
+    "url": "https://prtimes.jp/main/html/rd/p/000000617.000055180.html",
+    "title": "【十四代6種・新政3種・而今2種】「龍泉」「双虹」「龍月」「万虹」が一堂に。希少酒11種を味わう『超希少酒の会』を1/31に新宿で開催｜日本酒原価酒蔵 新宿総本店",
+    "publisher": "株式会社ビリオンフーズ",
+    "publishedAt": "2027-01-01T13:45:16+09:00",
+    "fetchedAt": "2027-01-01T22:36:40.692Z",
+    "contentHash": "af5e77f4b4a4637171764ee9ac6cc760a18d7add30a6efc5e35a7255d9ab3808",
+    "relatedEventIds": [
+      "evt-352d1f9f584b"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "sake"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "dateSource": null,
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
+  },
+  {
+    "id": "src-013fcd2d3031",
+    "sourceType": "news",
+    "url": "https://nijimen.kusuguru.co.jp/articles/693667",
+    "title": "『MOTHER』シリーズ全3作の音楽を酒井省吾さんが演奏!配信ライブ「MOTHERのおんがく2027」2月27日開催",
+    "publisher": "にじめん",
+    "publishedAt": "2027-01-01T13:26:26.426Z",
+    "fetchedAt": "2027-01-01T22:36:40.692Z",
+    "contentHash": "c3f04b7717c8f1ad1ba7609bb6ecb49be48b3007274d111d8bbbdffb63a2bcc8",
+    "relatedEventIds": [
+      "evt-013fcd2d3031"
+    ],
+    "processingStatus": "needs_review",
+    "extractedFields": {
+      "genres": [
+        "other"
+      ],
+      "eventTypes": [
+        "other"
+      ],
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "dateSource": "label",
+      "venueName": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "officialUrl": null,
+      "eventKeywordMatched": true,
+      "duplicateCandidateIds": []
+    }
   }
 ]

@@ -38874,5 +38874,91 @@
     "dateOnly": true,
     "isSample": false,
     "publication": "pending"
+  },
+  {
+    "id": "evt-352d1f9f584b",
+    "slug": "e-352d1f9f584b",
+    "title": "【十四代6種・新政3種・而今2種】「龍泉」「双虹」「龍月」「万虹」が一堂に。希少酒11種を味わう『超希少酒の会』を1/31に新宿で開催｜日本酒原価酒蔵 新宿総本店",
+    "description": null,
+    "genres": [
+      "sake"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": null,
+    "endAt": null,
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": null,
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-352d1f9f584b"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "unknown",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2027-01-01T22:36:40.692Z",
+    "updatedAt": "2027-01-01T22:36:40.692Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
+  },
+  {
+    "id": "evt-013fcd2d3031",
+    "slug": "e-013fcd2d3031",
+    "title": "『MOTHER』シリーズ全3作の音楽を酒井省吾さんが演奏!配信ライブ「MOTHERのおんがく2027」2月27日開催",
+    "description": null,
+    "genres": [
+      "other"
+    ],
+    "eventTypes": [
+      "other"
+    ],
+    "startAt": "2027-02-27T00:00:00+09:00",
+    "endAt": "2027-02-27T23:59:00+09:00",
+    "venue": {
+      "name": null,
+      "address": null,
+      "prefecture": null,
+      "city": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "organizer": null,
+    "officialUrl": null,
+    "ticketUrl": null,
+    "imageUrl": "https://nijimen.kusuguru.co.jp/uploads/01MB8PSS9FE0153C4QQYPYSBNA.png",
+    "price": null,
+    "isFree": null,
+    "reservationRequired": null,
+    "sourceIds": [
+      "src-013fcd2d3031"
+    ],
+    "producerIds": [],
+    "productIds": [],
+    "articleIds": [],
+    "status": "scheduled",
+    "verificationStatus": "needs_review",
+    "lastVerifiedAt": null,
+    "createdAt": "2027-01-01T22:36:40.692Z",
+    "updatedAt": "2027-01-01T22:36:40.692Z",
+    "dateOnly": true,
+    "isSample": false,
+    "publication": "pending"
   }
 ]
